@@ -1,0 +1,53 @@
+doctype html
+html(lang="ar" dir="rtl")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="stylesheet", href="assets/css/swiper-bundle.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        link(rel='stylesheet' href='https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css')
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        link(rel="stylesheet", href="assets/_css/home.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            link(rel="stylesheet", href="assets/_css/home.css")
+        title QOC
+        - var sub_type = 'arHome'
+    body
+        
+        include ../home/_section-loader
+        - var isHome = true
+        include ../partials/_header
+        include ../home/_section-banner
+        include ../home/_section-whatson 
+        include ../home/_section-about
+        
+        include ../home/_section-sports
+        include ../home/_section-news 
+        include ../home/_section-spotlight
+        include ../home/_section-gallery
+        include ../partials/_footer
+
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+        script(src="assets/js/vendor/swiper-bundle.min.js")
+        script(src='https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js')
+        script(src="assets/js/home.js")
+        script(src="assets/js/custom.js")
+        script(defer src="assets/js/vendor/jQuery-inView.min.js")
+        //- script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(type="importmap").
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module").
+            import { Popover } from 'bootstrap';
+            //- new Popover(document.getElementById('popoverButton'))
+
+        script.         
+            $(function () {
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            });

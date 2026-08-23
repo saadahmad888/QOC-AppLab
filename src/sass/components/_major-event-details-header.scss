@@ -1,0 +1,231 @@
+.major-event-details-header {
+    position: relative;
+    .controls {
+        position: absolute;
+        bottom: 70px;
+        inset-inline-start: 60px;
+        z-index: 1;
+
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        gap: 16px;
+        @media only screen and (max-width: 767.98px) {
+            bottom: 30px;
+            inset-inline-start: 30px;
+            gap: 10px;
+        }
+        button {
+            width: 45px;
+            height: 45px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 50rem;
+            background-color: #d9d9d980;
+            border: 1px solid #d9d9d94d;
+            backdrop-filter: blur(24px);
+
+            @media only screen and (max-width: 767.98px) {
+                width: 30px;
+                height: 30px;
+            }
+            img {
+                width: 11px;
+                height: 11px;
+                object-fit: contain;
+                object-position: center;
+                [dir="rtl"] & {
+                    transform: scaleX(-1);
+                }
+            }
+            &.previous-btn {
+                img {
+                    transform: scaleX(-1);
+                    [dir="rtl"] & {
+                        transform: scaleX(1);
+                    }
+                }
+            }
+        }
+    }
+}
+.major-event-header-slider {
+    position: relative;
+    figure {
+        overflow: hidden;
+        position: relative;
+        margin: 0;
+        img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: center top;
+            max-height: 600px;
+            min-height: 600px;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                max-height: 480px;
+                min-height: 480px;
+            }
+            @media only screen and (max-width: 1199.98px) {
+                max-height: 400px;
+                min-height: 400px;
+            }
+            @media only screen and (max-width: 575.98px) {
+                max-height: 230px;
+                min-height: 230px;
+                height: 230px;
+            }
+        }
+        &::after {
+            content: "";
+            display: block;
+            background-image: url("../images/fig-graphic-1.svg");
+            background-repeat: no-repeat;
+            background-size: auto;
+            width: 760px;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            inset-inline-end: 0;
+            z-index: 1;
+            [dir="rtl"] & {
+                transform: scaleX(-1);
+            }
+            @media only screen and (max-width: 767.98px) {
+                width: 50%;
+            }
+        }
+        &::before {
+            content: "";
+            display: block;
+            background-image: url("../images/fig-corner.svg");
+            background-repeat: no-repeat;
+            background-size: auto;
+            width: 150px;
+            height: 56px;
+            position: absolute;
+            top: 0;
+            inset-inline-start: 0;
+            z-index: 1;
+            [dir="rtl"] & {
+                transform: scaleX(-1);
+            }
+        }
+    }
+    &.with-black-overlay {
+        figure {
+            .image-wrapper {
+                position: relative;
+                &::after {
+                    content: "";
+                    display: block;
+                    background:
+                        radial-gradient(98.39% 281.26% at 47.45% 40.05%, rgba(0, 0, 0, 0) 0%, #000000 100%),
+                        linear-gradient(178.28deg, rgba(0, 0, 0, 0) 61.22%, #000000 102.26%);
+                    width: 100%;
+                    height: 100%;
+                    position: absolute;
+                    top: 0;
+                    inset-inline-start: 0;
+                    z-index: 2;
+                    @media only screen and (max-width: 767.98px) {
+                        // background:
+                        //     radial-gradient(98.39% 281.26% at 47.45% 40.05%, rgba(0, 0, 0, 0.4) 0%, #000000 85%),
+                        //     linear-gradient(178.28deg, rgba(0, 0, 0, 0.2) 45%, #000000 100%);
+                        background:
+                            radial-gradient(98.39% 281.26% at 47.45% 40.05%, rgba(0, 0, 0, 0.4) 0%, #00000000 85%),
+                            linear-gradient(178.28deg, rgb(0 0 0 / 0%) 45%, #00000000 100%);
+                    }
+                }
+                &::before {
+                    content: "";
+                    display: block;
+                    background-image: url("../images/fig-corner.svg");
+                    background-repeat: no-repeat;
+                    background-size: auto;
+                    width: 150px;
+                    height: 56px;
+                    position: absolute;
+                    top: 0;
+                    inset-inline-start: 0;
+                    z-index: 3;
+                    [dir="rtl"] & {
+                        transform: scaleX(-1);
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Scroll Down icons with custom HTML
+.scroll-indicator.white {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    position: absolute;
+    bottom: 20px;
+    inset-inline-start: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 1;
+    [dir="rtl"] & {
+        inset-inline-start: unset;
+        inset-inline-end: 50%;
+    }
+    @media only screen and (max-width: 575.98px) {
+        display: none;
+    }
+    .mouse {
+        width: 24px;
+        height: 48px;
+        border: 2px solid #ffffff71;
+        border-radius: 20px;
+        position: relative;
+        box-sizing: border-box;
+
+        .wheel {
+            width: 8px;
+            height: 8px;
+            background-color: #fff;
+            border-radius: 50%;
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: scrollWheel 1.6s ease-in-out infinite;
+        }
+    }
+    .scroll-indicator p {
+        font-size: 16px;
+        @include fluid-steps(font-size, (12px, 14px, 16px));
+        font-weight: 500;
+        color: #fff;
+        line-height: 1;
+        margin-bottom: 0px;
+    }
+}
+
+/* Animation */
+@keyframes scrollWheel {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, 0);
+    }
+    30% {
+        opacity: 1;
+    }
+    60% {
+        opacity: 1;
+        transform: translate(-50%, 14px);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, 18px);
+    }
+}

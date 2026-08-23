@@ -1,0 +1,407 @@
+.olympic-Sports-section {
+    .load-more-btn {
+        margin-top: 80px;
+        margin-bottom: 69px;
+        text-align: center;
+        a {
+            padding: 13px 16px 10px 16px;
+            border: 1px solid #d5d7da;
+            background-color: #fff;
+            font-weight: 700;
+            font-size: 18px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 18px));
+            text-transform: uppercase;
+            display: block;
+            width: fit-content;
+            margin: 0 auto;
+            color: #043d56;
+        }
+    }
+}
+.olympic-Sports-tabs-box {
+    padding-top: 58px;
+    padding-bottom: 65px;
+    @media only screen and (max-width: 767.98px) {
+        padding-top: 38px;
+        padding-bottom: 35px;
+    }
+    .nav {
+        gap: 15px;
+        margin-bottom: 45px;
+    }
+    .breadcrumb-item + .breadcrumb-item::before {
+        color: #d9d9d9;
+        font-weight: 700;
+        font-size: 32px;
+        @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+        line-height: 1;
+        padding-inline-end: 20px;
+        @media only screen and (max-width: 575.98px) {
+            display: none;
+        }
+    }
+    .nav-link {
+        opacity: 30%;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        gap: 14px;
+        transition: 0.3s all ease;
+        span {
+            &:first-child {
+                font-weight: 800;
+                font-size: 32px;
+                @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+                line-height: 1;
+                text-transform: uppercase;
+                color: #043d56;
+                transition: 0.3s all ease;
+            }
+            &:last-child {
+                font-weight: 500;
+                font-size: 24px;
+                @include fluid-steps(font-size, (14px, 16px, 16px, 24px));
+                line-height: 1;
+                text-transform: uppercase;
+                color: #769187;
+                position: relative;
+                top: -3px;
+                transition: 0.3s all ease;
+            }
+        }
+        &.active {
+            opacity: 1;
+            background-color: transparent;
+            transition: 0.3s all ease;
+            span {
+                &:first-child {
+                    color: #043d56;
+                    text-decoration: underline;
+                    transition: 0.3s all ease;
+                }
+            }
+        }
+    }
+    p {
+        font-weight: 500;
+        font-size: 20px;
+        @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+        line-height: 1.2;
+        color: #043d56;
+        opacity: 80%;
+        width: 80%;
+        @media only screen and (max-width: 767.98px) {
+            width: 100%;
+        }
+    }
+
+    &.small-text {
+        span {
+            &:first-child {
+                font-weight: 800;
+                font-size: 24px;
+                @include fluid-steps(font-size, (14px, 16px, 16px, 24px));
+                line-height: 1;
+            }
+            &:last-child {
+                font-weight: 500;
+                font-size: 24px;
+                @include fluid-steps(font-size, (14px, 16px, 16px, 24px));
+                line-height: 1;
+                top: -3px;
+            }
+        }
+
+        .nav-link.active {
+            span {
+                &:first-child {
+                    text-decoration: none;
+                    border-bottom: 1px solid #043d56;
+                }
+            }
+        }
+    }
+}
+
+.sports-item {
+    background-color: #9bbcc0;
+    padding: 14px 14px 36px 14px;
+    margin-bottom: 30px;
+    transition: 0.3s all ease;
+    @media only screen and (max-width: 991.98px) {
+        width: fit-content;
+        margin-inline: auto;
+    }
+    @media only screen and (max-width: 767.98px) {
+        width: 100%;
+    }
+    @media only screen and (max-width: 575.98px) {
+        padding-bottom: 14px;
+    }
+    @media only screen and (max-width: 439.98px) {
+        width: fit-content;
+    }
+    &:hover {
+        transform: translateY(-10px);
+        .img-box {
+            .main-img {
+                img,
+                video {
+                    transform: scale(1.1) translateY(20px);
+                }
+                a {
+                    transform: translateX(0);
+                    img {
+                        transform: translateX(0);
+                    }
+                }
+            }
+        }
+    }
+    &.without-arrow {
+        .img-box {
+            .main-img {
+                a {
+                    display: none;
+                }
+            }
+        }
+    }
+    .img-box {
+        position: relative;
+        margin-bottom: 37px;
+        @media only screen and (max-width: 575.98px) {
+            margin-bottom: 15px;
+        }
+        .flag {
+            position: absolute;
+            top: 13px;
+            // inset-inline-start: 12px;
+            inset-inline-start: 2%;
+
+            // height: 60px;
+            // width: 46px;
+            height: 13%;
+            width: 15%;
+            [dir="rtl"] & {
+                inset-inline-start: unset;
+                inset-inline-end: 2%;
+            }
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                object-position: center center;
+            }
+        }
+        .main-img {
+            -webkit-mask-image: url("../images/olympicSports/sport-item-mask.svg");
+            -webkit-mask-repeat: no-repeat;
+            -webkit-mask-position: center;
+            -webkit-mask-size: contain;
+            mask-image: url("../images/olympicSports/sport-item-mask.svg");
+            mask-repeat: no-repeat;
+            mask-position: center;
+            mask-size: contain;
+
+            background-image: url("../images/olympicSports/sport-item-mask.svg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center center;
+
+            position: relative;
+            overflow: hidden;
+
+            // max-height: 430px;
+            // width: 100%;
+            // height: 430px;
+
+            // @media only screen and (min-width: 1599px) {
+            //     max-height: 500px;
+            //     height: 500px;
+            // }
+            @media only screen and (max-width: 575.98px) {
+                text-align: center;
+            }
+
+            img,
+            video {
+                width: 100%;
+                height: 100%;
+                min-height: 375px;
+                max-height: 375px;
+                object-fit: cover;
+                object-position: center center;
+                transition: 0.3s all ease;
+                @media only screen and (min-width: 1599px) {
+                    min-height: 500px;
+                    max-height: 500px;
+                    height: 500px;
+                }
+                @media only screen and (max-width: 1499px) {
+                    min-height: 313px;
+                    max-height: 313px;
+                    height: 313px;
+                }
+                @media only screen and (max-width: 991.98px) {
+                    width: 260px;
+                }
+                @media only screen and (max-width: 575.98px) {
+                    min-height: 350px;
+                    max-height: 350px;
+                    height: 350px;
+                    width: 230px;
+                }
+                @media only screen and (max-width: 439.98px) {
+                    min-height: 275px;
+                    max-height: 275px;
+                    height: 275px;
+                    width: 230px;
+                }
+            }
+            a {
+                position: absolute;
+                bottom: 0;
+                inset-inline-start: 0;
+                background-color: #00000080;
+                // width: 75px;
+                // height: 75px;
+                height: 17%;
+                width: 20%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transform: translateX(-80px);
+                transition: 0.3s all ease;
+                [dir="rtl"] & {
+                    inset-inline-start: unset;
+                    inset-inline-end: 0;
+                }
+                img {
+                    width: 35px;
+                    height: 35px;
+                    object-fit: contain;
+                    object-position: center center;
+                    rotate: -45deg;
+                    transform: translateX(-80px);
+                    transition: 0.3s all ease;
+                }
+            }
+        }
+        .logo {
+            position: absolute;
+            bottom: 2%;
+            inset-inline-end: 10px;
+
+            background-color: #fff;
+            border-radius: 9px;
+            // height: 60px;
+            // width: 60px;
+            height: 12%;
+            width: 15%;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            [dir="rtl"] & {
+                inset-inline-end: unset;
+                inset-inline-start: 5px;
+                bottom: 2.5%;
+            }
+            @media (min-width: 1400px) and (max-width: 1599px) {
+                bottom: 1.75%;
+                inset-inline-end: 7.5px;
+                [dir="rtl"] & {
+                    inset-inline-end: unset;
+                    inset-inline-start: 5px;
+                    bottom: 2.5%;
+                }
+            }
+            @media (min-width: 1200px) and (max-width: 1399px) {
+                inset-inline-end: 5px;
+                [dir="rtl"] & {
+                    inset-inline-end: unset;
+                    inset-inline-start: 5px;
+                    bottom: 2.5%;
+                }
+            }
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                object-position: center center;
+            }
+        }
+    }
+    .content-box {
+        &:not(:has(p)) {
+            @media only screen and (max-width: 1599.98px) {
+                padding-bottom: 22px;
+            }
+            @media only screen and (min-width: 1600px) {
+                padding-bottom: 27px;
+            }
+            @media only screen and (max-width: 575.98px) {
+                padding-bottom: 0;
+            }
+        }
+
+        h4 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+            text-align: center;
+            text-transform: uppercase;
+            color: #ffffff;
+            margin-bottom: 10px;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+            [dir="rtl"] & {
+                line-height: 1.5;
+            }
+            @media only screen and (max-width: 1599.98px) {
+                min-height: 60px;
+            }
+            @media only screen and (min-width: 1600px) {
+                min-height: 77px;
+                vertical-align: middle;
+            }
+            @media only screen and (max-width: 575.98px) {
+                margin-bottom: 0;
+                -webkit-line-clamp: 3;
+                line-clamp: 3;
+                width: 230px;
+                min-height: auto;
+            }
+        }
+        p {
+            font-weight: 500;
+            font-size: 18px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 18px));
+            text-align: center;
+            text-transform: uppercase;
+            color: #fff;
+            opacity: 60%;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 1;
+            line-clamp: 1;
+            @media only screen and (max-width: 1599.98px) {
+                min-height: 22px;
+            }
+            @media only screen and (min-width: 1600px) {
+                min-height: 27px;
+            }
+            @media only screen and (max-width: 575.98px) {
+                -webkit-line-clamp: 3;
+                line-clamp: 3;
+                min-height: auto;
+            }
+        }
+    }
+}

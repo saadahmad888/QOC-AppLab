@@ -1,0 +1,275 @@
+.olympic-sports-overview {
+    // max-height: 100vh;
+    // overflow: hidden;
+    position: relative;
+    @media only screen and (max-width: 991.98px) {
+        max-height: 100%;
+        overflow: unset;
+    }
+    .overview-left-side {
+        transform: translateX(-11%);
+        position: sticky;
+        top: 10px;
+        height: fit-content;
+        [dir="rtl"] & {
+            transform: translateX(10%);
+        }
+        @media (max-width: 991.98px) {
+            position: relative;
+            top: auto;
+        }
+        .img-box {
+            margin-bottom: 80px;
+            @include fluid-steps(margin-bottom, (20px, 30px, 40px, 80px));
+            opacity: 0;
+            transform: translateX(120%);
+            figure {
+                -webkit-mask-image: url("../images/olympicSports/overview-mask.svg");
+                -webkit-mask-repeat: no-repeat;
+                -webkit-mask-position: center;
+                -webkit-mask-size: contain;
+                mask-image: url("../images/olympicSports/overview-mask.svg");
+                mask-repeat: no-repeat;
+                mask-position: center;
+                mask-size: contain;
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    object-position: center center;
+                }
+            }
+        }
+        .category-box {
+            background-color: #fff;
+            border: 15px solid rgba(52, 103, 126, 0.1);
+            border-top-right-radius: 50rem;
+            border-bottom-right-radius: 50rem;
+            border-inline-start: 0;
+            padding: 50px 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+            transform: translateX(-100%);
+            [dir="rtl"] & {
+                border-top-right-radius: 0;
+                border-bottom-right-radius: 0;
+                border-top-left-radius: 50rem;
+                border-bottom-left-radius: 50rem;
+            }
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                padding: 30px 50px;
+            }
+            @media only screen and (max-width: 767.98px) {
+                padding: 30px;
+            }
+            @media only screen and (max-width: 575.98px) {
+                gap: 16px;
+                width: 110%;
+                padding: 20px;
+            }
+            .img-inner-box {
+                img {
+                    width: 116px;
+                    height: auto;
+                    aspect-ratio: 1/1;
+                    @media only screen and (max-width: 575.98px) {
+                        width: 80px;
+                    }
+                }
+            }
+            .content-inner-box {
+                .link {
+                    font-weight: 700;
+                    font-size: 18px;
+                    @include fluid-steps(font-size, (14px, 14px, 14px, 18px));
+                    text-transform: uppercase;
+                    margin-bottom: 15px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: start;
+                    color: #043d56;
+                    span {
+                        display: block;
+                        width: fit-content;
+                    }
+                    img {
+                        width: 20px;
+                        height: 20px;
+                        object-fit: contain;
+                        object-position: center center;
+                        margin-inline-start: 12px;
+                        margin-top: -5px;
+                    }
+                }
+                .btn {
+                    border-color: #464f5d4d;
+                }
+            }
+        }
+    }
+    .overview-right-side {
+        // position: relative;
+        // height: calc(100vh - 40px);
+        transform: translateY(120%);
+        // @media (min-width: 1400px) and (max-width: 1599px) {
+        //     height: calc(100vh - 100px);
+        // }
+        // @media (min-width: 1200px) and (max-width: 1399px) {
+        //     height: calc(100vh - 40px);
+        // }
+        // @media only screen and (max-width: 991.98px) {
+        //     height: 100%;
+        // }
+        // height: 100vh;
+        overflow-y: auto;
+        padding-bottom: 60px;
+
+        @media (max-width: 991.98px) {
+            height: auto;
+            overflow: visible;
+        }
+        .overview-right-side-inner {
+            // position: absolute;
+            // bottom: 0;
+            position: relative;
+            inset-inline-start: 0;
+            width: 100%;
+            @media only screen and (max-width: 991.98px) {
+                position: relative;
+                margin-top: 50px;
+            }
+        }
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+            text-transform: uppercase;
+            color: #043d56;
+            margin-bottom: 9px;
+        }
+        p {
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+            color: #043d56;
+        }
+        h5 {
+            font-weight: 700;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 18px, 18px, 32px));
+            line-height: 1.5;
+            color: #043d5666;
+            margin-top: 30px;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                line-height: 1.2;
+            }
+        }
+        #olympicSportsOverview {
+            margin-top: 50px;
+            background-color: #fafafa;
+            border: 1px solid #0000001a;
+            padding: 50px;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                padding: 30px;
+            }
+            @media only screen and (max-width: 575.98px) {
+                padding: 20px 10px;
+                margin-top: 30px;
+            }
+            .accordion-button::after {
+                [dir="rtl"] & {
+                    margin-right: auto;
+                    margin-left: 0;
+                }
+            }
+            .accordion-header {
+                margin-bottom: 0;
+            }
+            .accordion-item {
+                background-color: transparent;
+                .accordion-button {
+                    background-color: transparent;
+                    font-weight: 700;
+                    font-size: 18px;
+                    @include fluid-steps(font-size, (14px, 14px, 14px, 18px));
+                    text-transform: uppercase;
+                    color: #043d56;
+                    &:focus {
+                        box-shadow: none;
+                    }
+                    &:not(.collapsed) {
+                        box-shadow: none;
+                    }
+                }
+                .accordion-body {
+                    p {
+                        font-weight: 500;
+                        font-size: 20px;
+                        @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+                        color: #043d56;
+                        opacity: 80%;
+                    }
+                    h6 {
+                        font-weight: 700;
+                        font-size: 20px;
+                        @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+                        color: #043d56;
+                        opacity: 80%;
+                    }
+                    ul {
+                        li {
+                            margin-bottom: 20px;
+                            display: flex;
+                            align-items: start;
+                            justify-content: start;
+                            gap: 13px;
+                            p {
+                                margin-bottom: 0;
+                                span {
+                                    font-weight: 700;
+                                    font-size: 20px;
+                                    @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+                                    color: #043d56;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .btn {
+        border: 1px solid #043d56;
+        border-radius: 0;
+        color: #043d56;
+        font-weight: 700;
+        font-size: 14px;
+        padding: 13px 21px;
+        @media only screen and (max-width: 575.98px) {
+            padding: 8px 15px;
+        }
+    }
+}
+.olympic-sports-overview {
+    &.animated {
+        .overview-left-side {
+            .img-box {
+                transform: translateX(0);
+                opacity: 1;
+                transition: 1s all ease;
+            }
+            .category-box {
+                transform: translateX(0);
+                transition: 1s all ease;
+                transition-delay: 1s;
+            }
+        }
+        .overview-right-side {
+            transform: translateY(0);
+            transition: 1s all ease;
+            transition-delay: 1s;
+        }
+    }
+}

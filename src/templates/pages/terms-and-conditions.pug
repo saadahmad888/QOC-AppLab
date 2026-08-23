@@ -1,0 +1,78 @@
+doctype html
+html(lang="en" dir="ltr")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+        title QOC - Terms and Conditions
+        - var inner_page_header = 'termsConditions'
+    body
+        
+        include ../partials/_header
+        include ../global/_inner-page-header
+        section.terms-and-conditions-section.mt-50px.mb-75px
+            .container-lg
+                .row
+                    .col-12
+                        .desc-box
+                            p
+                                |Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend faucibus eget vestibulum felis. Dictum quis montes, sit sit. Tellus aliquam enim urna, etiam. Mauris posuere vulputate arcu amet, vitae nisi, tellus tincidunt. At feugiat sapien varius id.
+                            p
+                                |Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor. Porttitor fames arcu quis fusce augue enim. Quis at habitant diam at. Suscipit tristique risus, at donec. In turpis vel et quam imperdiet. Ipsum molestie aliquet sodales id est ac volutpat. 
+                        .desc-box
+                            h5
+                                |Terms of Use
+                            p
+                                |Access to and use of this website is subject to the terms, conditions, and notices outlined below (“Terms of Service”). Please read them carefully, as your use of the site constitutes acceptance of these terms. We reserve the right to modify, update, add, or remove portions of the Terms of Service at any time, at our sole discretion. 
+                            p
+                                |Your continued use of the site means you accept the terms in effect at the time of use. Additional guidelines may apply when using specific services or features, including those provided by our service partners. We encourage you to review this page regularly. If you do not agree to these terms, please stop using the site immediately.
+                        .desc-box
+                            h5
+                                |Copyright and Trademarks
+                            p
+                                |This website is owned and operated by the Qatar Olympic Committee. All content is protected by international and Qatari copyright laws, trademarks, and other intellectual property rights. These protections apply across all current and future media and technologies.
+                            p
+                                |The name, logo, and other branding elements are the property of the Qatar Olympic Committee. Any third-party trademarks displayed are the property of their respective owners.
+                            p
+                                |You may not reproduce, modify, distribute, publicly display, or create derivative works from any content for commercial or public use without prior written permission. However, you may download material for personal, non-commercial use, provided you retain any copyright or proprietary notices originally included. Any other use is strictly prohibited.
+                        .desc-box
+                            h5
+                                |Disclaimer
+                            p
+                                |This website is provided on an “as is” and “as available” basis. To the fullest extent permitted by law, no warranties of any kind—express or implied—are made, including but not limited to warranties of merchantability, fitness for a particular purpose, accuracy, security, or non-infringement. Use of this site is at your own risk.
+                            p
+                                |We do not guarantee that the site or its services will be uninterrupted, secure, error-free, or free from harmful components. We are not liable for any damages—direct, indirect, incidental, special, or consequential—arising from the use or inability to use the site, including any inaccuracies, delays, or failures in communication or performance.
+                            p
+                                |Although the site may include links to other websites, we make no representations or guarantees about the content or reliability of those external sites.
+                        .desc-box
+                            h5
+                                |Limitation of Liability
+                            p
+                                |In no event shall the Qatar Olympic Committee or its affiliates be liable for any damages—whether direct or indirect, foreseeable or not—resulting from the use of, or inability to use, the site, its materials, or services. This includes third-party products or services accessed through the site. Your sole remedy for dissatisfaction with the website is to discontinue its use.
+                            p
+                                |Some jurisdictions do not allow limitations on liability for certain types of damages. In such cases, our liability is limited to the maximum extent permitted by law.
+        include ../partials/_footer
+
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+        script(src="assets/js/custom.js")
+        script(defer src="assets/js/vendor/jQuery-inView.min.js")
+        //- script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(type="importmap").
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module").
+            import { Popover } from 'bootstrap';
+            //- new Popover(document.getElementById('popoverButton'))
+
+        script.         
+            $(function () {
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            });

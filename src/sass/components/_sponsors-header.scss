@@ -1,0 +1,160 @@
+.sponsor-header-section {
+    padding-top: 200px;
+    position: relative;
+    @media only screen and (max-width: 991.98px) {
+        padding-top: 100px;
+    }
+    @media only screen and (max-width: 767.98px) {
+        padding-top: 50px;
+    }
+    &::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        inset-inline-start: -100%;
+        transform: translate(0, -50%);
+        width: 50%;
+        height: 200px;
+        background-image: url("../images/sponsors/header-graphics.svg");
+        background-repeat: no-repeat;
+        background-position: right;
+        background-size: cover;
+        opacity: 0;
+        // transition: 1s all ease;
+        [dir="rtl"] & {
+            // background-position: left;
+            transform: translate(0, -50%) scaleX(-1);
+        }
+        @media only screen and (max-width: 991.98px) {
+            display: none;
+        }
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        inset-inline-end: -100%;
+        transform: translate(0, -50%) scaleX(-1);
+        width: 50%;
+        height: 200px;
+        background-image: url("../images/sponsors/header-graphics.svg");
+        background-repeat: no-repeat;
+        background-position: right;
+        background-size: cover;
+        opacity: 0;
+        // transition: 1s all ease;
+        [dir="rtl"] & {
+            transform: translate(0, -50%) scaleX(1);
+        }
+        @media only screen and (max-width: 991.98px) {
+            display: none;
+        }
+    }
+    .logo-box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        @media only screen and (max-width: 767.98px) {
+            flex-direction: column;
+            gap: 30px;
+            padding-bottom: 30px;
+        }
+        .separator {
+            background-color: #000;
+            width: 1px;
+            height: 190px;
+            margin-inline: 50px;
+            opacity: 0;
+            @media only screen and (max-width: 991.98px) {
+                height: 100px;
+            }
+            @media only screen and (max-width: 767.98px) {
+                display: none;
+            }
+        }
+        .left {
+            overflow-x: hidden;
+            img {
+                transform: translateX(130%);
+                opacity: 0;
+                width: auto;
+                height: 130px;
+                // transition: 1.5s all ease;
+                [dir="rtl"] & {
+                    transform: translateX(-130%);
+                }
+                @media (min-width: 1200px) and (max-width: 1399px) {
+                    width: 100%;
+                }
+                @media only screen and (max-width: 991.98px) {
+                    width: auto;
+                    height: 100px;
+                }
+            }
+        }
+        .right {
+            overflow-x: hidden;
+            img {
+                transform: translateX(-130%);
+                opacity: 0;
+                width: auto;
+                height: 100px;
+                // transition: 1.5s all ease;
+                [dir="rtl"] & {
+                    transform: translateX(130%);
+                }
+                @media (min-width: 1200px) and (max-width: 1399px) {
+                    width: 100%;
+                }
+                @media only screen and (max-width: 991.98px) {
+                    width: auto;
+                    height: 80px;
+                }
+            }
+        }
+    }
+    .content-box {
+        transform: translateY(150%);
+        opacity: 0;
+        // transition: 1.5s all ease;
+    }
+    &.animated {
+        &::before {
+            inset-inline-start: -30%;
+            opacity: 1;
+            transition: 1s all ease;
+        }
+        &::after {
+            inset-inline-end: -30%;
+            opacity: 1;
+            transition: 1s all ease;
+        }
+        .logo-box {
+            .left {
+                img {
+                    transform: translateX(0);
+                    opacity: 1;
+                    transition: 1.5s all ease;
+                }
+            }
+            .separator {
+                opacity: 10%;
+                transition: 1s all ease;
+            }
+            .right {
+                img {
+                    transform: translateX(0);
+                    opacity: 1;
+                    transition: 1.5s all ease;
+                }
+            }
+        }
+
+        .content-box {
+            transform: translateY(0);
+            opacity: 1;
+            transition: 1.5s all ease;
+        }
+    }
+}

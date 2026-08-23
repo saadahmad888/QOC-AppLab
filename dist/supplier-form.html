@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <link rel="stylesheet" href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <noscript>
+      <link rel="stylesheet" href="assets/_css/app.css">
+    </noscript>
+    <title>QOC</title>
+  </head>
+  <body>
+    <header class="header inner-pages-header"> 
+      <div class="container-lg">
+        <div class="row navbar navbar-expand-lg">
+          <div class="col"><a href="#"> <img class="img-fluid logo-img" src="assets/images/Logo-dark.svg" alt="Qatar Olympic Committee"></a></div>
+          <div class="col-auto d-flex">
+            <button class="header-menu-btn" type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop"><span>Menu</span></button>
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+              <div class="header-menu">
+                <ul class="navbar-nav mx-auto">
+                  <li class="nav-item"><a class="nav-link active" data-menu="about" aria-current="page" href="#">About Us</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#" data-menu="sports">sports hub</a></li>
+                  <li class="nav-item"><a class="nav-link" href="our-athletes.html">Athletes Zone  </a></li>
+                  <li class="nav-item"><a class="nav-link" href="media-center.html">Media Center</a></li>
+                  <li class="nav-item"><a class="nav-link" href="/index.html">Contact Us </a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="header-right d-flex align-items-center gap-2 px-3"><a class="btn-search" href="#">Search  </a>
+              <div class="dropdown">
+                <button class="btn-accessibility dropdown-toggle" id="btnAccessibility" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true" aria-controls="accessibilityMenu" aria-label="Open accessibility options"></button>
+                <div class="dropdown-menu dropdown-menu-end p-3" id="accessibilityMenu" aria-labelledby="btnAccessibility" role="menu">
+                  <h6 class="dropdown-header text-uppercase text-center mb-3">Accessibilities</h6>
+                  <div class="accessibility-category">
+                    <p class="small text-muted">Font Size</p>
+                    <div class="btn-group" role="group" aria-label="Font size controls">
+                      <button class="btn btn-outline-secondary btn-sm decreasetext" type="button" aria-label="Decrease font size" title="Decrease font size (A−)" role="menuitem">A−</button>
+                      <button class="btn btn-outline-secondary btn-sm resettext" type="button" aria-label="Reset font size" title="Reset font size (A)" role="menuitem">A</button>
+                      <button class="btn btn-outline-secondary btn-sm increasetext" type="button" aria-label="Increase font size" title="Increase font size (A+)" role="menuitem">A+</button>
+                    </div>
+                  </div>
+                </div>
+              </div><a class="btn-language" href="#">EN</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="search-box">
+      <div class="container-lg">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-10 col-12">
+            <div class="input-box mb-50px">
+              <input type="text" placeholder="Search">
+              <button type="button"><img src="assets/images/icons/times.svg" alt="arrow"></button>
+            </div>
+            <div class="quick-search-box"><a class="quick-search" href="#">Qatar National Sports day<img src="assets/images/icons/search-arrow.svg" alt="arrow"></a><a class="quick-search" href="#">QOC half marathon<img src="assets/images/icons/search-arrow.svg" alt="arrow"></a><a class="quick-search" href="#">CHI Al Shaqab<img src="assets/images/icons/search-arrow.svg" alt="arrow"></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="staticBackdrop" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog modal-fullscreen menu-modal">
+        <div class="modal-content d-flex flex-row">
+          <div class="menu-modal-left pt-5"> <a href="/"><img class="img-fluid" src="assets/images/logo.svg" alt="doha bank logo"></a></div>
+          <div class="modal-content-inner">
+            <div class="d-flex justify-content-end"><a class="btn-close-holder" type="button" data-bs-dismiss="modal" aria-label="Close">
+                 Close<span class="btn-close"></span></a></div>
+            <div class="modal-body pt-5">
+              <div class="row">
+                <div class="col-lg-8">
+                  <h6 class="fw-500 pb-4 ls-4 text-menu-1"> MENU </h6>
+                  <div class="menu-modal-link-1">
+                    <ul class="pb-xl-5">
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="about" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>About QOC</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Our Story</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Message From The President</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Meet Our Leaders</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>QOC Team</span></a></li>
+                            <li class="nav-item"> <a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>QOC Strategy</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Policies</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Awards And Achievements</span></a></li>
+                          </ul>
+                          <div class="pt-4 sub-item-box">
+                            <figure> <img src="assets/images/event3.png" alt="events" width="150"></figure>
+                            <h5 class="text-menu-2 fw-400">Inspiring Generations </h5>
+                            <p class="text-menu-3 medium-text"> For 45 years, Qatar has inspired future generations, ignited dreams, and propelled athletes towards greatness.             </p>
+                          </div>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="sports" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>sports hub</span></a>
+                        <div class="dropdown-menu custom-flyout sports-hub">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Olympic Sports</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Commissions</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>National Federations</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Events</span></a></li>
+                          </ul>
+                          <div class="sports-box mt-auto">
+                            <div class="sports-box-head">
+                              <h2>OLYMPIC SPORTS</h2><a href="#">View All</a>
+                            </div>
+                            <div class="sports-slider-wrapper">
+                              <div class="swiper-btn prev-btn"><img src="assets/images/icons/left-arrow-blue.svg" alt=""></div>
+                              <div class="swiper sports-swiper">
+                                <div class="swiper-wrapper">
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo1.svg" alt="">
+                                    <p>Basket Ball</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo2.svg" alt="">
+                                    <p>Athletics</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo3.svg" alt="">
+                                    <p>Cycling</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo4.svg" alt="">
+                                    <p>Test</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo5.svg" alt="">
+                                    <p>Test 3</p>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="swiper-btn next-btn"><img src="assets/images/icons/left-arrow-blue.svg" alt=""></div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Sports Participation</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Olympic Games</span></a></li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="capital" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Doha Capital of Sport</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Major Events</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Sports Facilities</span></a></li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="capital" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Get Involved</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Local & International Partnerships </span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Programs & Initiatives</span></a></li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="nav-item d-lg-none"><a class="menu-link" href="https://www.google.com" role="button"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Mobile Menu 1</span></a></li>
+                      <li class="nav-item d-lg-none"><a class="menu-link" href="https://www.google.com" role="button"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Mobile Menu 2</span></a></li>
+                      <li class="nav-item d-lg-none"><a class="menu-link" href="https://www.google.com" role="button"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Mobile Menu 3</span></a></li>
+                    </ul>
+                  </div>
+                  <div class="menu-modal-link-3 pt-xl-5"><a class="nav-link" href="#">Annual Reports</a><a class="nav-link" href="#">Sponsors </a><a class="nav-link" href="#">Join Our Team</a><a class="nav-link" href="#">Supplier Registration</a></div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer pt-5 pb-3">
+              <div class="col mt-4 mt-lg-0">
+                <h6 class="fw-400 text-menu-1 text-uppercase pb-3">Follow Us</h6>
+                <ul class="menu-modal-link-4">
+                  <li><a href="#">
+                       X<img src="assets/images/icons/xIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       LinkedIn<img src="assets/images/icons/LinkedinIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       Facebook<img src="assets/images/icons/facebookIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       Instagram<img src="assets/images/icons/instagramIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       Youtube<img src="assets/images/icons/youtubeIcon.svg" alt=""></a></li>
+                </ul>
+              </div>
+              <div class="col-auto"><a class="menu-social" href="#"> 
+                  <figure> <img src="assets/images/icons/callIcon.svg" alt="events"></figure><span>+947 000000</span></a><a class="menu-social" href="#"> 
+                  <figure> <img src="assets/images/icons/mailIcon.svg" alt="events"></figure><span>test@gmail.com</span></a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="strategy-header-section">
+      <div class="inner-page-heading-section">
+        <div class="container-lg">
+          <div class="row">
+            <div class="col-12"> 
+              <h2> <span>  QOC</span> Supplier Form</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <section class="supplier-form-section">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-9 col-12">
+              <div class="form-header">
+                <div class="form-header-inner">
+                  <div class="heading">
+                    <h4 class="fs-26 fw-800 text-secondary-1 mb-0 text-uppercase">Company registration form</h4>
+                    <p class="fs-16 fw-500 text-secondary-1 mb-0">Please fill out the form below with accurate company details</p>
+                  </div>
+                  <div class="user-manual d-flex algin-items-center justify-content-center gap-2"><img src="assets/images/supplier/user-check.svg" alt=""><a class="fs-16 fw-500 text-secondary-1 text-capitalize mb-0" href="#">User manual</a></div>
+                </div>
+                <div class="progress-box">
+                  <div class="progress">
+                    <div class="progress-bar"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="form-item-box">
+                <button class="form-item-header" type="button" data-bs-toggle="collapse" data-bs-target="#supplier-details" aria-expanded="true" aria-controls="supplier-details">
+                  <div class="heading d-flex algin-items-center justify-content-start gap-2"><img src="assets/images/supplier/user.svg" alt="">
+                    <p class="fs-16 fw-700 text-secondary-1 text-capitalize mb-0 mt-1">Supplier Details</p>
+                  </div>
+                  <div class="icon-box"><img src="assets/images/supplier/down.svg" alt=""></div>
+                </button>
+                <div class="collapse show form-item-body" id="supplier-details">
+                  <div class="custom-form">
+                    <div class="row">
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="company-name">Company Name</label>
+                          <input class="form-control" id="company-name" type="text" placeholder="Enter company name" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="mother-company-name">Mother Company Name</label>
+                          <input class="form-control" id="mother-company-name" type="text" placeholder="Enter mother company name">
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="license-owner-name">License Owner Name</label>
+                          <input class="form-control" id="license-owner-name" type="text" placeholder="License Owner name" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="commercial-registration">Commercial Registration</label>
+                          <input class="form-control" id="commercial-registration" type="text" placeholder="Enter commercial registration" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="commercial-record-creation-date">Commercial Record Creation Date</label>
+                          <input class="form-control" id="commercial-record-creation-date" type="date" placeholder="Date" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="commercial-record-expiry-date">Commercial Record Expiry Date</label>
+                          <input class="form-control" id="commercial-record-expiry-date" type="date" placeholder="Date" required>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="form-item-box">
+                <button class="form-item-header" type="button" data-bs-toggle="collapse" data-bs-target="#address-details" aria-expanded="true" aria-controls="address-details">
+                  <div class="heading d-flex algin-items-center justify-content-start gap-2"><img src="assets/images/supplier/location.svg" alt="">
+                    <p class="fs-16 fw-700 text-secondary-1 text-capitalize mb-0 mt-1">Address Details</p>
+                  </div>
+                  <div class="icon-box"><img src="assets/images/supplier/down.svg" alt=""></div>
+                </button>
+                <div class="collapse show form-item-body" id="address-details">
+                  <div class="custom-form">
+                    <div class="row">
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="Country">Country*</label>
+                          <select class="filter-select" name="type">
+                            <option value="1">Select</option>
+                            <option value="2">Quality Management</option>
+                            <option value="3">The law</option>
+                            <option value="4">Audit</option>
+                            <option value="5">Finance and Accounting</option>
+                          </select>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="street">Street</label>
+                          <input class="form-control" id="street" type="text" placeholder="Enter street" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="building-no">Building No</label>
+                          <input class="form-control" id="building-no" type="text" placeholder="Enter building number" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="p-o-box">P.O.BOX</label>
+                          <input class="form-control" id="p-o-box" type="text" placeholder="Enter P.O Box number" required>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="form-item-box">
+                <button class="form-item-header" type="button" data-bs-toggle="collapse" data-bs-target="#contact-details" aria-expanded="true" aria-controls="contact-details">
+                  <div class="heading d-flex algin-items-center justify-content-start gap-2"><img src="assets/images/supplier/phone.svg" alt="">
+                    <p class="fs-16 fw-700 text-secondary-1 text-capitalize mb-0 mt-1">Contact Details</p>
+                  </div>
+                  <div class="icon-box"><img src="assets/images/supplier/down.svg" alt=""></div>
+                </button>
+                <div class="collapse show form-item-body" id="contact-details">
+                  <div class="custom-form">
+                    <div class="row">
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="telephone">Telephone</label>
+                          <input class="form-control" id="telephone" type="text" placeholder="Enter telephone number" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="fax">Fax</label>
+                          <input class="form-control" id="fax" type="text" placeholder="Enter fax" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="sms-no">SMS No</label>
+                          <input class="form-control" id="sms-no" type="text" placeholder="Enter sms number" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="company-mail">Company Mail</label>
+                          <input class="form-control" id="company-mail" type="text" placeholder="Enter company mail" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="responsible-manager-full-name">Responsible Manager Full Name</label>
+                          <input class="form-control" id="responsible-manager-full-name" type="text" placeholder="Enter name" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="responsible-manager-number">Responsible Manager Number</label>
+                          <input class="form-control" id="responsible-manager-number" type="text" placeholder="Enter number" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="representative-name">Representative Name</label>
+                          <input class="form-control" id="representative-name" type="text" placeholder="Enter name" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="representative-mobile">Representative Mobile</label>
+                          <input class="form-control" id="representative-mobile" type="text" placeholder="Enter phone number" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="representative-email">Representative Email</label>
+                          <input class="form-control" id="representative-email" type="text" placeholder="Enter email address" required>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="mb-24px mt-3">
+                          <div class="d-flex align-items-center justify-content-start gap-2"><img src="assets/images/supplier/shield.svg" width="20" height="20" alt="Shield Icon">
+                            <p class="fs-16 fw-700 text-primary mb-0">Working with QOC Before</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="mb-24px">
+                          <div class="radio-box d-sm-flex align-items-center justify-content-start gap-3">
+                            <p class="desc fs-16 fw-700 text-secondary-1 mb-0">Have you ever worked with QOC before?*</p>
+                            <div class="d-flex align-items-center justify-content-start gap-3">
+                              <div class="form-check">
+                                <input class="form-check-input" id="yes" type="radio" name="worked">
+                                <label class="form-check-label mb-0" for="yes">Yes</label>
+                              </div>
+                              <div class="form-check">
+                                <input class="form-check-input" id="no" type="radio" name="worked" checked>
+                                <label class="form-check- mb-0" for="no">No</label>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="worked-with-QOC" id="workedWithQOC">
+                        <div class="row">
+                          <div class="col-lg-4 col-md-6 col-12">
+                            <div class="mb-24px">
+                              <label class="form-label" for="wwq-date">Date</label>
+                              <input class="form-control" id="wwq-date" type="date" placeholder="Enter date">
+                            </div>
+                          </div>
+                          <div class="col-lg-4 col-md-6 col-12">
+                            <div class="mb-24px">
+                              <label class="form-label" for="wwq-service-type">Service Type</label>
+                              <input class="form-control" id="wwq-service-type" type="text" placeholder="Enter Service Type" required>
+                            </div>
+                          </div>
+                          <div class="col-lg-4 col-md-6 col-12">
+                            <div class="mb-24px">
+                              <label class="form-label" for="wwq-content-person">Contact Person</label>
+                              <input class="form-control" id="wwq-content-person" type="text" placeholder="Enter Contact Person" required>
+                            </div>
+                          </div>
+                          <div class="col-lg-4 col-md-6 col-12">
+                            <div class="mb-24px">
+                              <label class="form-label" for="wwq-designation">Designation</label>
+                              <input class="form-control" id="wwq-designation" type="text" placeholder="Enter your designation" required>
+                            </div>
+                          </div>
+                          <div class="col-lg-4 col-md-6 col-12">
+                            <div class="mb-24px">
+                              <label class="form-label" for="wwq-telephone">Telephone</label>
+                              <input class="form-control" id="wwq-telephone" type="text" placeholder="Enter your telephone" required>
+                            </div>
+                          </div>
+                          <div class="col-lg-4 col-md-6 col-12">
+                            <div class="mb-24px">
+                              <label class="form-label" for="wwq-email">Email</label>
+                              <input class="form-control" id="wwq-email" type="mail" placeholder="Enter your email" required>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="form-item-box">
+                <button class="form-item-header" type="button" data-bs-toggle="collapse" data-bs-target="#commercial-categories" aria-expanded="true" aria-controls="commercial-categories">
+                  <div class="heading d-flex algin-items-center justify-content-start gap-2"><img src="assets/images/supplier/form-lines.svg" alt="">
+                    <p class="fs-16 fw-700 text-secondary-1 text-capitalize mb-0 mt-1">Commercial record Activities / Categories</p>
+                  </div>
+                  <div class="icon-box"><img src="assets/images/supplier/down.svg" alt=""></div>
+                </button>
+                <div class="collapse show form-item-body" id="commercial-categories">
+                  <div class="custom-form">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="commercial-activity-list"></div>
+                        <div class="commercial-activity-append-box mt-5">
+                          <button class="activity-btn fs-16 fw-500 text-secondary-1" type="button" data-bs-toggle="modal" data-bs-target="#commercial-activity-modal"><img src="assets/images/supplier/plus-circle.svg" alt="">Add Activity</button>
+                          <p class="fs-14 fw-500 text-secondary-1">*The activity/ category with the company would like to include in QOC, MUST match the activity on the (Commercial Registration & Trade License)</p>
+                        </div>
+                      </div>
+                      <div class="modal fade" id="commercial-activity-modal" tabindex="-1" aria-labelledby="commercial-activity-modal-Label" aria-hidden="true">
+                        <div class="modal-dialog modal-dialog-centered">
+                          <div class="modal-content">
+                            <div class="modal-body">
+                              <h3 class="title fs-32 fw-800 text-secondary-1 text-uppercase mb-40px">Please select Commercial Record Activities</h3>
+                              <div class="input-search-box mb-40px">
+                                <div class="input-group mb-3"><span class="input-group-text" id="search"><img src="assets/images/supplier/search.svg" alt=""></span>
+                                  <input class="form-control" type="text" placeholder="Search" aria-label="Search" aria-describedby="search">
+                                </div>
+                              </div>
+                              <div class="checked-items-box mb-40px">
+                                <div class="form-check d-flex align-items-center gap-2">
+                                  <input class="form-check-input" id="item1" type="checkbox" checked>
+                                  <label class="form-check-label" for="item1">Industrial Gases ( Helium ) غازات صناعية ( الهيليوم )</label>
+                                </div>
+                                <!-- ✅ ITEM 2 (with arrow + collapse)-->
+                                <div class="form-check collapse-item"><span class="collapse-arrow"><img src="assets/images/supplier/down.svg" alt="toggle"></span>
+                                  <input class="form-check-input" id="item2" type="checkbox" data-bs-toggle="collapse" data-bs-target="#collapseItem2">
+                                  <label class="form-check-label" for="item2">الشركات المساهمة في بورصة قطر</label>
+                                </div>
+                                <div class="collapse mt-2" id="collapseItem2">
+                                  <ul>
+                                    <li>شركات دولية معتمدة لدى الاتحاد الدولي لكرة السلة</li>
+                                    <li>Synthetic Flooring</li>
+                                    <li>Video System</li>
+                                    <li>Wooden Floorings</li>
+                                  </ul>
+                                </div>
+                                <div class="form-check">
+                                  <input class="form-check-input" id="item3" type="checkbox">
+                                  <label class="form-check-label" for="item3">Hospitality Houses (Design, Built & Operate)</label>
+                                </div>
+                                <div class="form-check">
+                                  <input class="form-check-input" id="item4" type="checkbox">
+                                  <label class="form-check-label" for="item4">Educational Software</label>
+                                </div>
+                                <!-- ✅ ITEM 5 (with arrow + collapse)-->
+                                <div class="form-check collapse-item"><span class="collapse-arrow"><img src="assets/images/supplier/down.svg" alt="toggle"></span>
+                                  <input class="form-check-input" id="item5" type="checkbox" data-bs-toggle="collapse" data-bs-target="#collapseItem5">
+                                  <label class="form-check-label" for="item5">الشركات الدولية المعتمدة الاتحاد القطري للتايكوندو والجودو</label>
+                                </div>
+                                <div class="collapse mt-2" id="collapseItem5">
+                                  <ul>
+                                    <li>شركات دولية معتمدة لدى الاتحاد الدولي لكرة السلة</li>
+                                    <li>Synthetic Flooring</li>
+                                    <li>Video System</li>
+                                    <li>Wooden Floorings</li>
+                                  </ul>
+                                </div>
+                                <div class="form-check">
+                                  <input class="form-check-input" id="item6" type="checkbox">
+                                  <label class="form-check-label" for="item6">International Weightlifting Federation</label>
+                                </div>
+                                <div class="form-check">
+                                  <input class="form-check-input" id="item7" type="checkbox">
+                                  <label class="form-check-label" for="item7">كاميرات التصوير واكسسواراتها</label>
+                                </div>
+                              </div>
+                              <div class="button-box">
+                                <button class="btn btn-secondary rounded-0" type="button">Add Activity</button>
+                                <button class="btn btn-outline-secondary rounded-0" type="button" data-bs-dismiss="modal">Back</button>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="form-item-box">
+                <button class="form-item-header" type="button" data-bs-toggle="collapse" data-bs-target="#contracts-details" aria-expanded="true" aria-controls="contracts-details">
+                  <div class="heading d-flex algin-items-center justify-content-start gap-2"><img src="assets/images/supplier/form-single-line.svg" alt="">
+                    <p class="fs-16 fw-700 text-secondary-1 text-capitalize mb-0 mt-1">Five Major Contract's or Work Orders executed during last three years</p>
+                  </div>
+                  <div class="icon-box"><img src="assets/images/supplier/down.svg" alt=""></div>
+                </button>
+                <div class="collapse show form-item-body" id="contracts-details">
+                  <div class="table-box custom-div table-responsive">
+                    <table class="table table-borderless">
+                      <thead>
+                        <tr>
+                          <th scope="col"> </th>
+                          <th class="fs-14 fw-700 text-gray-600" scope="col">Contract/Work date</th>
+                          <th class="fs-14 fw-700 text-gray-600" scope="col">Scope of Contract</th>
+                          <th class="fs-14 fw-700 text-gray-600" scope="col">Organization</th>
+                          <th class="fs-14 fw-700 text-gray-600" scope="col">Country</th>
+                          <th class="fs-14 fw-700 text-gray-600" scope="col">Contract/Work Value In QR</th>
+                          <th scope="col"> </th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th scope="row">1</th>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="commercial-record-creation-date" type="date" placeholder="Date" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <select class="filter-select" name="type">
+                                <option value="1">Select</option>
+                                <option value="2">Quality Management</option>
+                                <option value="3">The law</option>
+                                <option value="4">Audit</option>
+                                <option value="5">Finance and Accounting</option>
+                              </select>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="telephone" type="text" placeholder="Enter namer" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <select class="filter-select" name="type">
+                                <option value="1">Select</option>
+                                <option value="2">Quality Management</option>
+                                <option value="3">The law</option>
+                                <option value="4">Audit</option>
+                                <option value="5">Finance and Accounting</option>
+                              </select>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="telephone" type="text" placeholder="Enter namer" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <button class="delete-btn" type="button"><img src="assets/images/supplier/delete.svg" alt=""></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">2</th>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="commercial-record-creation-date" type="date" placeholder="Date" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <select class="filter-select" name="type">
+                                <option value="1">Select</option>
+                                <option value="2">Quality Management</option>
+                                <option value="3">The law</option>
+                                <option value="4">Audit</option>
+                                <option value="5">Finance and Accounting</option>
+                              </select>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="telephone" type="text" placeholder="Enter namer" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <select class="filter-select" name="type">
+                                <option value="1">Select</option>
+                                <option value="2">Quality Management</option>
+                                <option value="3">The law</option>
+                                <option value="4">Audit</option>
+                                <option value="5">Finance and Accounting</option>
+                              </select>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="telephone" type="text" placeholder="Enter namer" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <button class="delete-btn" type="button"><img src="assets/images/supplier/delete.svg" alt=""></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">3</th>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="commercial-record-creation-date" type="date" placeholder="Date" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <select class="filter-select" name="type">
+                                <option value="1">Select</option>
+                                <option value="2">Quality Management</option>
+                                <option value="3">The law</option>
+                                <option value="4">Audit</option>
+                                <option value="5">Finance and Accounting</option>
+                              </select>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="telephone" type="text" placeholder="Enter namer" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <select class="filter-select" name="type">
+                                <option value="1">Select</option>
+                                <option value="2">Quality Management</option>
+                                <option value="3">The law</option>
+                                <option value="4">Audit</option>
+                                <option value="5">Finance and Accounting</option>
+                              </select>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="telephone" type="text" placeholder="Enter namer" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <button class="delete-btn" type="button"><img src="assets/images/supplier/delete.svg" alt=""></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">4</th>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="commercial-record-creation-date" type="date" placeholder="Date" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <select class="filter-select" name="type">
+                                <option value="1">Select</option>
+                                <option value="2">Quality Management</option>
+                                <option value="3">The law</option>
+                                <option value="4">Audit</option>
+                                <option value="5">Finance and Accounting</option>
+                              </select>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="telephone" type="text" placeholder="Enter namer" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <select class="filter-select" name="type">
+                                <option value="1">Select</option>
+                                <option value="2">Quality Management</option>
+                                <option value="3">The law</option>
+                                <option value="4">Audit</option>
+                                <option value="5">Finance and Accounting</option>
+                              </select>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="telephone" type="text" placeholder="Enter namer" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <button class="delete-btn" type="button"><img src="assets/images/supplier/delete.svg" alt=""></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">5</th>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="commercial-record-creation-date" type="date" placeholder="Date" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <select class="filter-select" name="type">
+                                <option value="1">Select</option>
+                                <option value="2">Quality Management</option>
+                                <option value="3">The law</option>
+                                <option value="4">Audit</option>
+                                <option value="5">Finance and Accounting</option>
+                              </select>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="telephone" type="text" placeholder="Enter namer" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <select class="filter-select" name="type">
+                                <option value="1">Select</option>
+                                <option value="2">Quality Management</option>
+                                <option value="3">The law</option>
+                                <option value="4">Audit</option>
+                                <option value="5">Finance and Accounting</option>
+                              </select>
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" id="telephone" type="text" placeholder="Enter namer" required>
+                            </div>
+                          </td>
+                          <td> 
+                            <button class="delete-btn" type="button"><img src="assets/images/supplier/delete.svg" alt=""></button>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+              <div class="form-item-box">
+                <button class="form-item-header" type="button" data-bs-toggle="collapse" data-bs-target="#references-details" aria-expanded="true" aria-controls="references-details">
+                  <div class="heading d-flex algin-items-center justify-content-start gap-2"><img src="assets/images/supplier/form-single-line.svg" alt="">
+                    <p class="fs-16 fw-700 text-secondary-1 text-capitalize mb-0 mt-1">Please provide 5 references</p>
+                  </div>
+                  <div class="icon-box"><img src="assets/images/supplier/down.svg" alt=""></div>
+                </button>
+                <div class="collapse show form-item-body" id="references-details">
+                  <div class="table-box custom-div table-responsive">
+                    <table class="table table-borderless">
+                      <thead>
+                        <tr>
+                          <th scope="col"> </th>
+                          <th class="fs-14 fw-700 text-gray-600" scope="col">Organization</th>
+                          <th class="fs-14 fw-700 text-gray-600" scope="col">Contact person</th>
+                          <th class="fs-14 fw-700 text-gray-600" scope="col">Designation</th>
+                          <th class="fs-14 fw-700 text-gray-600" scope="col">Telephone</th>
+                          <th class="fs-14 fw-700 text-gray-600" scope="col">Company email</th>
+                          <th scope="col"> </th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th scope="row">1</th>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter organization">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter name">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter designation">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Telephone">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter company mail">
+                            </div>
+                          </td>
+                          <td> 
+                            <button class="delete-btn" type="button"><img src="assets/images/supplier/delete.svg" alt=""></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">2</th>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter organization">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter name">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter designation">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Telephone">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter company mail">
+                            </div>
+                          </td>
+                          <td> 
+                            <button class="delete-btn" type="button"><img src="assets/images/supplier/delete.svg" alt=""></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">3</th>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter organization">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter name">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter designation">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Telephone">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter company mail">
+                            </div>
+                          </td>
+                          <td> 
+                            <button class="delete-btn" type="button"><img src="assets/images/supplier/delete.svg" alt=""></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">4</th>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter organization">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter name">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter designation">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Telephone">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter company mail">
+                            </div>
+                          </td>
+                          <td> 
+                            <button class="delete-btn" type="button"><img src="assets/images/supplier/delete.svg" alt=""></button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">5</th>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter organization">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter name">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter designation">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Telephone">
+                            </div>
+                          </td>
+                          <td> 
+                            <div class="table-div">
+                              <input class="form-control" type="text" placeholder="Enter company mail">
+                            </div>
+                          </td>
+                          <td> 
+                            <button class="delete-btn" type="button"><img src="assets/images/supplier/delete.svg" alt=""></button>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+              <div class="form-item-box">
+                <button class="form-item-header" type="button" data-bs-toggle="collapse" data-bs-target="#bank-account-details" aria-expanded="true" aria-controls="bank-account-details">
+                  <div class="heading d-flex algin-items-center justify-content-start gap-2"><img src="assets/images/supplier/briefcase.svg" alt="">
+                    <p class="fs-16 fw-700 text-secondary-1 text-capitalize mb-0 mt-1">Bank Account Details</p>
+                  </div>
+                  <div class="icon-box"><img src="assets/images/supplier/down.svg" alt=""></div>
+                </button>
+                <div class="collapse show form-item-body" id="bank-account-details">
+                  <div class="custom-form">
+                    <div class="row">
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="bank-name">Bank Name</label>
+                          <input class="form-control" id="bank-name" type="text" placeholder="Enter bank name" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="branch">Branch</label>
+                          <input class="form-control" id="branch" type="text" placeholder="Enter branch" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="address">Address</label>
+                          <input class="form-control" id="address" type="text" placeholder="Enter address" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="telephone">Telephone</label>
+                          <input class="form-control" id="aelephone" type="text" placeholder="Enter telephone number" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="fax">Fax</label>
+                          <input class="form-control" id="fax" type="text" placeholder="Enter fax">
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="account-name">Account Name</label>
+                          <input class="form-control" id="account-name" type="text" placeholder="Enter account name" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="account-number">Account Number</label>
+                          <input class="form-control" id="account-number" type="text" placeholder="Enter account number" required>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-6 col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="iban">IBAN</label>
+                          <input class="form-control" id="iban" type="text" placeholder="Enter IBAN number" required>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="form-item-box">
+                <button class="form-item-header" type="button" data-bs-toggle="collapse" data-bs-target="#attachment-details" aria-expanded="true" aria-controls="attachment-details">
+                  <div class="heading d-flex algin-items-center justify-content-start gap-2"><img src="assets/images/supplier/attachment.svg" alt="">
+                    <p class="fs-16 fw-700 text-secondary-1 text-capitalize mb-0 mt-1">Attachments</p>
+                  </div>
+                  <div class="icon-box"><img src="assets/images/supplier/down.svg" alt=""></div>
+                </button>
+                <div class="collapse show form-item-body" id="attachment-details">
+                  <div class="custom-form">
+                    <div class="attachment-item mb-24px">
+                      <div class="row">
+                        <div class="col-lg-3 col-md-6 col-12">
+                          <p class="label mb-0 d-flex align-items-center justify-content-between fs-16 fw-700 text-secondary-1">Company Type*<span>:</span></p>
+                        </div>
+                        <div class="col-lg-9 col-md-6 col-12">
+                          <div class="d-flex align-items-center justify-content-start gap-3">
+                            <div class="form-check">
+                              <input class="form-check-input" id="Product" type="radio" name="company-type" checked>
+                              <label class="form-check-label mb-0" for="Product">Product / Service</label>
+                            </div>
+                            <div class="form-check">
+                              <input class="form-check-input" id="Contractors" type="radio" name="company-type">
+                              <label class="form-check- mb-0" for="Contractors">Contractors / Consultants</label>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="attachment-item mb-24px">
+                      <div class="row align-items-center attachment-row">
+                        <div class="col-lg-3 col-12">
+                          <p class="label mb-0 fs-16 fw-700 text-secondary-1 d-flex align-items-center justify-content-between">
+                             Commercial Register*<span>:</span></p>
+                        </div>
+                        <div class="col-lg-7 col-md-9 col-12">
+                          <div class="attachment-inner-box">
+                            <div class="file-box">
+                              <label class="file-btn">Choose file
+                                <input type="file" hidden>
+                              </label><span class="file-name-placeholder">No file chosen</span>
+                              <div class="file-pill d-none"><img class="file-icon" src="assets/images/supplier/pdf.svg" alt=""><span class="file-name"></span></div>
+                            </div>
+                            <div class="text-end action-box">
+                              <button class="btn btn-outline-secondary add-file" type="button">Add this file</button>
+                              <button class="icon-btn view d-none" type="button"><img src="assets/images/supplier/eye.svg" alt="View"></button>
+                              <button class="icon-btn delete d-none" type="button"><img src="assets/images/supplier/delete.svg" alt="Delete"></button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-2 col-md-3 col-12">
+                          <div class="hard-copy-check form-check d-flex align-items-center gap-2">
+                            <input class="form-check-input" id="hardcoy1" type="checkbox">
+                            <label class="form-check-label mb-0" for="hardcoy1">Hard copy</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="attachment-item mb-24px">
+                      <div class="row align-items-center attachment-row">
+                        <div class="col-lg-3 col-12">
+                          <p class="label mb-0 fs-16 fw-700 text-secondary-1 d-flex align-items-center justify-content-between">
+                             Commercial license*<span>:</span></p>
+                        </div>
+                        <div class="col-lg-7 col-md-9 col-12">
+                          <div class="attachment-inner-box">
+                            <div class="file-box">
+                              <label class="file-btn">Choose file
+                                <input type="file" hidden>
+                              </label><span class="file-name-placeholder">No file chosen</span>
+                              <div class="file-pill d-none"><img class="file-icon" src="assets/images/supplier/pdf.svg" alt=""><span class="file-name"></span></div>
+                            </div>
+                            <div class="text-end action-box">
+                              <button class="btn btn-outline-secondary add-file" type="button">Add this file</button>
+                              <button class="icon-btn view d-none" type="button"><img src="assets/images/supplier/eye.svg" alt="View"></button>
+                              <button class="icon-btn delete d-none" type="button"><img src="assets/images/supplier/delete.svg" alt="Delete"></button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-2 col-md-3 col-12">
+                          <div class="hard-copy-check form-check d-flex align-items-center gap-2">
+                            <input class="form-check-input" id="hardcoy1" type="checkbox">
+                            <label class="form-check-label mb-0" for="hardcoy1">Hard copy</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="attachment-item mb-24px">
+                      <div class="row align-items-center attachment-row">
+                        <div class="col-lg-3 col-12">
+                          <p class="label mb-0 fs-16 fw-700 text-secondary-1 d-flex align-items-center justify-content-between">
+                             Valid mother company registration<span>:</span></p>
+                        </div>
+                        <div class="col-lg-7 col-md-9 col-12">
+                          <div class="attachment-inner-box">
+                            <div class="file-box">
+                              <label class="file-btn">Choose file
+                                <input type="file" hidden>
+                              </label><span class="file-name-placeholder">No file chosen</span>
+                              <div class="file-pill d-none"><img class="file-icon" src="assets/images/supplier/pdf.svg" alt=""><span class="file-name"></span></div>
+                            </div>
+                            <div class="text-end action-box">
+                              <button class="btn btn-outline-secondary add-file" type="button">Add this file</button>
+                              <button class="icon-btn view d-none" type="button"><img src="assets/images/supplier/eye.svg" alt="View"></button>
+                              <button class="icon-btn delete d-none" type="button"><img src="assets/images/supplier/delete.svg" alt="Delete"></button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-2 col-md-3 col-12">
+                          <div class="hard-copy-check form-check d-flex align-items-center gap-2">
+                            <input class="form-check-input" id="hardcoy1" type="checkbox">
+                            <label class="form-check-label mb-0" for="hardcoy1">Hard copy</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="attachment-item mb-24px">
+                      <div class="row align-items-center attachment-row">
+                        <div class="col-lg-3 col-12">
+                          <p class="label mb-0 fs-16 fw-700 text-secondary-1 d-flex align-items-center justify-content-between">
+                             Computer card<span>:</span></p>
+                        </div>
+                        <div class="col-lg-7 col-md-9 col-12">
+                          <div class="attachment-inner-box">
+                            <div class="file-box">
+                              <label class="file-btn">Choose file
+                                <input type="file" hidden>
+                              </label><span class="file-name-placeholder">No file chosen</span>
+                              <div class="file-pill d-none"><img class="file-icon" src="assets/images/supplier/pdf.svg" alt=""><span class="file-name"></span></div>
+                            </div>
+                            <div class="text-end action-box">
+                              <button class="btn btn-outline-secondary add-file" type="button">Add this file</button>
+                              <button class="icon-btn view d-none" type="button"><img src="assets/images/supplier/eye.svg" alt="View"></button>
+                              <button class="icon-btn delete d-none" type="button"><img src="assets/images/supplier/delete.svg" alt="Delete"></button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-2 col-md-3 col-12">
+                          <div class="hard-copy-check form-check d-flex align-items-center gap-2">
+                            <input class="form-check-input" id="hardcoy1" type="checkbox">
+                            <label class="form-check-label mb-0" for="hardcoy1">Hard copy</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="attachment-item mb-24px with-checkbox">
+                      <div class="row align-items-center attachment-row">
+                        <div class="col-lg-3 col-12">
+                          <p class="label mb-0 fs-16 fw-700 text-secondary-1 d-flex align-items-center justify-content-between">
+                             Company profile<span>:</span></p>
+                        </div>
+                        <div class="col-lg-7 col-md-9 col-12">
+                          <div class="attachment-inner-box">
+                            <div class="file-box">
+                              <label class="file-btn">Choose file
+                                <input type="file" hidden>
+                              </label><span class="file-name-placeholder">No file chosen</span>
+                              <div class="file-pill d-none"><img class="file-icon" src="assets/images/supplier/pdf.svg" alt=""><span class="file-name"></span></div>
+                            </div>
+                            <div class="text-end action-box">
+                              <button class="btn btn-outline-secondary add-file" type="button">Add this file</button>
+                              <button class="icon-btn view d-none" type="button"><img src="assets/images/supplier/eye.svg" alt="View"></button>
+                              <button class="icon-btn delete d-none" type="button"><img src="assets/images/supplier/delete.svg" alt="Delete"></button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-2 col-md-3 col-12">
+                          <div class="hard-copy-check form-check d-flex align-items-center gap-2">
+                            <input class="form-check-input" id="hardcoy1" type="checkbox">
+                            <label class="form-check-label mb-0" for="hardcoy1">Hard copy</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="attachment-item mb-24px with-checkbox">
+                      <div class="row align-items-center attachment-row">
+                        <div class="col-lg-3 col-12">
+                          <p class="label mb-0 fs-16 fw-700 text-secondary-1 d-flex align-items-center justify-content-between">
+                             Companies References List<span>:</span></p>
+                        </div>
+                        <div class="col-lg-7 col-md-9 col-12">
+                          <div class="attachment-inner-box">
+                            <div class="file-box">
+                              <label class="file-btn">Choose file
+                                <input type="file" hidden>
+                              </label><span class="file-name-placeholder">No file chosen</span>
+                              <div class="file-pill d-none"><img class="file-icon" src="assets/images/supplier/pdf.svg" alt=""><span class="file-name"></span></div>
+                            </div>
+                            <div class="text-end action-box">
+                              <button class="btn btn-outline-secondary add-file" type="button">Add this file</button>
+                              <button class="icon-btn view d-none" type="button"><img src="assets/images/supplier/eye.svg" alt="View"></button>
+                              <button class="icon-btn delete d-none" type="button"><img src="assets/images/supplier/delete.svg" alt="Delete"></button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-2 col-md-3 col-12">
+                          <div class="hard-copy-check form-check d-flex align-items-center gap-2">
+                            <input class="form-check-input" id="hardcoy1" type="checkbox">
+                            <label class="form-check-label mb-0" for="hardcoy1">Hard copy</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="attachment-item mb-24px with-checkbox">
+                      <div class="row align-items-center attachment-row">
+                        <div class="col-lg-3 col-12">
+                          <p class="label mb-0 fs-16 fw-700 text-secondary-1 d-flex align-items-center justify-content-between">
+                             Recommendation Letters<span>:</span></p>
+                        </div>
+                        <div class="col-lg-7 col-md-9 col-12">
+                          <div class="attachment-inner-box">
+                            <div class="file-box">
+                              <label class="file-btn">Choose file
+                                <input type="file" hidden>
+                              </label><span class="file-name-placeholder">No file chosen</span>
+                              <div class="file-pill d-none"><img class="file-icon" src="assets/images/supplier/pdf.svg" alt=""><span class="file-name"></span></div>
+                            </div>
+                            <div class="text-end action-box">
+                              <button class="btn btn-outline-secondary add-file" type="button">Add this file</button>
+                              <button class="icon-btn view d-none" type="button"><img src="assets/images/supplier/eye.svg" alt="View"></button>
+                              <button class="icon-btn delete d-none" type="button"><img src="assets/images/supplier/delete.svg" alt="Delete"></button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-2 col-md-3 col-12">
+                          <div class="hard-copy-check form-check d-flex align-items-center gap-2">
+                            <input class="form-check-input" id="hardcoy1" type="checkbox">
+                            <label class="form-check-label mb-0" for="hardcoy1">Hard copy</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="attachment-item mb-24px">
+                      <div class="row align-items-center attachment-row">
+                        <div class="col-lg-3 col-12">
+                          <p class="label mb-0 fs-16 fw-700 text-secondary-1 d-flex align-items-center justify-content-between">
+                             Certificate of classification from ministry of finance “if applicable”<span>:</span></p>
+                        </div>
+                        <div class="col-lg-7 col-md-9 col-12">
+                          <div class="attachment-inner-box">
+                            <div class="file-box">
+                              <label class="file-btn">Choose file
+                                <input type="file" hidden>
+                              </label><span class="file-name-placeholder">No file chosen</span>
+                              <div class="file-pill d-none"><img class="file-icon" src="assets/images/supplier/pdf.svg" alt=""><span class="file-name"></span></div>
+                            </div>
+                            <div class="text-end action-box">
+                              <button class="btn btn-outline-secondary add-file" type="button">Add this file</button>
+                              <button class="icon-btn view d-none" type="button"><img src="assets/images/supplier/eye.svg" alt="View"></button>
+                              <button class="icon-btn delete d-none" type="button"><img src="assets/images/supplier/delete.svg" alt="Delete"></button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-2 col-md-3 col-12">
+                          <div class="hard-copy-check form-check d-flex align-items-center gap-2">
+                            <input class="form-check-input" id="hardcoy1" type="checkbox">
+                            <label class="form-check-label mb-0" for="hardcoy1">Hard copy</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="attachment-item mb-24px">
+                      <div class="row align-items-center attachment-row">
+                        <div class="col-lg-3 col-12">
+                          <p class="label mb-0 fs-16 fw-700 text-secondary-1 d-flex align-items-center justify-content-between"> <span>Supplier self assessment questionnaire<a class="ms-1" href="">Download form</a>*</span><span>:</span></p>
+                        </div>
+                        <div class="col-lg-7 col-md-9 col-12">
+                          <div class="attachment-inner-box">
+                            <div class="file-box">
+                              <label class="file-btn">Choose file
+                                <input type="file" hidden>
+                              </label><span class="file-name-placeholder">No file chosen</span>
+                              <div class="file-pill d-none"><img class="file-icon" src="assets/images/supplier/pdf.svg" alt=""><span class="file-name"></span></div>
+                            </div>
+                            <div class="text-end action-box">
+                              <button class="btn btn-outline-secondary add-file" type="button">Add this file</button>
+                              <button class="icon-btn view d-none" type="button"><img src="assets/images/supplier/eye.svg" alt="View"></button>
+                              <button class="icon-btn delete d-none" type="button"><img src="assets/images/supplier/delete.svg" alt="Delete"></button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-lg-2 col-md-3 col-12">
+                          <div class="hard-copy-check form-check d-flex align-items-center gap-2">
+                            <input class="form-check-input" id="hardcoy1" type="checkbox">
+                            <label class="form-check-label mb-0" for="hardcoy1">Hard copy</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="form-item-box">
+                <button class="form-item-header" type="button" data-bs-toggle="collapse" data-bs-target="#remarks-details" aria-expanded="true" aria-controls="remarks-details">
+                  <div class="heading d-flex algin-items-center justify-content-start gap-2"><img src="assets/images/supplier/attachment.svg" alt="">
+                    <p class="fs-16 fw-700 text-secondary-1 text-capitalize mb-0 mt-1">Attachments</p>
+                  </div>
+                  <div class="icon-box"><img src="assets/images/supplier/down.svg" alt=""></div>
+                </button>
+                <div class="collapse show form-item-body" id="remarks-details">
+                  <div class="custom-form">
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="mb-24px">
+                          <label class="form-label" for="Remarks">Remarks</label>
+                          <textarea class="form-control" id="Remarks" type="text" rows="6" placeholder="Write your message" required></textarea>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="form-item-box">
+                <button class="form-item-header" type="button" data-bs-toggle="collapse" aria-expanded="true" aria-controls="captcha-details">
+                  <div class="heading d-flex algin-items-center justify-content-start gap-2">
+                    <p class="fs-16 fw-700 text-primary text-capitalize mb-0 mt-1">Enter the text in the image*</p>
+                  </div>
+                </button>
+                <div class="collapse show form-item-body" id="captcha-details">
+                  <div class="custom-form">
+                    <div class="reCAPTCHA-box mb-24px"><img src="assets/images/supplier/captcha.svg" alt="captcha">
+                      <div class="captcha-input">
+                        <label class="form-label" for="company-name">Text</label>
+                        <input class="form-control" id="company-name" type="text" placeholder="Enter text" required>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-12">
+                        <div class="form-check d-flex align-items-center gap-2 mb-24px">
+                          <input class="form-check-input" id="confirmation1" type="checkbox">
+                          <label class="form-check-label mb-0" for="confirmation1">I confirm that all information provided up is  correct 
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#confirmationModal">confirmation form</button>
+                          </label>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="form-check d-flex align-items-center gap-2 mb-24px">
+                          <input class="form-check-input" id="confirmation2" type="checkbox">
+                          <label class="form-check-label mb-0" for="confirmation2">I hereby acknowledge that i have completely read and fully understand the<a href="#">Sustainable Procurement policy</a>and <a href="#">the Sustainable Supplier code</a></label>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <div class="form-check d-flex align-items-center gap-2 mb-24px">
+                          <input class="form-check-input" id="confirmation3" type="checkbox">
+                          <label class="form-check-label mb-0" for="confirmation3">By clicking this box I hereby acknowledge that I have completely read and fully understand the
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#commitmentModal">QOC supplier letter of commitment</button>
+                          </label>
+                        </div>
+                      </div>
+                      <div class="col-12">
+                        <p class="note">Note: The registration fee is QR100 to br paid after registration approval</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="confirmationModal" tabindex="-1" aria-labelledby="confirmationModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-body">
+                      <div class="content-box"><img class="mb-24px" src="assets/images/supplier/check.svg" alt="">
+                        <h4 class="fs-18 fw-700 text-black text-uppercase">A certificate of confirmation</h4>
+                        <p class="desc fs-16 fw-400 mb-24px">We certify that the provided details are correct and according to the records of the company, and also acknowledge that we had reviewed all the terms and conditions for the registration and that we are in compliance with its instructions, in case of any changes to the data provided upon registration we will inform you immediately. We also certify that the company was not banned in any of the ministries and governmental bodies and institutions in the State of Qatar, and we bear the legal liability according to the established procedures at Qatar Olympic Committee</p>
+                        <button class="btn btn-outline-secondary rounded-0 w-100" type="button" data-bs-dismiss="modal">Close</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="modal fade" id="commitmentModal" tabindex="-1" aria-labelledby="commitmentModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-body">
+                      <div class="content-box"><img class="mb-24px" src="assets/images/supplier/mail.svg" alt="">
+                        <h4 class="fs-18 fw-700 text-black text-uppercase">SUPPLIER COMMITMENT LETTER</h4>
+                        <p class="desc fs-16 fw-400 mb-24px">That we have received and taken due note of the QOC Supplier Code of Conduct and commit ourselves, in addition to our commitments as set out in the agreement or the Contract with QOC, to fully comply with its principles and requirements.</p>
+                        <p class="desc fs-16 fw-400 mb-24px">Suppliers are expected to implement management systems to facilitate compliance with all applicable laws and to promote continuous improvement with respect to the expectations set forth in this Supplier Code of Conduct That we agree that QOC or a third party appointed by QOC may carry out periodic audits surrounding the areas mentioned in the Supplier Code of Conduct to verify our compliance with the Code.</p>
+                        <p class="desc fs-16 fw-400 mb-24px">That we effectively communicate the content of the Code to our employees, agents, subcontractors and all other suppliers involved in the agreement with QOC and ensure all reasonable measures required are implemented accordingly.</p>
+                        <button class="btn btn-outline-secondary rounded-0 w-100" type="button" data-bs-dismiss="modal">Close</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="supplier-submission-box">
+                <div class="supplier-submission-box-inner">
+                  <div class="regular-btn">
+                    <button class="btn btn-outline-secondary rounded-0 fs-16 fw-700" type="button">Back</button>
+                    <button class="btn btn-outline-secondary rounded-0 fs-16 fw-700" type="button">Reset</button>
+                  </div><input class="btn btn-secondary rounded-0 fs-16 fw-700 button js-form-submit form-submit" data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="Submit">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+    <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
+    <script src="assets/js/vendor/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="assets/js/supplier.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script defer src="assets/js/vendor/jQuery-inView.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script type="importmap">
+      {
+          "imports": {
+              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+          }
+      }
+    </script>
+    <script type="module">
+      import { Popover } from 'bootstrap';
+      //- new Popover(document.getElementById('popoverButton'))
+    </script>
+  </body>
+</html>

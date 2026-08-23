@@ -1,0 +1,92 @@
+.policy-for {
+    background-color: $light-blue1;
+    padding: 40px;
+    padding-inline-end: 0;
+    position: relative;
+    z-index: 1;
+
+    &-border {
+        border: 12px solid #d4e4ee;
+        border-inline-end: 0;
+        padding-inline-start: 40px;
+        padding-inline-end: 40px;
+        padding-block: 11px;
+        border-start-start-radius: 80px;
+        border-end-start-radius: 80px;
+
+        @include media-breakpoint-down(lg) { 
+            padding-inline-start: 25px;
+            padding-inline-end: 25px;
+        }
+    }
+
+    @include media-breakpoint-down(lg) {
+        padding: 25px;
+        padding-inline-end: 0;
+    }
+
+    h4 {
+        font-weight: 700;
+        color: $black1;
+        font-size: 20px;
+        @include fluid-steps(font-size, (16px, 18px, 20px));
+        margin-bottom: 20px;
+    }
+
+    p {
+        margin: 0;
+        font-weight: 400;
+        color: $secondary-2;
+        font-size: 18px;
+        @include fluid-steps(font-size, (14px, 16px, 18px));
+    }
+
+    &-action {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        @include media-breakpoint-down(sm) {
+            gap: 6px;
+            flex-direction: column; 
+
+            .btn-download {
+                justify-content: center;
+            }
+
+            & > * {
+                width: 100%;
+                text-align: center;
+            }
+        }
+        
+        .btn {
+            padding: 10px 16px;
+            border-radius: 0;
+            @include media-breakpoint-down(sm) {
+                padding: 8px 10px;
+                font-size: 12px;
+            }
+        }
+    }
+
+    // &::before {
+    //     content: '';
+    //     display: block;
+    //     background-image: url("../images/policy-action-graphic.svg");
+    //     background-repeat: no-repeat;
+    //     background-size: cover;
+    //     width: 563px;
+    //     height: 100%;
+    //     position: absolute;
+    //     inset-inline-end: 0;
+    //     top: 0;
+    //     z-index: -1;
+    //     min-height: 100%;
+    //     background-position: right center;
+
+    //     @include media-breakpoint-down(lg) {
+    //         display: none;
+    //     }
+    // }
+}

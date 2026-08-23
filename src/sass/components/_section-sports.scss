@@ -1,0 +1,712 @@
+.sportsSection {
+    position: relative;
+    min-height: 100vh;
+    .sectionHeading {
+        text-align: center;
+        padding-block-start: 70px;
+        @include fluid-steps(padding-block-start, (30px, 70px));
+        padding-block-end: 70px;
+        @include fluid-steps(padding-block-end, (30px, 70px));
+        h2 {
+            color: #043d56;
+            font-size: 154px;
+            @include fluid-steps(font-size, (30px, 50px, 70px, 145px));
+            font-weight: 800;
+            line-height: 1;
+            text-transform: uppercase;
+            margin-bottom: 0;
+        }
+    }
+    .SliderShell {
+        position: relative;
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        .viewAllBtn {
+            position: absolute;
+            inset-block-start: 20px;
+            inset-inline-end: 70px;
+            z-index: 2;
+            @include fluid-steps(inset-inline-end, (30px, 40px, 40px, 70px));
+        }
+        .olympicSportsSlider {
+            .olympicSportsSliderItem {
+                display: flex;
+                align-items: stretch;
+                justify-content: start;
+                gap: 0;
+                overflow: hidden;
+                @media only screen and (max-width: 991.98px) {
+                    flex-direction: column-reverse;
+                }
+                .leftSide {
+                    width: 33%;
+                    background-color: #ffffff;
+                    z-index: 1;
+                    border-inline-end: 1px solid rgba(0, 0, 0, 0.1);
+                    @media only screen and (max-width: 1199.98px) {
+                        width: 100%;
+                    }
+                    .leftTop {
+                        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+                        padding-block-start: 140px;
+                        @include fluid-steps(inset-block-start, (100px, 140px));
+                        padding-block-end: 50px;
+                        @include fluid-steps(inset-block-end, (50px, 50px));
+                        padding-inline-start: 70px;
+                        @include fluid-steps(padding-inline-start, (30px, 40px, 40px, 70px));
+                        @include fluid-steps(inset-inline-start, (30px, 40px, 40px, 70px));
+                        padding-inline-end: 50px;
+                        @include fluid-steps(inset-inline-end, (30px, 50px));
+                        @media only screen and (max-width: 991.98px) {
+                            padding-block-start: 50px;
+                            border-top: 1px solid rgba(0, 0, 0, 0.1);
+                        }
+                        @media only screen and (max-width: 767.98px) {
+                            padding: 30px;
+                        }
+                        .sportsDetailBox {
+                            transform: translateX(-500px);
+                            transition: 0.5s all ease;
+                            img {
+                                width: 49px;
+                                height: 63.44px;
+                                flex-shrink: 0;
+                                object-fit: contain;
+                                object-position: center center;
+                                margin-bottom: 20px;
+                            }
+                            .title {
+                                color: #043d56;
+                                font-size: 24px;
+                                @include fluid-steps(font-size, (20px, 22px, 24px));
+                                font-style: normal;
+                                font-weight: 800;
+                                letter-spacing: -0.96px;
+                                margin-bottom: 10px;
+                            }
+                            .desc {
+                                color: #043d56;
+                                font-size: 18px;
+                                @include fluid-steps(font-size, (14px, 18px));
+                                font-style: normal;
+                                font-weight: 500;
+                                letter-spacing: -0.72px;
+                                margin-bottom: 30px;
+                                @include fluid-steps(margin-bottom, (20px, 30px));
+                                // display: -webkit-box;
+                                // -webkit-box-orient: vertical;
+                                // -webkit-line-clamp: 2;
+                                // overflow: hidden;
+                                // text-overflow: ellipsis;
+                            }
+                        }
+                    }
+                    .leftBottom {
+                        padding-block-start: 50px;
+                        @include fluid-steps(inset-block-start, (30px, 50px));
+                        padding-block-end: 50px;
+                        @include fluid-steps(inset-block-end, (50px, 50px));
+                        padding-inline-start: 70px;
+                        @include fluid-steps(padding-inline-start, (30px, 40px, 40px, 70px));
+                        @include fluid-steps(inset-inline-start, (30px, 50px, 70px));
+                        padding-inline-end: 50px;
+                        @include fluid-steps(inset-inline-end, (30px, 50px));
+                        @media only screen and (max-width: 767.98px) {
+                            padding: 30px;
+                        }
+                        .federationItem {
+                            display: flex;
+                            align-items: start;
+                            justify-content: start;
+                            gap: 12px;
+                            margin-bottom: 20px;
+                            transform: translateX(-500px);
+                            transition: 0.5s all ease;
+                            .imgBox {
+                                img {
+                                    width: 60px;
+                                    height: 60px;
+                                    aspect-ratio: 1/1;
+                                    object-fit: contain;
+                                    object-position: center center;
+                                }
+                            }
+                            .contentBox {
+                                .title {
+                                    color: $black;
+                                    font-size: 20px;
+                                    @include fluid-steps(font-size, (14px, 18px, 16px, 20px));
+                                    font-style: normal;
+                                    font-weight: 700;
+                                    line-height: normal;
+                                    margin-bottom: 0;
+                                    img {
+                                        width: 18px;
+
+                                        @include fluid-steps(width, (14px, 18px));
+                                        height: 18px;
+
+                                        @include fluid-steps(height, (14px, 18px));
+                                        margin-inline-start: 5px;
+                                        position: relative;
+                                        top: -2px;
+                                    }
+                                }
+                                .location {
+                                    color: $black;
+                                    font-size: 14px;
+                                    @include fluid-steps(font-size, (12px, 14px));
+                                    font-style: normal;
+                                    font-weight: 400;
+                                    line-height: normal;
+                                    margin-bottom: 0;
+                                }
+                            }
+                        }
+                        .buttonBox {
+                            display: flex;
+                            align-items: center;
+                            justify-content: start;
+                            gap: 8px;
+                            transform: translateX(-500px);
+                            transition: 0.5s all ease;
+                        }
+                    }
+                }
+                .rightSide {
+                    width: 67%;
+                    height: 750px;
+                    padding-top: 140px;
+                    @include fluid-steps(padding-top, (40px, 80px, 140px));
+                    border-inline-start: 1px solid rgba(0, 0, 0, 0.1);
+                    @media only screen and (max-width: 1199.98px) {
+                        width: 100%;
+                    }
+                    @media only screen and (max-width: 767.98px) {
+                        height: 700px;
+                    }
+                    @media only screen and (max-width: 575.98px) {
+                        height: 550px;
+                    }
+                    .imgBox {
+                        position: relative;
+                        width: 100%;
+                        height: 100%;
+                        &::before {
+                            content: "";
+                            position: absolute;
+                            top: 50%;
+                            // inset-inline-start: -100px;
+                            inset-inline-start: 0;
+                            transform: translate(0%, -50%);
+                            width: 100%;
+                            height: 550px;
+                            background-image: url("../images/olympicSports/olympicBg.svg");
+                            background-repeat: no-repeat;
+                            background-size: contain;
+                            background-position: center left;
+                            z-index: -1;
+                            // @media (min-width: 1200px) and (max-width: 1399px),
+                            //     (min-width: 1400px) and (max-width: 1599px) {
+                            //     inset-inline-start: -100px;
+                            //     height: 500px;
+                            // }
+                            [dir="rtl"] & {
+                                transform: translate(0%, -50%) scaleX(-1);
+                                inset-inline-start: unset;
+                                inset-inline-end: 0;
+                            }
+                        }
+                        img,
+                        video {
+                            width: auto;
+                            height: 100px;
+                            margin-inline-start: 50%;
+                            margin-top: 50%;
+                            opacity: 0.3;
+                            transition: 1s all ease;
+                            // @media only screen and (max-width: 575.98px) {
+                            //     width: auto;
+                            //     height: 100%;
+                            //     margin-inline-start: 0px;
+                            // }
+                            [dir="rtl"] & {
+                                transform: scaleX(-1);
+                            }
+                        }
+                    }
+                }
+                &.swiper-slide-active {
+                    .leftSide {
+                        .leftTop {
+                            .sportsDetailBox {
+                                transform: translateX(0);
+                                transition: 0.5s all ease;
+                            }
+                        }
+                        .leftBottom {
+                            .federationItem {
+                                transform: translateX(0);
+                                transition: 0.5s all ease;
+                            }
+                            .buttonBox {
+                                transform: translateX(0);
+                                transition: 0.5s all ease;
+                            }
+                        }
+                    }
+                    .rightSide {
+                        @media only screen and (max-width: 767.98px) {
+                            height: 700px;
+                        }
+                        @media only screen and (max-width: 575.98px) {
+                            height: 550px;
+                        }
+                        .imgBox {
+                            img,
+                            video {
+                                width: auto;
+                                height: 750px;
+                                margin-inline-start: 50px;
+                                margin-top: -120px;
+                                opacity: 1;
+                                transition: 1s all ease;
+                                @media only screen and (max-width: 1599.98px) {
+                                    margin-inline-start: -150px;
+                                }
+                                @media only screen and (max-width: 1199.98px) {
+                                    height: 550px;
+                                    margin-top: 0;
+                                }
+                                @media only screen and (max-width: 991.98px) {
+                                    height: 750px;
+                                    margin-top: -120px;
+                                    margin-inline-start: -70px;
+                                }
+                                @media only screen and (max-width: 767.98px) {
+                                    height: 550px;
+                                    margin-top: 0;
+                                }
+                                @media only screen and (max-width: 575.98px) {
+                                    height: 400px;
+                                    margin-top: 0;
+                                    margin-inline-start: -50px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            .swiper-button-prev,
+            .swiper-button-next {
+                width: fit-content;
+                height: 40px;
+                background: none;
+                border: none;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: end;
+                z-index: 10;
+                padding-inline-end: 50px;
+                user-select: none;
+                @media only screen and (max-width: 1199.98px) {
+                    width: 40px;
+                    height: 40px;
+                    display: none;
+                }
+            }
+
+            .swiper-button-prev {
+                top: 100px;
+                left: unset;
+                right: unset;
+                inset-inline-end: 70px;
+                @include fluid-steps(inset-inline-end, (30px, 40px, 40px, 70px));
+                @media only screen and (max-width: 991.98px) {
+                    top: 20px;
+                    inset-inline-start: 0;
+                    inset-inline-end: unset;
+                    padding-inline-end: 10px;
+                }
+                &::after {
+                    content: "";
+                    background-image: none;
+                    background: #00000000;
+                    background: linear-gradient(
+                        90deg,
+                        rgba(0, 0, 0, 0) 0%,
+                        rgba(0, 0, 0, 1) 53%,
+                        rgba(0, 0, 0, 0) 100%
+                    );
+                    width: 113px;
+                    height: 1px;
+                    position: absolute;
+                    bottom: 5px;
+                    inset-inline-end: 0px;
+                    @media only screen and (max-width: 991.98px) {
+                        top: 20px;
+                        inset-inline-start: unset;
+                        bottom: unset;
+                        top: 0;
+                        inset-inline-end: 0;
+                        height: 40px;
+                        width: 1px;
+                        background: linear-gradient(
+                            180deg,
+                            rgba(0, 0, 0, 0) 0%,
+                            rgba(0, 0, 0, 1) 53%,
+                            rgba(0, 0, 0, 0) 100%
+                        );
+                    }
+                }
+                &::before {
+                    content: "";
+                    position: absolute;
+                    top: 0;
+                    inset-inline-end: 0;
+                    width: 50%;
+                    height: 100%;
+                    background-color: #fff;
+                    z-index: -1;
+                    @media only screen and (max-width: 991.98px) {
+                        width: 100%;
+                    }
+                }
+            }
+
+            .swiper-button-next {
+                top: auto;
+                bottom: 10px;
+                left: unset;
+                right: unset;
+                inset-inline-end: 70px;
+                @include fluid-steps(inset-inline-end, (30px, 40px, 40px, 70px));
+                @media only screen and (max-width: 991.98px) {
+                    top: 20px;
+                    inset-inline-end: 0;
+                    inset-inline-start: unset;
+                    padding-inline-end: 10px;
+                }
+                &::after {
+                    content: "";
+                    background-image: none;
+                    background: #00000000;
+                    background: linear-gradient(
+                        90deg,
+                        rgba(0, 0, 0, 0) 0%,
+                        rgba(0, 0, 0, 1) 53%,
+                        rgba(0, 0, 0, 0) 100%
+                    );
+                    width: 113px;
+                    height: 1px;
+                    position: absolute;
+                    top: 5px;
+                    inset-inline-end: 0px;
+                    @media only screen and (max-width: 991.98px) {
+                        top: 20px;
+                        inset-inline-end: unset;
+                        bottom: unset;
+                        top: 0;
+                        inset-inline-start: 0;
+                        height: 40px;
+                        width: 1px;
+                        background: linear-gradient(
+                            180deg,
+                            rgba(0, 0, 0, 0) 0%,
+                            rgba(0, 0, 0, 1) 53%,
+                            rgba(0, 0, 0, 0) 100%
+                        );
+                    }
+                }
+                &::before {
+                    content: "";
+                    position: absolute;
+                    top: 0;
+                    inset-inline-end: 0;
+                    width: 50%;
+                    height: 100%;
+                    background-color: #fff;
+                    z-index: -1;
+                    @media only screen and (max-width: 991.98px) {
+                        width: 100%;
+                    }
+                }
+            }
+
+            .swiper-button-prev img,
+            .swiper-button-next img {
+                width: auto;
+                height: 12px;
+                object-fit: contain;
+                pointer-events: none;
+            }
+
+            .swiper-button-prev img {
+                @media only screen and (max-width: 991.98px) {
+                    rotate: 270deg;
+                }
+            }
+
+            .swiper-button-next img {
+                @media only screen and (max-width: 991.98px) {
+                    rotate: 270deg;
+                }
+            }
+
+            .swiper-button-disabled {
+                opacity: 1;
+                cursor: not-allowed;
+                img {
+                    opacity: 0.5;
+                }
+                @media only screen and (max-width: 991.98px) {
+                    opacity: 1;
+                }
+            }
+        }
+        .olympicSportsThumbnailSlider {
+            position: absolute;
+            top: 55%;
+            inset-inline-end: 70px;
+            @include fluid-steps(inset-inline-end, (30px, 40px, 40px, 70px));
+            transform: translate(0%, -50%);
+            width: 30%;
+            height: 75%;
+            @media only screen and (max-width: 1199.98px) {
+                position: relative;
+                top: unset;
+                inset-inline-end: unset;
+                transform: unset;
+                width: 100%;
+                height: auto;
+                border-block-start: 1px solid rgba(0, 0, 0, 0.1);
+            }
+            .olympicSportsThumbnailSliderItem {
+                height: 60px;
+                width: fit-content;
+                display: flex;
+                align-items: center;
+                justify-content: end;
+                gap: 10px;
+                @include fluid-steps(gap, (7px, 10px));
+                opacity: 0.4;
+                transition: 0.3s all ease;
+                margin-inline-start: auto;
+                cursor: pointer;
+                @media only screen and (max-width: 1199.98px) {
+                    justify-content: center;
+                    height: 100px;
+                }
+                &.swiper-slide-active {
+                    opacity: 1;
+                    transition: 0.3s all ease;
+                }
+                img {
+                    width: 25.512px;
+                    height: 35.186px;
+                    flex-shrink: 0;
+                    object-fit: contain;
+                    object-position: center center;
+                }
+                p {
+                    color: #161616;
+                    font-size: 20px;
+                    @include fluid-steps(font-size, (16px, 18px, 20px));
+                    font-style: normal;
+                    font-weight: 500;
+                    text-transform: uppercase;
+                    margin-bottom: 0;
+                }
+                .line {
+                    display: block;
+                    min-width: 37px;
+                    height: 1px;
+                    background: $black;
+                    transition: 0.3s all ease;
+                    @media only screen and (max-width: 1199.98px) {
+                        display: none;
+                    }
+                }
+                &.swiper-slide-active {
+                    p {
+                        font-size: 24px;
+                        @include fluid-steps(font-size, (18px, 20px, 24px));
+                    }
+                    span {
+                        min-width: 140px;
+                        transition: 0.3s all ease;
+                    }
+                }
+            }
+        }
+    }
+}
+.readMoreWithUnderLine {
+    color: #043d56;
+    font-size: 18px;
+    @include fluid-steps(font-size, (14px, 18px));
+    font-style: normal;
+    font-weight: 500;
+    letter-spacing: -0.36px;
+    text-decoration-line: underline;
+    text-transform: uppercase;
+}
+
+.regularLink {
+    color: #043d56;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    letter-spacing: -0.36px;
+    text-transform: uppercase;
+}
+
+.viewAllBtn {
+    color: #043d56;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    letter-spacing: -0.36px;
+    text-transform: uppercase;
+    @include fluid-steps(font-size, (14px, 18px));
+}
+.btnLight {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 1px solid rgba(70, 79, 93, 0.3);
+    background: #fff;
+    color: #464f5d;
+    img {
+        width: 20px;
+        height: 20px;
+        flex-shrink: 0;
+    }
+}
+.btnDark {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 1px solid #1b2442;
+    background: #1b2442;
+    color: #fff;
+    img {
+        width: 20px;
+        height: 20px;
+        flex-shrink: 0;
+        [dir="rtl"] & {
+            transform: scaleX(-1);
+        }
+    }
+}
+
+.sportsSection {
+    // Default hidden state (only when NOT in view)
+    &:not(.in-view) {
+        .olympicSportsSliderItem {
+            .sportsDetailBox,
+            .federationItem,
+            .buttonBox {
+                transform: translateX(-500px) !important;
+                opacity: 0; // optional: fade in too
+            }
+        }
+    }
+
+    // When section is in view OR slide is active → show
+    &.in-view,
+    .swiper-slide-active {
+        .sportsDetailBox,
+        .federationItem,
+        .buttonBox {
+            transform: translateX(0) !important;
+            opacity: 1;
+            transition:
+                transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1),
+                opacity 0.8s ease;
+
+            // Stagger animations
+            .sportsDetailBox {
+                transition-delay: 0.2s;
+            }
+            .federationItem {
+                transition-delay: 0.4s;
+            }
+            .buttonBox {
+                transition-delay: 0.6s;
+            }
+        }
+    }
+
+    // Keep your existing active slide styles (they still work!)
+    .swiper-slide-active {
+        .leftSide {
+            .leftTop .sportsDetailBox,
+            .leftBottom .federationItem,
+            .leftBottom .buttonBox {
+                transform: translateX(0);
+            }
+        }
+    }
+}
+@media (min-width: 1400px) and (max-width: 1599px) {
+    .sportsSection .SliderShell .olympicSportsSlider .olympicSportsSliderItem .rightSide .imgBox::before {
+        height: 400px;
+    }
+    .sportsSection
+        .SliderShell
+        .olympicSportsSlider
+        .olympicSportsSliderItem.swiper-slide-active
+        .rightSide
+        .imgBox
+        img,
+    video {
+        height: 500px;
+        margin-top: 0px;
+        margin-inline-start: 0;
+    }
+}
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+    .sportsSection .SliderShell .olympicSportsSlider .olympicSportsSliderItem .rightSide .imgBox::before {
+        height: 400px;
+    }
+    .sportsSection
+        .SliderShell
+        .olympicSportsSlider
+        .olympicSportsSliderItem.swiper-slide-active
+        .rightSide
+        .imgBox
+        img,
+    video {
+        height: 500px;
+        margin-top: 0px;
+        margin-inline-start: 0;
+    }
+    .sportsSection .SliderShell .olympicSportsThumbnailSlider .olympicSportsThumbnailSliderItem.swiper-slide-active p {
+        font-size: 16px;
+    }
+    .sportsSection .SliderShell .olympicSportsThumbnailSlider .olympicSportsThumbnailSliderItem span {
+        min-width: 25px;
+    }
+    .sportsSection
+        .SliderShell
+        .olympicSportsThumbnailSlider
+        .olympicSportsThumbnailSliderItem.swiper-slide-active
+        span {
+        min-width: 100px;
+    }
+}

@@ -1,0 +1,305 @@
+.partner-section {
+    padding-block: 150px;
+    @include fluid-steps(padding-block, (24px, 40px, 100px, 150px));
+    &::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        inset-inline-end: 0%;
+        transform: translate(0%, -61%);
+        width: 68%;
+        height: 450px;
+        background-image: url("../images/ourStory/partner-graphics.svg");
+        background-repeat: no-repeat;
+        background-position: left center;
+        background-size: cover;
+        @media only screen and (max-width: 767.98px) {
+            display: none;
+        }
+    }
+    // &:before {
+    //     content: "";
+    //     display: inline-block;
+    //     @include size(100%, 391px);
+    //     background-image: url('../images/ourStory/vector-long.svg');
+
+    // }
+
+    .swiper-wrapper {
+        display: flex;
+        width: auto;
+        // transform: none !important;
+
+        @include media-breakpoint-up(md) {
+            transform: none !important;
+            border: 1px solid $light-green;
+        }
+    }
+
+    .swiper-slide {
+        flex: 1;
+        overflow: hidden;
+        cursor: pointer;
+        max-height: 450px;
+        height: auto;
+        padding-inline: 1.5rem;
+        padding-block: 60px;
+        background: $white;
+        transition:
+            flex 0.9s,
+            max-width 0.9s;
+        // transition:
+        //     flex 0.9s cubic-bezier(0.77, 0, 0.175, 1),
+        //     max-width 0.9s cubic-bezier(0.77, 0, 0.175, 1);
+
+        @include media-breakpoint-up(md) {
+            border-inline-end: 1px solid $light-green;
+        }
+
+        &:last-child {
+            border-inline-end: 0;
+        }
+
+        &.active {
+            flex: 8;
+
+            .olympic-card {
+                &.upcoming {
+                    .upcoming-tag {
+                        opacity: 1;
+                    }
+                }
+            }
+
+            @include media-breakpoint-down(md) {
+                flex: none !important;
+                border: 1px solid $light-green;
+                width: $width !important;
+            }
+
+            .olympic-content {
+                opacity: 1;
+                transform: translateX(0);
+            }
+
+            .olympic-card figure {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        @include media-breakpoint-down(md) {
+            flex: none !important;
+        }
+
+        .olympic-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+            align-items: center;
+            // gap: 3rem;
+            gap: 6rem;
+            .number-side {
+                display: flex;
+                align-items: start;
+                justify-content: start;
+                gap: 2rem;
+                @media only screen and (max-width: 767.98px) {
+                    gap: 15px;
+                }
+            }
+            .upcoming-tag {
+                line-height: 1;
+                padding: 10px;
+                display: none;
+                opacity: 0;
+                transition: 0.8s all ease;
+                html[dir="rtl"] & {
+                    line-height: 1.5;
+                }
+                @media only screen and (max-width: 767.98px) {
+                    padding: 5px;
+                    margin-top: 8px;
+                }
+            }
+            figure {
+                display: block;
+                opacity: 0;
+                // transform: scale(0.8);
+                transition: 0.8s all ease;
+                min-width: 140px;
+                // transition:
+                //     transform 0.8s cubic-bezier(0.77, 0, 0.175, 1),
+                //     opacity 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+            }
+            &.upcoming {
+                .upcoming-tag {
+                    display: block;
+                }
+            }
+        }
+
+        .olympic-content {
+            opacity: 0;
+            // transform: translateX(-40px);
+            overflow: hidden;
+            transition: 0.8s all ease;
+            max-height: 108px;
+            // transition:
+            //     transform 0.8s cubic-bezier(0.77, 0, 0.175, 1),
+            //     opacity 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+
+            p {
+                color: $secondary-80;
+                font-size: 18px;
+                @include fluid-steps(font-size, (14px, 16px, 18px, 18px));
+                font-weight: 500;
+            }
+        }
+    }
+
+    .count {
+        font-weight: 600;
+        font-size: 40px;
+        color: #c8d3da;
+    }
+}
+
+// Typography
+.fs-20 {
+    p {
+        font-size: 20px;
+        @include fluid-steps(font-size, (13px, 14px, 20px)); 
+    }
+}
+
+p {
+    &:last-child {
+        margin-bottom: 0;
+    }
+}
+
+// Margin helpers
+.mb-80 {
+    margin-bottom: 80px;
+    @include fluid-steps(margin-bottom, (20px, 30px, 80px));
+}
+
+// Decorative border
+.border-pattern {
+    position: relative;
+
+    &:after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        inset-inline: 0;
+        width: 100%;
+        height: 120px;
+        -webkit-mask-image: url("../images/ourStory/border-pattern.png");
+        -webkit-mask-size: contain;
+        -webkit-mask-repeat: repeat;
+        background: $white;
+        pointer-events: none;
+        z-index: 0;
+
+        @include media-breakpoint-down(md) {
+            height: 60px;
+        }
+    }
+}
+
+@include media-breakpoint-down(sm) {
+    .partner-section {
+        .swiper-slide {
+            flex-grow: 1 !important;
+
+            .olympic-content {
+                opacity: 1;
+                transform: none;
+            }
+
+            .olympic-card figure {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    }
+}
+
+.web-up {
+    .controls-with-progress {
+        justify-self: unset;
+    }
+    @include media-breakpoint-up(lg) {
+        .pagination-container {
+            position: absolute;
+            bottom: 30px;
+        }
+    }
+}
+
+// NEW
+.olympics-medal {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+
+    .medal-listing {
+        img {
+            height: 69px;
+        }
+        ul {
+            display: flex;
+            align-items: center;
+
+            li {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+        }
+    }
+}
+
+.medal-count {
+    .medal-number {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+        border: 1px solid rgb(4, 61, 86, 20%);
+        color: #769187;
+        font-size: 10px;
+        font-weight: 800;
+        border-radius: 34px;
+        text-align: center;
+        min-width: 30px;
+    }
+}
+
+.medal-number {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.medal-category {
+    &:before {
+        content: "";
+        display: inline-block;
+        width: 26px;
+        height: 1px;
+        background: rgb(0, 0, 0, 10%);
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    figure {
+        padding-inline-start: 4rem;
+    }
+}
+
+.olympics-medal {
+    position: relative;
+}

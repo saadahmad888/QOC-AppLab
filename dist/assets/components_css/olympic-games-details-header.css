@@ -1,0 +1,24 @@
+.olympic-games-details-header {
+  position: relative;
+}
+.olympic-games-details-header .ogd-banner {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  border-bottom: 1px solid #000000;
+}
+.olympic-games-details-header .ogd-banner figure {
+  height: auto;
+  width: 400px;
+  margin: 0 auto;
+}
+@media only screen and (max-width: 767.98px) {
+  .olympic-games-details-header .ogd-banner figure {
+    width: 80%;
+  }
+}
+.olympic-games-details-header .ogd-banner figure img {
+  width: 100%;
+  height: 100%;
+}
+
+/*# sourceMappingURL=olympic-games-details-header.css.map */

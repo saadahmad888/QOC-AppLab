@@ -1,0 +1,51 @@
+.controls-with-progress {
+  display: flex;
+  align-items: center;
+  justify-self: center;
+  gap: 15px;
+  margin-top: 56px;
+}
+@media only screen and (max-width: 767.98px) {
+  .controls-with-progress {
+    margin-top: 20px;
+  }
+}
+.controls-with-progress button {
+  background-color: transparent;
+  border: 0;
+}
+[dir=rtl] .controls-with-progress button img {
+  transform: scaleX(-1);
+}
+.controls-with-progress .progress {
+  width: 300px;
+  height: 4px;
+  background: hsla(198, 91%, 18%, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .controls-with-progress .progress {
+    width: 200px;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .controls-with-progress .progress {
+    width: 180px;
+  }
+}
+@media only screen and (max-width: 1199.98px) {
+  .controls-with-progress .progress {
+    width: 180px;
+  }
+}
+@media only screen and (max-width: 767.98px) {
+  .controls-with-progress .progress {
+    width: 150px;
+  }
+}
+.controls-with-progress .progress .active-progress-bar {
+  height: 100%;
+  width: 0;
+  transition: width 0.4s ease;
+}

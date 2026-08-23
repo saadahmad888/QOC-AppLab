@@ -1,0 +1,136 @@
+.strategy-stakeholders-section {
+    padding-top: 70px;
+    @include fluid-steps(padding-top, (30px, 50px, 50px, 70px));
+    padding-bottom: 70px;
+    @include fluid-steps(padding-bottom, (30px, 50px, 50px, 70px));
+    min-height: 740px;
+    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+        min-height: calc(100% + 10px);
+    }
+    @media only screen and (max-width: 767.98px) {
+        min-height: auto;
+    }
+    .heading {
+        margin-bottom: 65px;
+        @include fluid-steps(margin-bottom, (25px, 35px, 35px, 65px));
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (22px, 22px, 22px, 32px));
+            line-height: 36px;
+            letter-spacing: -2%;
+            text-transform: uppercase;
+            color: #043d56;
+            // @include fluid-steps(margin-bottom, (18px, 20px, 20px, 33px));
+        }
+        p {
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+            line-height: 1.4;
+            letter-spacing: -1px;
+            color: #043d56;
+            width: 75%;
+            @media only screen and (max-width: 991.98px) {
+                width: 100%;
+            }
+        }
+    }
+}
+.stakeholders-image-box {
+    -webkit-mask-image: url("../images/strategy/stakeholder-mask.svg");
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+
+    mask-image: url("../images/strategy/stakeholder-mask.svg");
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+    @media only screen and (max-width: 767.98px) {
+        margin-bottom: 20px;
+    }
+    figure {
+        position: relative;
+        img {
+            width: 100%;
+            height: auto;
+            transition: opacity 0.4s ease;
+        }
+    }
+}
+.stakeholders-item-box {
+    background-color: #fafafa;
+    padding: 36px 40px;
+    @media only screen and (min-width: 1599px) {
+        min-height: 430px;
+    }
+    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+        padding: 25px 22px;
+        min-height: 300px;
+    }
+    @media only screen and (max-width: 767.98px) {
+        padding: 18px 20px;
+        min-height: 260px;
+    }
+}
+.stakeholders-item {
+    padding-bottom: 22px;
+    border-bottom: 1px solid #9bbcc080;
+    margin-bottom: 40px;
+    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+        padding-bottom: 12px;
+        margin-bottom: 20px;
+    }
+    @media only screen and (max-width: 767.98px) {
+        padding-bottom: 12px;
+        margin-bottom: 20px;
+    }
+    cursor: pointer;
+    &:last-child {
+        margin-bottom: 0;
+        padding-bottom: 0;
+        border-bottom: 0;
+    }
+    h5 {
+        font-weight: 800;
+        font-size: 22px;
+        @include fluid-steps(font-size, (14px, 14px, 14px, 22px));
+        text-transform: uppercase;
+        color: #9bbcc0;
+        padding-inline-start: 20px;
+        transition: 1s all ease;
+    }
+    p {
+        font-weight: 500;
+        font-size: 16px;
+        @include fluid-steps(font-size, (12px, 12px, 12px, 16px));
+        text-transform: uppercase;
+        color: #043d56;
+        margin-top: 15px;
+        opacity: 0;
+        height: 0;
+        transition: 1s all ease;
+        padding-inline-start: 20px;
+        margin: 0;
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+    &.active {
+        h5 {
+            padding-inline-start: 0;
+            transition: 0.5s all ease;
+        }
+        p {
+            padding-inline-start: 0;
+            opacity: 1;
+            height: 24px;
+            transition: 0.5s all ease;
+            @media only screen and (max-width: 767.98px) {
+                height: auto;
+            }
+        }
+    }
+}

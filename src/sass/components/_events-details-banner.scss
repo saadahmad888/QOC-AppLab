@@ -1,0 +1,163 @@
+.events-details-banner-section {
+    position: relative;
+    .controls {
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        gap: 10px;
+        // margin-bottom: 30px;
+        position: relative;
+        top: -30px;
+        @media only screen and (max-width: 991.98px) {
+            top: 0;
+            margin-bottom: 30px;
+        }
+        .btn {
+            background-color: #fff;
+            border: 1px solid #464f5d4d;
+            border-radius: 0;
+            padding: 11px 16px;
+
+            height: 44px;
+
+            font-weight: 700;
+            font-size: 16px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 16px));
+            text-transform: uppercase;
+            color: #043d56;
+
+            opacity: 50%;
+
+            &:hover {
+                opacity: 1;
+            }
+
+            @media only screen and (max-width: 575.98px) {
+                height: 30px;
+                padding: 7px 16px;
+            }
+        }
+    }
+    // Scroll Down icons with custom HTML
+    .scroll-indicator {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        // font-family: Arial, sans-serif;
+        color: #ffffff;
+        position: absolute;
+        // bottom: 0;
+        bottom: 20px;
+        inset-inline-start: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        z-index: 3;
+        [dir="rtl"] & {
+            inset-inline-start: unset;
+            inset-inline-end: 50%;
+        }
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            bottom: 20px;
+        }
+        @media only screen and (max-width: 1199.98px) {
+            bottom: 20px;
+        }
+        @media only screen and (max-width: 575.98px) {
+            bottom: -10px;
+        }
+    }
+
+    /* Mouse body */
+    .mouse {
+        width: 24px;
+        height: 48px;
+        border: 2px solid #ffffff;
+        border-radius: 20px;
+        position: relative;
+        box-sizing: border-box;
+    }
+
+    /* Scroll dot */
+    .mouse .wheel {
+        width: 8px;
+        height: 8px;
+        background-color: #ffffff;
+        border-radius: 50%;
+        position: absolute;
+        top: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        animation: scrollWheel 1.6s ease-in-out infinite;
+    }
+
+    /* Text */
+    .scroll-indicator p {
+        font-size: 16px;
+        @include fluid-steps(font-size, (12px, 14px, 16px));
+        font-weight: 500;
+        color: #ffffff;
+        line-height: 1;
+        margin-bottom: 0px;
+    }
+
+    /* Animation */
+    @keyframes scrollWheel {
+        0% {
+            opacity: 0;
+            transform: translate(-50%, 0);
+        }
+        30% {
+            opacity: 1;
+        }
+        60% {
+            opacity: 1;
+            transform: translate(-50%, 14px);
+        }
+        100% {
+            opacity: 0;
+            transform: translate(-50%, 18px);
+        }
+    }
+}
+
+.social-box.with-border {
+    ul {
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        gap: 10px;
+        li {
+            a {
+                width: 44px;
+                height: 44px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border: 1px solid #d5d7da;
+                @media only screen and (max-width: 575.98px) {
+                    width: 30px;
+                    height: 30px;
+                }
+                img {
+                    width: 20px;
+                    height: 20px;
+                    object-fit: contain;
+                    object-position: center center;
+                    opacity: 40%;
+                    transition: 0.3s all ease;
+                    @media only screen and (max-width: 575.98px) {
+                        width: 15px;
+                        height: 15px;
+                    }
+                }
+                &:hover {
+                    img {
+                        opacity: 100%;
+                        transition: 0.3s all ease;
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,266 @@
+doctype html
+html(lang="ar" dir="ltr")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+        title QOC - Meet Our Leaders
+        - var inner_page_header = 'leader'
+    body
+        
+        include ../partials/_header
+        include ../ourLeaders/_ourLeaders-header
+        include ../ourLeaders/_ourLeaders-leadership
+        include ../partials/_footer
+
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+        script(src="assets/js/home.js")
+        script(src="assets/js/custom.js")
+        script(defer src="assets/js/vendor/jQuery-inView.min.js")
+        //- script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(type="importmap").
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module").
+            import { Popover } from 'bootstrap';
+            //- new Popover(document.getElementById('popoverButton'))
+
+        script.         
+            $(function () {
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            });
+
+        script.
+            var thumbs = new Swiper('.calendar-slider', {
+                slidesPerView: 'auto',
+                spaceBetween: 0,
+                centeredSlides: true,
+                loop: true,
+                slideToClickedSlide: true,
+                loopAdditionalSlides: 6,
+
+                on: {
+                    init: function () {
+                        updateActiveList(this);
+                    },
+                    slideChange: function () {
+                        updateActiveList(this);
+                    }
+                }
+            });
+
+            // Function to update active list div
+            function updateActiveList(swiper) {
+                let activeSlide = swiper.slides[swiper.activeIndex];
+                if (!activeSlide) return;
+
+                // read data-animal-type
+                let id = activeSlide.getAttribute("data-calendar-type");
+
+                // remove all active first
+                document.querySelectorAll(".events-list").forEach(el => {
+                    el.classList.remove("active");
+                });
+
+                // if NO data-animal-type → stop here (ALL remain inactive)
+                if (!id) return;
+
+                // activate only the matching one
+                let target = document.getElementById(id);
+                if (target) {
+                    target.classList.add("active");
+                }
+            }
+ 
+            var swiper = new Swiper(".my-swiper-events", {
+                slidesPerView: 2,
+                spaceBetween: 30,
+                pagination: {
+                    el: ".swiper-pagination1",
+                    clickable: true,
+                },
+
+                breakpoints: { 
+                    100: {
+                        slidesPerView: 1,
+                        spaceBetween: 20
+                    }, 
+                    768: {
+                        slidesPerView: 2,
+                        spaceBetween: 20
+                    }
+                }
+            });
+
+        script.
+
+            /*
+            $(document).on('mousemove', function (e) {
+                const x = e.clientX;
+                const y = e.clientY;
+
+                $("#circle1, #circle2, #circle3, #circle4, #circle5").css({
+                    left: x + "px",
+                    top: y + "px",
+                    opacity: 1
+                });
+            });
+
+            $(document).on('mouseleave', function () {
+                $("#circle1, #circle2, #circle3, #circle4, #circle5").css({
+                    opacity: 0
+                });
+            });
+ 
+            const hoverTargets = "a, button, .menu-item, .calendar-slider .swiper-slide";
+ 
+            $(document).on("mouseenter", hoverTargets, function () {
+                $("#circle1, #circle2, #circle3, #circle4, #circle5").addClass("on-active");
+            });
+ 
+            $(document).on("mouseleave", hoverTargets, function () {
+                $("#circle1, #circle2, #circle3, #circle4, #circle5").removeClass("on-active");
+            });
+            */ 
+
+        script.
+
+            const maxNumber = 100;
+            const track = document.getElementById("counterTrack");
+            let current = 0;
+            let intervalId = null;
+
+            function buildNumbers() {
+                track.innerHTML = "";
+                for (let i = 0; i <= maxNumber; i += 4) {
+                    const div = document.createElement("div");
+                    div.className = "counter-number";
+                    div.textContent = i;
+                    track.appendChild(div);
+                }
+            }
+
+            // Move vertical
+            function updatePosition() {
+                const numberHeight = track.firstElementChild.offsetHeight;
+                track.style.transform = `translateY(-${current * numberHeight}px)`;
+            }
+
+            function startRolling() {
+                if (intervalId !== null) return;
+
+                intervalId = setInterval(() => {
+                    const totalItems = track.children.length;
+
+                    if (current >= totalItems - 1) {
+                        clearInterval(intervalId);
+                        intervalId = null;
+                        return;
+                    }
+
+                    current++;
+                    updatePosition();
+
+                }, 150);
+            }
+
+            if (document.querySelectorAll(".counter-wrapper").length) {
+                buildNumbers();
+            };
+ 
+        script.
+            function steps1() { 
+                setTimeout(function () {  
+                    $('body').addClass('show-loader')
+                    
+                    setTimeout(function () {  
+                        if (document.querySelectorAll(".counter-wrapper").length) {
+                            startRolling();
+                        };
+                        setTimeout(function () {  
+                            $('body').addClass('lets-Start');
+                        }, 5000); 
+                    }, 500); 
+                }, 500); 
+
+                if ('scrollRestoration' in history) {
+                    history.scrollRestoration = 'manual';
+                }
+
+                window.addEventListener('load', function () {
+                    window.scrollTo(0, 0);
+                    document.documentElement.scrollTop = 0;
+                    document.body.scrollTop = 0;
+                });
+            }
+             
+            steps1();  
+
+            document.addEventListener("DOMContentLoaded", () => {
+                setTimeout(() => {
+                    const loader = document.querySelector(".page-loader");
+                    if (loader) loader.remove();
+                }, 7000);
+            });
+
+            //- $(document).ready(function () {
+            //-     const $jobTitle = $(".animate-delay");
+            //-     if ($jobTitle.length) {
+            //-         let hasAnimated = false;
+            //-         function handleScroll() {
+            //-         if (!hasAnimated) {
+            //-             hasAnimated = true;
+            //-             setTimeout(() => {
+            //-             $jobTitle.addClass("fade-in-up");
+            //-             }, 400);
+            //-             $(window).off("scroll", handleScroll);
+            //-         }
+            //-         }
+            //-         $(window).on("scroll", handleScroll);
+            //-     }
+            //- });
+
+            document.addEventListener("DOMContentLoaded", () => {
+                const elements = document.querySelectorAll(".home-about-video-holder, .home-about-count, .events-list-animation");
+
+                const observer = new IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("show-in");
+                            obs.unobserve(entry.target); // stop observing after first trigger
+                        }
+                    });
+                }, {
+                    threshold: 0.2
+                });
+
+                elements.forEach(el => observer.observe(el));
+            });
+
+            
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+

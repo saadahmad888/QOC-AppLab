@@ -1,0 +1,85 @@
+.new-details-content-section {
+    .date-box {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        gap: 12px;
+        @media only screen and (max-width: 575.98px) {
+            flex-direction: column;
+            align-items: start;
+            margin-bottom: 30px;
+        }
+        p {
+            position: relative;
+            top: 2px;
+
+            font-size: 18px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 18px));
+            font-weight: 500;
+            opacity: 40%;
+            color: #043d56;
+            margin-bottom: 0;
+            text-transform: uppercase;
+        }
+        .sports-tag-box {
+            margin-bottom: 0;
+            @media only screen and (max-width: 767.98px) {
+                margin-top: 0;
+            }
+            span {
+                background-color: #043d5633;
+                color: #043d56;
+            }
+        }
+    }
+    figure {
+        width: 100%;
+        img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16 / 7;
+            object-fit: cover;
+            margin-bottom: 16px;
+        }
+        figcaption {
+            color: #7f8080;
+        }
+    }
+    p {
+        font-size: 20px;
+        @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+        font-weight: 500;
+        opacity: 80%;
+        color: #043d56;
+        margin-bottom: 40px;
+        @include fluid-steps(margin-bottom, (20px, 30px, 30px, 40px));
+    }
+    .media-kit-box {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        p {
+            font-size: 22px;
+            @include fluid-steps(font-size, (14px, 16px, 16px, 22px));
+            font-weight: 700;
+            color: #043d56;
+            margin-bottom: 0;
+            text-transform: capitalize;
+        }
+        .button-box {
+            display: flex;
+            align-items: center;
+            justify-content: end;
+            gap: 12px;
+            a {
+                background-color: #fff;
+                border: 1px solid #d5d7da;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                padding: 8px 16px;
+            }
+        }
+    }
+}

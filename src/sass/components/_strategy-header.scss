@@ -1,0 +1,16 @@
+.strategy-header-section {
+    @include fluid-steps(padding-top, (30px, 30px, 30px, 30px));
+}
+.strategy-header-description {
+    @include fluid-steps(padding-top, (30px, 40px, 40px, 58px));
+    @include fluid-steps(padding-bottom, (40px, 40px, 40px, 113px));
+    p {
+        font-size: 32px;
+        @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+        font-weight: 700;
+        color: #043d5666;
+        line-height: 1.4;
+        letter-spacing: -1px;
+        margin-bottom: 0;
+    }
+}

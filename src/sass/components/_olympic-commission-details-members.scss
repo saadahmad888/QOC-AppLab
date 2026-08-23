@@ -1,0 +1,124 @@
+.oc-members-section {
+    background-color: #c4b29f1a;
+    padding-bottom: 120px;
+    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+        padding-bottom: 50px;
+    }
+    @media only screen and (max-width: 767.98px) {
+        padding-bottom: 60px;
+    }
+    .heading {
+        margin-bottom: 72px;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            margin-bottom: 45px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+            text-transform: uppercase;
+            color: #043d56;
+        }
+    }
+}
+
+.oc-members-box {
+    background-color: #ffffff;
+    padding: 60px;
+    position: relative;
+    overflow: hidden;
+    @media only screen and (max-width: 767.98px) {
+        padding: 40px 30px;
+    }
+    &::before {
+        content: "";
+        position: absolute;
+        inset-inline-end: 0;
+        top: -50px;
+        inset-inline-start: 1px;
+        width: 100%;
+        height: calc(100% + 20px);
+        background-image: url("../images/olympicCommission/member-graphic.svg");
+        background-size: contain;
+        background-position: right bottom;
+        background-repeat: no-repeat;
+        [dir="rtl"] & {
+            background-position: left bottom;
+            inset-inline-start: 0;
+            inset-inline-end: 1px;
+        }
+    }
+    ul {
+        position: relative;
+        &::before {
+            content: "";
+            position: absolute;
+            top: -20px;
+            inset-inline-start: -2px;
+            width: 19px;
+            height: calc(100% + 20px);
+            background-image: url("../images/olympicCommission/list-line.svg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                width: 16.9px;
+            }
+            @media only screen and (max-width: 767.98px) {
+                width: 15px;
+            }
+        }
+        li {
+            list-style: none;
+            position: relative;
+            padding-inline-start: 50px;
+            // line-height: 1.5;
+            margin-bottom: 40px;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                padding-inline-start: 40px;
+                margin-bottom: 35px;
+            }
+            @media only screen and (max-width: 767.98px) {
+                margin-bottom: 30px;
+                padding-inline-start: 35px;
+            }
+            &::before {
+                content: "";
+                position: absolute;
+                inset-inline-start: -2px;
+                top: 2px;
+                width: 19px;
+                height: 19px;
+                background-image: url("../images/olympicCommission/list-icon.svg");
+                background-size: contain;
+                background-repeat: no-repeat;
+                @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                    width: 16.9px;
+                    height: 16.9px;
+                }
+                @media only screen and (max-width: 767.98px) {
+                    width: 15px;
+                    height: 15px;
+                }
+            }
+            &:last-child {
+                margin-bottom: 0;
+            }
+            p {
+                font-weight: 700;
+                font-size: 18px;
+                @include fluid-steps(font-size, (12px, 14px, 14px, 18px));
+                color: #043d56;
+                margin-bottom: 0;
+            }
+            span {
+                font-weight: 500;
+                font-size: 16px;
+                @include fluid-steps(font-size, (11px, 12px, 12px, 16px));
+                color: #34677e;
+            }
+        }
+    }
+}

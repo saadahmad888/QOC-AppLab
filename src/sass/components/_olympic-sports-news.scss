@@ -1,0 +1,231 @@
+.olympic-sports-news {
+    padding: 100px 0 70px 0;
+    @media only screen and (max-width: 767.98px) {
+        padding: 50px 0 30px 0;
+    }
+    .section-heading {
+        margin-bottom: 45px;
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+            text-transform: uppercase;
+            color: #043d56;
+        }
+        a {
+            font-weight: 500;
+            font-size: 18px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 18px));
+            text-transform: uppercase;
+            text-decoration: underline;
+            text-decoration-style: solid;
+            text-decoration-offset: 0%;
+            text-decoration-thickness: 0%;
+            text-decoration-skip-ink: auto;
+            color: #043d56;
+            margin-inline-start: auto;
+            display: block;
+            width: fit-content;
+        }
+    }
+    .news-slider {
+        overflow: hidden;
+
+        .swiper-wrapper {
+            display: flex;
+        }
+
+        .swiper-slide {
+            height: 100%;
+        }
+    }
+
+    .controls {
+        display: flex;
+        align-items: center;
+        justify-self: center;
+        gap: 15px;
+        margin-top: 56px;
+        @media only screen and (max-width: 767.98px) {
+            margin-top: 20px;
+        }
+        button {
+            background-color: transparent;
+            border: 0;
+            img {
+                [dir="rtl"] & {
+                    transform: scaleX(-1);
+                }
+            }
+        }
+        p {
+            font-size: 16px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 16px));
+            font-weight: 500;
+            margin-bottom: 0;
+            color: #043d56;
+        }
+        .progress {
+            width: 300px;
+            height: 4px;
+            background: hsla(198, 91%, 18%, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+
+            @media (min-width: 1400px) and (max-width: 1599px) {
+                width: 200px;
+            }
+
+            @media (min-width: 1200px) and (max-width: 1399px) {
+                width: 180px;
+            }
+
+            @media only screen and (max-width: 1199.98px) {
+                width: 180px;
+            }
+
+            @media only screen and (max-width: 767.98px) {
+                width: 150px;
+            }
+
+            .active-progress-bar {
+                height: 100%;
+                width: 0;
+                background: #043d56;
+                transition: width 0.4s ease;
+            }
+        }
+    }
+}
+.news-item {
+    width: 100%;
+    height: 455px !important;
+    position: relative;
+    @media (min-width: 1400px) and (max-width: 1599px) {
+        height: 350px !important;
+    }
+    @media (min-width: 1200px) and (max-width: 1399px) {
+        height: 300px !important;
+    }
+    @media only screen and (max-width: 767.98px) {
+        height: auto !important;
+    }
+    @media only screen and (min-width: 767.98px) and (max-width: 1199.98px) {
+        height: 350px !important;
+    }
+    .flag {
+        position: absolute;
+        top: 50px;
+        inset-inline-start: 50px;
+        z-index: 1;
+        width: 28px;
+        aspect-ratio: 28 / 39;
+        object-fit: contain;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            top: 30px;
+            inset-inline-start: 30px;
+        }
+    }
+    .img-box {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        @media only screen and (max-width: 767.98px) {
+            width: 100%;
+            height: auto;
+        }
+        &::before {
+            content: " ";
+            position: absolute;
+            top: 0;
+            inset-inline-start: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #00000052;
+        }
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center center;
+        }
+    }
+    .content-box {
+        position: absolute;
+        bottom: 50px;
+        inset-inline-start: 50px;
+        width: 70%;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            bottom: 20px;
+            inset-inline-start: 30px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            position: relative;
+            bottom: unset;
+            inset-inline-start: unset;
+            width: 100%;
+        }
+        .tag-box {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: start;
+            flex-wrap: wrap;
+            gap: 10px;
+            @media only screen and (max-width: 767.98px) {
+                margin-bottom: 10px;
+                margin-top: 30px;
+            }
+            span {
+                padding: 4px 7px;
+                background-color: #ffffff33;
+                border-radius: 50rem;
+                font-weight: 500;
+                font-size: 13px;
+                @include fluid-steps(font-size, (10px, 10px, 10px, 13px));
+                text-transform: uppercase;
+                color: #fff;
+                @media only screen and (max-width: 767.98px) {
+                    background-color: #043d562f;
+                    color: #043d56;
+                }
+            }
+        }
+        h4 {
+            font-weight: 800;
+            font-size: 24px;
+            @include fluid-steps(font-size, (14px, 16px, 16px, 24px));
+            color: #fff;
+            margin-bottom: 15px;
+            @include fluid-steps(margin-bottom, (12px, 12px, 12px, 15px));
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            line-clamp: 2;
+            @media only screen and (max-width: 767.98px) {
+                color: #043d56;
+            }
+        }
+        p {
+            font-weight: 500;
+            font-size: 16px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 16px));
+            color: #fff;
+            margin-bottom: 0;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            line-clamp: 2;
+            @media only screen and (max-width: 767.98px) {
+                color: #043d56;
+            }
+        }
+    }
+}

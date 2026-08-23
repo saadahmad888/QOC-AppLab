@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <noscript>
+      <link rel="stylesheet" href="assets/_css/app.css">
+    </noscript>
+    <title>QOC</title>
+  </head>
+  <body>
+    <header class="header inner-pages-header"> 
+      <div class="container-lg">
+        <div class="row navbar navbar-expand-lg">
+          <div class="col"><a href="#"> <img class="img-fluid logo-img" src="assets/images/Logo-dark.svg" alt="Qatar Olympic Committee"></a></div>
+          <div class="col-auto d-flex">
+            <button class="header-menu-btn" type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop"><span>Menu</span></button>
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+              <div class="header-menu">
+                <ul class="navbar-nav mx-auto">
+                  <li class="nav-item"><a class="nav-link active" data-menu="about" aria-current="page" href="#">About Us</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#" data-menu="sports">sports hub</a></li>
+                  <li class="nav-item"><a class="nav-link" href="our-athletes.html">Athletes Zone  </a></li>
+                  <li class="nav-item"><a class="nav-link" href="media-center.html">Media Center</a></li>
+                  <li class="nav-item"><a class="nav-link" href="/index.html">Contact Us </a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="header-right d-flex align-items-center gap-2 px-3"><a class="btn-search" href="#">Search  </a>
+              <div class="dropdown">
+                <button class="btn-accessibility dropdown-toggle" id="btnAccessibility" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true" aria-controls="accessibilityMenu" aria-label="Open accessibility options"></button>
+                <div class="dropdown-menu dropdown-menu-end p-3" id="accessibilityMenu" aria-labelledby="btnAccessibility" role="menu">
+                  <h6 class="dropdown-header text-uppercase text-center mb-3">Accessibilities</h6>
+                  <div class="accessibility-category">
+                    <p class="small text-muted">Font Size</p>
+                    <div class="btn-group" role="group" aria-label="Font size controls">
+                      <button class="btn btn-outline-secondary btn-sm decreasetext" type="button" aria-label="Decrease font size" title="Decrease font size (A−)" role="menuitem">A−</button>
+                      <button class="btn btn-outline-secondary btn-sm resettext" type="button" aria-label="Reset font size" title="Reset font size (A)" role="menuitem">A</button>
+                      <button class="btn btn-outline-secondary btn-sm increasetext" type="button" aria-label="Increase font size" title="Increase font size (A+)" role="menuitem">A+</button>
+                    </div>
+                  </div>
+                </div>
+              </div><a class="btn-language" href="#">EN</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="search-box">
+      <div class="container-lg">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-10 col-12">
+            <div class="input-box mb-50px">
+              <input type="text" placeholder="Search">
+              <button type="button"><img src="assets/images/icons/times.svg" alt="arrow"></button>
+            </div>
+            <div class="quick-search-box"><a class="quick-search" href="#">Qatar National Sports day<img src="assets/images/icons/search-arrow.svg" alt="arrow"></a><a class="quick-search" href="#">QOC half marathon<img src="assets/images/icons/search-arrow.svg" alt="arrow"></a><a class="quick-search" href="#">CHI Al Shaqab<img src="assets/images/icons/search-arrow.svg" alt="arrow"></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="staticBackdrop" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog modal-fullscreen menu-modal">
+        <div class="modal-content d-flex flex-row">
+          <div class="menu-modal-left pt-5"> <a href="/"><img class="img-fluid" src="assets/images/logo.svg" alt="doha bank logo"></a></div>
+          <div class="modal-content-inner">
+            <div class="d-flex justify-content-end"><a class="btn-close-holder" type="button" data-bs-dismiss="modal" aria-label="Close">
+                 Close<span class="btn-close"></span></a></div>
+            <div class="modal-body pt-5">
+              <div class="row">
+                <div class="col-lg-8">
+                  <h6 class="fw-500 pb-4 ls-4 text-menu-1"> MENU </h6>
+                  <div class="menu-modal-link-1">
+                    <ul class="pb-xl-5">
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="about" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>About QOC</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Our Story</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Message From The President</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Meet Our Leaders</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>QOC Team</span></a></li>
+                            <li class="nav-item"> <a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>QOC Strategy</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Policies</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Awards And Achievements</span></a></li>
+                          </ul>
+                          <div class="pt-4 sub-item-box">
+                            <figure> <img src="assets/images/event3.png" alt="events" width="150"></figure>
+                            <h5 class="text-menu-2 fw-400">Inspiring Generations </h5>
+                            <p class="text-menu-3 medium-text"> For 45 years, Qatar has inspired future generations, ignited dreams, and propelled athletes towards greatness.             </p>
+                          </div>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="sports" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>sports hub</span></a>
+                        <div class="dropdown-menu custom-flyout sports-hub">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Olympic Sports</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Commissions</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>National Federations</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Events</span></a></li>
+                          </ul>
+                          <div class="sports-box mt-auto">
+                            <div class="sports-box-head">
+                              <h2>OLYMPIC SPORTS</h2><a href="#">View All</a>
+                            </div>
+                            <div class="sports-slider-wrapper">
+                              <div class="swiper-btn prev-btn"><img src="assets/images/icons/left-arrow-blue.svg" alt=""></div>
+                              <div class="swiper sports-swiper">
+                                <div class="swiper-wrapper">
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo1.svg" alt="">
+                                    <p>Basket Ball</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo2.svg" alt="">
+                                    <p>Athletics</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo3.svg" alt="">
+                                    <p>Cycling</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo4.svg" alt="">
+                                    <p>Test</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo5.svg" alt="">
+                                    <p>Test 3</p>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="swiper-btn next-btn"><img src="assets/images/icons/left-arrow-blue.svg" alt=""></div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Sports Participation</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Olympic Games</span></a></li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="capital" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Doha Capital of Sport</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Major Events</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Sports Facilities</span></a></li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="capital" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Get Involved</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Local & International Partnerships </span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Programs & Initiatives</span></a></li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="nav-item d-lg-none"><a class="menu-link" href="https://www.google.com" role="button"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Mobile Menu 1</span></a></li>
+                      <li class="nav-item d-lg-none"><a class="menu-link" href="https://www.google.com" role="button"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Mobile Menu 2</span></a></li>
+                      <li class="nav-item d-lg-none"><a class="menu-link" href="https://www.google.com" role="button"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Mobile Menu 3</span></a></li>
+                    </ul>
+                  </div>
+                  <div class="menu-modal-link-3 pt-xl-5"><a class="nav-link" href="#">Annual Reports</a><a class="nav-link" href="#">Sponsors </a><a class="nav-link" href="#">Join Our Team</a><a class="nav-link" href="#">Supplier Registration</a></div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer pt-5 pb-3">
+              <div class="col mt-4 mt-lg-0">
+                <h6 class="fw-400 text-menu-1 text-uppercase pb-3">Follow Us</h6>
+                <ul class="menu-modal-link-4">
+                  <li><a href="#">
+                       X<img src="assets/images/icons/xIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       LinkedIn<img src="assets/images/icons/LinkedinIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       Facebook<img src="assets/images/icons/facebookIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       Instagram<img src="assets/images/icons/instagramIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       Youtube<img src="assets/images/icons/youtubeIcon.svg" alt=""></a></li>
+                </ul>
+              </div>
+              <div class="col-auto"><a class="menu-social" href="#"> 
+                  <figure> <img src="assets/images/icons/callIcon.svg" alt="events"></figure><span>+947 000000</span></a><a class="menu-social" href="#"> 
+                  <figure> <img src="assets/images/icons/mailIcon.svg" alt="events"></figure><span>test@gmail.com</span></a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="inner-page-heading-section">
+      <div class="container-lg">
+        <div class="row">
+          <div class="col-12">
+            <h2><span>  QOC</span>  Policies</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+    <ul class="nav nav-tabs policy-tabs" id="policyTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="tab-1" data-bs-toggle="tab" data-bs-target="#tab-pane-1" type="button" role="tab" aria-controls="tab-pane-1" aria-selected="true">Event Sustainability Development</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tab-2" data-bs-toggle="tab" data-bs-target="#tab-pane-2" type="button" role="tab" aria-controls="tab-pane-2" aria-selected="false">Sustainable  Procurement</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tab-3" data-bs-toggle="tab" data-bs-target="#tab-pane-3" type="button" role="tab" aria-controls="tab-pane-3" aria-selected="false">Knowledge Management</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tab-4" data-bs-toggle="tab" data-bs-target="#tab-pane-4" type="button" role="tab" aria-controls="tab-pane-4" aria-selected="false">Integrated Management System     </button>
+      </li>
+    </ul>
+    <div class="tab-content" id="policyTabContent">
+      <div class="tab-pane fade show active" id="tab-pane-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+        <section class="inner-banner-text">
+          <div class="container-lg">
+            <div class="row justify-content-center">
+              <div class="col-lg-11 col-lg-9">
+                <p>Since 1979, the Qatar Olympic Committee has been leading the Olympic Movement in Qatar. It is one of 205 National Olympic Committees currently <span>recognized by the International Olympic Committee.</span></p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="inner-banner"> 
+          <figure class="inner-banner-fig"><img src="assets/images/policies-1.png" alt="policy"></figure>
+        </section>
+        <section class="policy-area-block">
+          <div class="container-lg">
+            <div class="row justify-content-center gx-0">
+              <div class="col-lg-9 col-xxl-8"> 
+                <div class="policy-area-content">
+                  <p>At the heart of major sports events, <span>QOC </span>committed to driving change and leading sustainable sport development in Qatar, striving for sport  with purpose. QOC acknowledges its responsibility to demonstrate leadership in event sustainability management by conducting its event-related activities in alignment with the  <span>ISO 20121:2012 standard, </span>as certified by Bureau Veritas.</p>
+                </div>
+                <div class="row policy-area-focus mb-3 mb-lg-5">
+                  <div class="col-md"> 
+                    <h3>
+                      Our Areas of <br>Focus</h3>
+                  </div>
+                  <div class="col-auto">
+                    <p>Our focus areas ensure that every initiative aligns with Olympic values, global.</p>
+                  </div>
+                </div>
+                <div class="core-grid">
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-1.svg')"></span></div>
+                    <h3>Compliance & Governance</h3>
+                    <p>Adhering to IOC standards, laws and best practices.</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-2.svg')"></span></div>
+                    <h3>Excellence in Event Management</h3>
+                    <p>Our approach covers the full event cycle—concept to execution,</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-3.svg')"></span></div>
+                    <h3>United Nations Sustainable Development Goals (SDGs)</h3>
+                    <p>We strive to reduceenvironmental impact.</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-4.svg')"></span></div>
+                    <h3>Economic Growth</h3>
+                    <p>Reducing environmental impact, promoting economic growth.</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-5.svg')"></span></div>
+                    <h3>Supply Chain Management</h3>
+                    <p>Embedding sustainability throughout our supply chain management.</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-6.svg')"></span></div>
+                    <h3>Support and feedback</h3>
+                    <p>Engaging in continuous dialogue with stakeholders and all interested parties.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="policy-objectives">
+          <div class="container-lg">
+            <div class="row justify-content-center">
+              <div class="col-lg-11 col-xl-8">
+                <div class="row policy-area-focus mb-3 mb-lg-5">
+                  <div class="col-md"> 
+                    <h3>
+                      Our Commitment to <br>Event Sustainability</h3>
+                  </div>
+                  <div class="col-auto">
+                    <p>Our focus areas ensure that every initiative aligns with Olympic values, global.</p>
+                  </div>
+                </div>
+                <div class="policy-faq-box">
+                  <div class="accordion" id="accordionFAQ">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">Does event sustainability mean for QOC</button>
+                      </h2>
+                      <div class="accordion-collapse collapse show" id="collapseOne" aria-labelledby="headingOne" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 1</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">How does QOC reduce the environmental impact of its events</button>
+                      </h2>
+                      <div class="accordion-collapse collapse" id="collapseTwo" aria-labelledby="headingTwo" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 2</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">What steps are taken to ensure economic sustainability</button>
+                      </h2>
+                      <div class="accordion-collapse collapse" id="collapseThree" aria-labelledby="headingThree" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 3</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingFour">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">How do events contribute to community development</button>
+                      </h2>
+                      <div class="accordion-collapse collapse" id="collapseFour" aria-labelledby="headingFour" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 4</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingFive">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">Does QOC align with global sustainability standards</button>
+                      </h2>
+                      <div class="accordion-collapse collapse" id="collapseFive" aria-labelledby="headingFive" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 5</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingSix">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">How is sustainability measured after an event</button>
+                      </h2>
+                      <div class="accordion-collapse collapse" id="collapseSix" aria-labelledby="headingSix" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 6</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="policy-for">
+                  <div class="row align-items-center g-3 g-lg-0">
+                    <div class="col-lg">
+                      <h4>Policy for All</h4>
+                      <p>This policy is communicated to all QOC employees and publicly available.</p>
+                    </div>
+                    <div class="col-lg-auto policy-for-border">
+                      <div class="policy-for-action">
+                        <button class="btn btn-download"><img src="assets/images/icons/download-new.svg" alt="download pdf">Download PDF</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="tab-pane fade" id="tab-pane-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0"> 
+        <section class="inner-banner-text">
+          <div class="container-lg">
+            <div class="row justify-content-center">
+              <div class="col-lg-11 col-lg-9">
+                <p>The Qatar Olympic Committee (QOC) is committed to acting responsibly and contributing to <span>sustainable development, </span>in alignment with the United Nations Sustainable Development Goals (SDGs).</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="inner-banner"> 
+          <figure class="inner-banner-fig"><img src="assets/images/policies-2.png" alt="policy"></figure>
+        </section>
+        <section class="policy-area-block">
+          <div class="container-lg">
+            <div class="row justify-content-center">
+              <div class="col-lg-9">
+                <div class="policy-area-content"> 
+                  <p>Our <span>Commitment at QOC </span>Procurement Department acknowledges its responsibility to uphold and promote sustainability by embedding it into every procurement process and decision. This is driven by a clear set of principles, objectives, and a unified statement of intent.</p>
+                </div>
+                <div class="row policy-area-focus mb-3 mb-lg-5">
+                  <div class="col-lg"> 
+                    <h3>
+                      Our <br>Principles</h3>
+                  </div>
+                  <div class="col-auto">
+                    <p>Guide every decision, ensuring fairness, accountability, and sustainable.</p>
+                  </div>
+                </div>
+                <div class="core-grid">
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-7.svg')"></span></div>
+                    <h3>Accountability</h3>
+                    <p>We prioritize ethical leadership, ensuring compliance.</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-8.svg')"></span></div>
+                    <h3>Transparency</h3>
+                    <p>Our approach covers the full event cycle—concept, execution, and legacy.</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-9.svg')"></span></div>
+                    <h3>Ethical Behavior</h3>
+                    <p>We strive to reduce environmental impact while fostering growth.</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-10.svg')"></span></div>
+                    <h3>Respect for Human Rights</h3>
+                    <p>Reducing environmental impact</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-11.svg')"></span></div>
+                    <h3>Innovative Solutions</h3>
+                    <p>Embedding sustainability throughout our supply chain management.</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-12.svg')"></span></div>
+                    <h3>Focus on Needs</h3>
+                    <p>Engaging in continuous dialogue with stakeholders and all interested parties.                                     </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="policy-objectives">
+          <div class="container-lg">
+            <div class="row justify-content-center">
+              <div class="col-lg-11 col-xl-9">
+                <div class="row policy-area-focus mb-3 mb-lg-5">
+                  <div class="col-lg"> 
+                    <h3>
+                      Our <br>Objectives</h3>
+                  </div>
+                  <div class="col-auto">
+                    <p>Our focus areas ensure that every initiative aligns with Olympic values, global.</p>
+                  </div>
+                </div>
+                <div class="policy-faq-box mb-5">
+                  <div class="accordion" id="accordionFAQ">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingOnee">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOnee" aria-expanded="true" aria-controls="collapseOnee">Improve Environmental, Social, and Financial Outcomes</button>
+                      </h2>
+                      <div class="accordion-collapse collapse show" id="collapseOnee" aria-labelledby="headingOnee" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 1</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingTwoo">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwoo" aria-expanded="false" aria-controls="collapseTwoo">Reduce Supply Chain Risks</button>
+                      </h2>
+                      <div class="accordion-collapse collapse" id="collapseTwoo" aria-labelledby="headingTwoo" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 2</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingThreee">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThreee" aria-expanded="false" aria-controls="collapseThreee">Empower Employees</button>
+                      </h2>
+                      <div class="accordion-collapse collapse" id="collapseThreee" aria-labelledby="headingThreee" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 3</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingFourr">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFourr" aria-expanded="false" aria-controls="collapseFourr">Influence Partners and Sponsors</button>
+                      </h2>
+                      <div class="accordion-collapse collapse" id="collapseFourr" aria-labelledby="headingFourr" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 4</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingFivee">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFivee" aria-expanded="false" aria-controls="collapseFivee">Collaborate for Responsible Events</button>
+                      </h2>
+                      <div class="accordion-collapse collapse" id="collapseFivee" aria-labelledby="headingFivee" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 5</div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingSixx">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSixx" aria-expanded="false" aria-controls="collapseSixx">Provide Guidance and Tools</button>
+                      </h2>
+                      <div class="accordion-collapse collapse" id="collapseSixx" aria-labelledby="headingSixx" data-bs-parent="#accordionFAQ">
+                        <div class="accordion-body">Content 6</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="row policy-area-focus mb-3 mb-lg-5 pt-3 pt-lg-5">
+                  <div class="col-lg"> 
+                    <h3>
+                      Preferred <br>Supplier Practices</h3>
+                  </div>
+                  <div class="col-auto">
+                    <p>We collaborate with trusted suppliers who share our values of integrity</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-lg-4"> 
+                    <div class="practice-box">
+                      <div class="practice-box-head">
+                        <figure> <img src="assets/images/environmental-impact.svg" alt="environmental impact"></figure>
+                        <p>Environmental Impact</p>
+                      </div>
+                      <div class="practice-box-body">
+                        <ul class="list-default">
+                          <li>Conserve energy, water, and raw materials</li>
+                          <li>Minimize waste generation and packaging</li>
+                          <li>Reduce carbon footprint</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4"> 
+                    <div class="practice-box">
+                      <div class="practice-box-head">
+                        <figure> <img src="assets/images/community-benefits.svg" alt="community benefits"></figure>
+                        <p>Community Benefits</p>
+                      </div>
+                      <div class="practice-box-body">
+                        <ul class="list-default">
+                          <li>Comply with ILO human rights and labor standards</li>
+                          <li>Ensure no slavery or human trafficking in supply chains</li>
+                          <li>Implement social responsibility initiatives</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-lg-4"> 
+                    <div class="practice-box">
+                      <div class="practice-box-head">
+                        <figure> <img src="assets/images/economic-growth.svg" alt="economic growth"></figure>
+                        <p>Economic Growth</p>
+                      </div>
+                      <div class="practice-box-body">
+                        <ul class="list-default">
+                          <li>Supporting job creation and enabling opportunities for SMEs and social enterprises.</li>
+                          <li>Considering life-cycle cost in the evaluation of products and services.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="policy-ims"> 
+                  <figure><img src="assets/images/ims.svg" alt="ims"></figure>
+                  <aside>   
+                    <h4>Integrated Management System (IMS) Commitment</h4>
+                    <p>In pursuit of sustainable sport development, QOC further commits to:</p>
+                    <ul class="list-style-1">
+                      <li>Applying a planning and coordination approach that meets stakeholder satisfaction and complies with all legal IMS requirements to improve facility utilization, sports performance, and community engagement.</li>
+                      <li>Enhancing client satisfaction across QOC operations.</li>
+                      <li>Implementing effective planning to prevent injury and ill-health for individuals working under QOC’s control.</li>
+                      <li>Minimizing pollution and reducing the use of natural resources and waste wherever appropriate.</li>
+                      <li>Ensuring continual improvement by setting ambitious, realistic goals and regularly reviewing performance indicators.</li>
+                    </ul>
+                  </aside>
+                </div>
+                <div class="policy-download">
+                  <div class="row justify-content-between">
+                    <div class="col-lg-6">
+                      <p>Download the complete QOC Procurement Policy, including all principles, objectives, and commitments.r Olympic Committee</p>
+                    </div>
+                    <div class="col-auto">
+                      <button class="btn btn-download"><img src="assets/images/icons/download-new.svg" alt="download pdf">Download PDF</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="tab-pane fade" id="tab-pane-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0">
+        <section class="inner-banner-text">
+          <div class="container-lg">
+            <div class="row justify-content-center">
+              <div class="col-lg-11 col-lg-9">
+                <p>In alignment with the Qatar Olympic Committee’s (QOC) vision to achieve sustainable sports development, the Committee is committed to applying the principles of <span>Knowledge Management (KM)</span></p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="inner-banner"> 
+          <figure class="inner-banner-fig"><img src="assets/images/policies-3.png" alt="policy"></figure>
+        </section>
+        <section class="policy-area-block">
+          <div class="container-lg">
+            <div class="row justify-content-center">
+              <div class="col-lg-9">
+                <div class="policy-area-content"> 
+                  <p><span>Knowledge Management (KM) </span>effectively and efficiently across all initiatives and institutional operations. These efforts aim to produce, disseminate, and protect knowledge, develop human capital, and enhance knowledge transfer through the following commitments.</p>
+                </div>
+                <div class="row policy-area-focus mb-3 mb-lg-5">
+                  <div class="col-lg"> 
+                    <h3>
+                      Our Areas of <br>Focus</h3>
+                  </div>
+                  <div class="col-auto">
+                    <p>Our focus areas ensure that every initiative aligns with Olympic values.</p>
+                  </div>
+                </div>
+                <div class="core-grid">
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-13.svg')"></span></div>
+                    <h3>System Implementation & Resources</h3>
+                    <p>Developing and maintaining a Knowledge Management (KM).</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-14.svg')"></span></div>
+                    <h3>Sustainability of Knowledge</h3>
+                    <p>Preserving, sharing, disseminating knowledge</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-15.svg')"></span></div>
+                    <h3>Employee Engagement</h3>
+                    <p>Actively involving all employees in shaping QOC’s knowledge</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-16.svg')"></span></div>
+                    <h3>Balance & Protection</h3>
+                    <p>Ensuring knowledge is shared responsibly without compromising</p>
+                  </div>
+                  <div class="core-item">
+                    <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-17.svg')"></span></div>
+                    <h3>Compliance & Improvement</h3>
+                    <p>Meeting all regulatory requirements, conducting regular performance</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="policy-objectives">
+          <div class="container-lg">
+            <div class="row justify-content-center">
+              <div class="col-lg-9">     
+                <div class="policy-ims"> 
+                  <figure><img src="assets/images/ims.svg" alt="ims"></figure>
+                  <aside>   
+                    <h4>Integrated Management System (IMS) Commitment</h4>
+                    <p>In pursuit of sustainable sport development, QOC further commits to:</p>
+                    <ul class="list-style-1">
+                      <li>Applying a planning and coordination approach that meets stakeholder satisfaction and complies with all legal IMS requirements to improve facility utilization, sports performance, and community engagement.</li>
+                      <li>Enhancing client satisfaction across QOC operations.</li>
+                      <li>Implementing effective planning to prevent injury and ill-health for individuals working under QOC’s control.</li>
+                      <li>Minimizing pollution and reducing the use of natural resources and waste wherever appropriate.</li>
+                      <li>Ensuring continual improvement by setting ambitious, realistic goals and regularly reviewing performance indicators.</li>
+                    </ul>
+                  </aside>
+                </div>
+                <div class="policy-download">
+                  <div class="row justify-content-between">
+                    <div class="col-lg-6">
+                      <p>Download the complete QOC Procurement Policy, including all principles, objectives, and commitments.r Olympic Committee</p>
+                    </div>
+                    <div class="col-auto">
+                      <button class="btn btn-download"><img src="assets/images/icons/download-new.svg" alt="download pdf">Download PDF</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="tab-pane fade" id="tab-pane-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0">
+        <section class="inner-banner-text">
+          <div class="container-lg">
+            <div class="row justify-content-center">
+              <div class="col-lg-11 col-lg-9">
+                <p>Qatar Olympic Committee (QOC) are firmly committed to adopting best practices that promote <span>excellence, safety, </span>and <span>environmental responsibility </span>across all operations.                                                              </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="inner-banner"> 
+          <figure class="inner-banner-fig"><img src="assets/images/policies-4.png" alt="policy"></figure>
+        </section>
+        <section class="policy-area-block integrated-mg">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <div class="policy-area-content"> 
+                <p>In our pursuit of sustainable sport development, we at the <span>Qatar Olympic Committee (QOC) </span>are firmly committed to adopting best practices that promote excellence, safety, and environmental responsibility across all operations.</p>
+              </div>
+              <div class="core-grid">
+                <div class="core-item">
+                  <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-18.svg')"></span></div>
+                  <h3>Planning & Compliance</h3>
+                  <p>Adopting coordinated planning that ensures client satisfaction, legal IMS compliance.</p>
+                </div>
+                <div class="core-item">
+                  <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-19.svg')"></span></div>
+                  <h3>Stakeholder Satisfaction</h3>
+                  <p>Enhancing the experience of clients and stakeholders through inclusive .</p>
+                </div>
+                <div class="core-item">
+                  <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-20.svg')"></span></div>
+                  <h3>Health & Safety</h3>
+                  <p>Implementing measures to prevent injury and ill-health for all under QOC’s authority.</p>
+                </div>
+                <div class="core-item">
+                  <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-21.svg')"></span></div>
+                  <h3>Environmental Responsibility</h3>
+                  <p>Applying pollution prevention, resource conservation.</p>
+                </div>
+                <div class="core-item">
+                  <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-22.svg')"></span></div>
+                  <h3>Continuous Improvement</h3>
+                  <p>Setting ambitious targets, tracking performance, and reviewing KPIs.</p>
+                </div>
+                <div class="core-item">
+                  <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-23.svg')"></span></div>
+                  <h3>Employee Development</h3>
+                  <p>Empowering employees through continuous professional and personal.</p>
+                </div>
+                <div class="core-item">
+                  <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-24.svg')"></span></div>
+                  <h3>Awareness & Accountability</h3>
+                  <p>Ensuring everyone understands the IMS policy, responsibilities, and compliance expectations</p>
+                </div>
+                <div class="core-item">
+                  <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-25.svg')"></span></div>
+                  <h3>Hazard Elimination</h3>
+                  <p>Reducing OH&S risks and maintaining a safe workplace.</p>
+                </div>
+                <div class="core-item">
+                  <div class="core-icon-wrap"><span class="icon" style="-webkit-mask-image:url('assets/images/icons/policy-26.svg')"></span></div>
+                  <h3>Consultation & Participation</h3>
+                  <p>Fostering open dialogue and active participation among workers                               </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="footerTop">
+        <div class="container CustomContainer">
+          <div class="row">
+            <div class="col-lg-6 col-md-6 col-12">
+              <div class="LogoBoxMain">
+                <div class="LogoBox"><a href=""><img src="assets/images/QOCLogo.svg" alt="QOCLogo"></a></div>
+                <div class="LogoBox">
+                  <p class="text">Team Qatar Official Supporters</p><a href=""><img src="assets/images/DohaBankLogo.svg" alt="DohaBankLogo"></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-12">
+              <div class="subscribeBox">
+                <p class="subscribeTitle">Subscribe</p>
+                <p class="subscribeDesc">Get updates on inspiring journeys </p>
+                <div class="input-group">
+                  <input class="form-control" type="text" placeholder="Type your mail" aria-describedby="basic-addon2"><span class="input-group-text" id="basic-addon2">
+                    <button><img src="assets/images/icons/RightArrowWhite.svg" alt=""></button></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footerMain">
+        <div class="container CustomContainer">
+          <div class="row row-cols-lg-5 row-cols-md-3 row-cols-2">
+            <div class="col">
+              <div class="footerLinkBox">
+                <p class="title">Quick Links
+                  <ul>
+                    <li><a href="">Contact Us</a></li>
+                    <li><a href="">Athlete Zone</a></li>
+                    <li><a href="">Supplier Registration</a></li>
+                    <li><a href="">Qatar Anti-Doping</a></li>
+                  </ul>
+                </p>
+              </div>
+              <div class="footerLinkBox">
+                <ul>
+                  <li><img class="w-100" src="assets/images/iso-logo.svg" alt="ISO Logo"></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col">
+              <div class="footerLinkBox">
+                <p class="title">About
+                  <ul>
+                    <li><a href="">Our Story</a></li>
+                    <li><a href="">Message from the President</a></li>
+                    <li><a href="">Meet Our Leaders</a></li>
+                    <li><a href="">QOC Team</a></li>
+                    <li><a href="">QOC Strategy</a></li>
+                    <li><a href="">Policies</a></li>
+                    <li><a href="">Awards & Achievements </a></li>
+                  </ul>
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="footerLinkBox">
+                <p class="title">Doha the capital of sport
+                  <ul>
+                    <li><a href="">Major Events</a></li>
+                    <li><a href="">Sports facilities</a></li>
+                  </ul>
+                </p>
+              </div>
+              <div class="footerLinkBox">
+                <p class="title">Sports Hub
+                  <ul>
+                    <li><a href="">Olympic Sports</a></li>
+                    <li><a href="">Commissions</a></li>
+                    <li><a href="">National Federations</a></li>
+                    <li><a href="">Events</a></li>
+                  </ul>
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="footerLinkBox">
+                <p class="title">Media Center
+                  <ul>
+                    <li><a href="">Gallery</a></li>
+                    <li><a href="">News</a></li>
+                  </ul>
+                </p>
+              </div>
+              <div class="footerLinkBox">
+                <p class="title">Get Involved
+                  <ul>
+                    <li><a href="">Local & International partnership</a></li>
+                    <li><a href="">Programs & Initiatives </a></li>
+                  </ul>
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="footerLinkBox">
+                <p class="title">General Links
+                  <ul>
+                    <li><a href="">Annual Report</a></li>
+                    <li><a href="">Join Our Team</a></li>
+                    <li><a href="">Sponsors</a></li>
+                  </ul>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footerMarqueeBox">
+        <p class="marqueeText">Sport for life<span class="marqueeDuplicate">Sport for life</span><span class="marqueeDuplicate">Sport for life</span><span class="marqueeDuplicate">Sport for life</span><span class="marqueeDuplicate">Sport for life</span></p>
+      </div>
+      <div class="footerBottom">
+        <div class="container CustomContainer">
+          <div class="row bdrTop">
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="footerBottomLinkBox"><a href="">Teams and Condtitions</a><span>| </span><a href="">Privacy and Policy</a></div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="socialBox">
+                <ul>
+                  <li><a href=""><img src="assets/images/icons/xIcon.svg" alt=""></a></li>
+                  <li><a href=""><img src="assets/images/icons/LinkedinIcon.svg" alt=""></a></li>
+                  <li><a href=""><img src="assets/images/icons/facebookIcon.svg" alt=""></a></li>
+                  <li><a href=""><img src="assets/images/icons/instagramIcon.svg" alt=""></a></li>
+                  <li><a href=""><img src="assets/images/icons/youtubeIcon.svg" alt=""></a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="copyRightBox">
+                <p>© Qatar Olympic Committee 2025 </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
+    <script src="assets/js/vendor/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="assets/js/home.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script defer src="assets/js/vendor/jQuery-inView.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script type="importmap">
+      {
+          "imports": {
+              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+          }
+      }
+    </script>
+    <script type="module">
+      import { Popover } from 'bootstrap';
+      //- new Popover(document.getElementById('popoverButton'))
+      
+    </script>
+    <script>
+      $(function () {
+          $('[data-bs-toggle="tooltip"]').tooltip();
+      });
+    </script>
+  </body>
+</html>

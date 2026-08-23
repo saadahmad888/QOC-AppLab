@@ -1,0 +1,287 @@
+// .OurLeaderHeader {
+// }
+.leader-info-box-designed {
+    background-image: url("../images/ourLeaders/headerBg.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 331px;
+    // overflow: hidden;
+    padding: 15px;
+    margin: 150px 0 160px 0;
+    @include fluid-steps(margin-bottom, (100px, 300px, 300px, 300px));
+
+    @media only screen and (min-width: 1600px) {
+        // height: 424px;
+        height: 369px;
+        width: 87.5%;
+        margin: 130px auto 150px auto;
+        padding: 19px;
+        @include fluid-steps(margin-bottom, (100px, 300px, 300px, 300px));
+    }
+    @media only screen and (min-width: 991.98px) and (max-width: 1499.98px) {
+        border-radius: 50rem;
+        background-size: cover;
+    }
+    @media only screen and (max-width: 991.98px) {
+        background-image: none;
+        background-size: cover;
+        height: auto;
+        width: 100%;
+        padding: 50px 0 100px 0;
+        margin: 0;
+    }
+    .content-side {
+        background-color: #fff;
+        height: 100%;
+        // border-top-right-radius: 50rem;
+        // border-bottom-right-radius: 50rem;
+        border-start-end-radius: 50rem;
+        border-end-end-radius: 50rem;
+        overflow: hidden;
+        // padding: 50px 120px 50px 50px;
+        padding-block: 50px;
+        padding-inline-start: 50px;
+        padding-inline-end: 120px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        // width: calc(100% + 25px);
+        // margin-inline-start: -25px;
+        @media only screen and (min-width: 1600px) {
+            // height: 380px;
+            height: 330px;
+            width: calc(100% + 25px);
+            margin-inline-start: -25px;
+        }
+        // MacBook Query
+        @media only screen and (width: 1470px) {
+            height: calc(100% - 32px) !important;
+            width: 100%;
+            margin-inline-start: 0;
+        }
+        @media only screen and (max-width: 991.98px) {
+            border-radius: 0;
+            padding: 0;
+            width: 100%;
+            margin-inline-start: 0;
+        }
+        @media only screen and (max-width: 575.98px) {
+            padding-top: 0px;
+            padding-bottom: 0px;
+        }
+        p {
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 16px, 16px, 20px));
+            font-weight: 500;
+            color: #043d56;
+            line-height: 1.3;
+            margin-bottom: 20px;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            @media only screen and (min-width: 1600px) {
+                font-size: 22px;
+                margin-bottom: 35px;
+            }
+            @media only screen and (max-width: 767.98px) {
+                -webkit-line-clamp: 9;
+            }
+        }
+        a {
+            font-size: 16px;
+            @include fluid-steps(font-size, (12px, 14px, 14px, 16px));
+            font-weight: 700;
+            color: #043d56;
+            line-height: 1;
+            margin-bottom: 0px;
+            text-decoration: underline;
+            text-transform: uppercase;
+        }
+    .president-info {
+            margin-bottom: 28px;
+            p {
+                font-size: 24px;
+                @include fluid-steps(font-size, (16px, 20px, 20px, 24px));
+                font-weight: 700;
+                color: #043d56;
+                line-height: 1;
+                margin-bottom: 5px;
+                [dir="rtl"] & {
+                    line-height: 1.5;
+                    margin-bottom: 0;
+                }
+            }
+            span {
+                font-size: 18px;
+                @include fluid-steps(font-size, (14px, 16px, 14px, 18px));
+                font-weight: 500;
+                color: #043d56;
+                line-height: 1;
+                margin-bottom: 0px;
+                opacity: 40%;
+            }
+        }
+    }
+    .img-side {
+        text-align: center;
+        position: relative;
+        height: 300px;
+        @media only screen and (max-width: 991.98px) {
+            height: auto;
+            &::before {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                inset-inline-start: 0;
+                width: 100%;
+                height: 200px;
+                background: radial-gradient(
+                    97.1% 65.97% at 53.3% 9.95%,
+                    rgba(255, 255, 255, 0) 0%,
+                    rgba(255, 255, 255, 0.184314) 60.56%,
+                    #ffffff 100%
+                );
+
+                z-index: 1;
+            }
+        }
+        @media only screen and (min-width: 1600px) {
+            // height: 424px;
+            height: 343px;
+        }
+        img {
+            width: 85%;
+            height: 428px;
+            object-fit: cover;
+            object-position: top center;
+            position: relative;
+            top: -115px;
+            // inset-inline-start: 60px;
+            inset-inline-start: 45px;
+            // [dir="rtl"] & {
+            //     transform: scaleX(-1);
+            // }
+            @media only screen and (min-width: 1600px) {
+                // width: 85%;
+                width: 70%;
+                // height: 487px;
+                height: 450px;
+                object-fit: cover;
+                object-position: top center;
+                position: relative;
+                // top: -140px;
+                top: -102px;
+                inset-inline-start: 60px;
+                // inset-inline-start: 45px;
+            }
+            // MacBook Query
+            @media only screen and (width: 1470px) {
+                top: -126px;
+                inset-inline-start: 25px;
+            }
+            @media only screen and (max-width: 991.98px) {
+                width: 100%;
+                height: 450px;
+                top: unset;
+                inset-inline-start: unset;
+            }
+            @media only screen and (max-width: 767.98px) {
+                width: 50%;
+                height: 400px;
+            }
+            @media only screen and (max-width: 575.98px) {
+                width: 80%;
+                height: auto;
+            }
+        }
+    }
+}
+.our-leader-section .scroll-down-icon,
+.our-leader-section .scroll-indicator {
+    position: absolute;
+    bottom: 60px;
+    inset-inline-start: 50%;
+    // transform: translate(-50%, 170%);
+    transform: translate(-50%, 240%);
+    text-align: center;
+    z-index: 1;
+    @media only screen and (max-width: 991.98px) {
+        transform: translate(-50%, 40%);
+    }
+    @media only screen and (max-width: 575.98px) {
+        transform: translate(-50%, 70%);
+    }
+    [dir="rtl"] & {
+        inset-inline-start: unset;
+        inset-inline-end: 50%;
+    }
+}
+
+// @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {}
+@media (min-width: 1400px) and (max-width: 1599px) {
+    .leader-info-box-designed {
+        width: 87.5%;
+        margin: 90px auto 150px auto;
+        height: 296px;
+        background-size: contain;
+        @include fluid-steps(margin-bottom, (100px, 200px, 200px, 300px));
+        margin-top: 140px;
+    }
+    .our-leader-section .scroll-down-icon,
+    .our-leader-section .scroll-indicator {
+        transform: translate(-50%, 170%);
+        bottom: 20px;
+    }
+    .leader-info-box-designed .img-side {
+        height: 280px;
+    }
+    .leader-info-box-designed .img-side img {
+        height: 395px;
+    }
+    .leader-info-box-designed .content-side {
+        height: calc(100% - 27px);
+    }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+    .leader-info-box-designed {
+        width: 77.5%;
+        margin: 90px auto 150px auto;
+        height: 230px;
+        background-size: contain !important;
+        @include fluid-steps(margin-bottom, (100px, 200px, 200px, 300px));
+        margin-top: 140px;
+        // scale: 0.9;
+    }
+    .our-leader-section .scroll-down-icon,
+    .our-leader-section .scroll-indicator {
+        transform: translate(-50%, 170%);
+        bottom: 20px;
+    }
+    .leader-info-box-designed .img-side {
+        height: 200px;
+    }
+    .leader-info-box-designed .img-side img {
+        height: 319px;
+        top: -105px;
+    }
+    .leader-info-box-designed .content-side {
+        height: 100%;
+        width: calc(100% - 15px);
+        padding: 25px 80px 25px 25px;
+    }
+    .leader-info-box-designed .content-side .president-info {
+        margin-bottom: 10px;
+    }
+    .leader-info-box-designed .content-side .president-info p {
+        font-size: 16px;
+        margin-bottom: 0;
+    }
+    .leader-info-box-designed .content-side .president-info span {
+        font-size: 12px;
+    }
+    .leader-info-box-designed .content-side p,
+    .leader-info-box-designed .content-side a {
+        font-size: 14px;
+    }
+}

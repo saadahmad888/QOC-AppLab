@@ -1,0 +1,813 @@
+section.supplier-form-section
+    .container
+        .row.justify-content-center
+            .col-lg-9.col-12
+                //- h1.w-100.bg-dark.text-light.text-center.py-3 Hello World!
+                .form-header
+                    .form-header-inner
+                        .heading
+                            h4.fs-26.fw-800.text-secondary-1.mb-0.text-uppercase
+                                |Company registration form
+                            p.fs-16.fw-500.text-secondary-1.mb-0
+                                |Please fill out the form below with accurate company details
+                        .user-manual.d-flex.algin-items-center.justify-content-center.gap-2
+                            img(src="assets/images/supplier/user-check.svg" alt="")
+                            a(href="#").fs-16.fw-500.text-secondary-1.text-capitalize.mb-0 User manual
+                    .progress-box
+                        .progress
+                            .progress-bar
+                .form-item-box
+                    button(type="button" data-bs-toggle="collapse" data-bs-target="#supplier-details" aria-expanded="true" aria-controls="supplier-details").form-item-header
+                        .heading.d-flex.algin-items-center.justify-content-start.gap-2
+                            img(src="assets/images/supplier/user.svg" alt="")
+                            p.fs-16.fw-700.text-secondary-1.text-capitalize.mb-0.mt-1 Supplier Details
+                        .icon-box
+                            img(src="assets/images/supplier/down.svg" alt="")
+                    #supplier-details.collapse.show.form-item-body
+                        div.custom-form
+                            .row
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='company-name') Company Name
+                                        input#company-name.form-control(type='text' placeholder='Enter company name' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='mother-company-name') Mother Company Name
+                                        input#mother-company-name.form-control(type='text' placeholder='Enter mother company name')
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='license-owner-name') License Owner Name
+                                        input#license-owner-name.form-control(type='text' placeholder='License Owner name' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='commercial-registration') Commercial Registration
+                                        input#commercial-registration.form-control(type='text' placeholder='Enter commercial registration' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='commercial-record-creation-date') Commercial Record Creation Date
+                                        input#commercial-record-creation-date.form-control(type='date' placeholder='Date' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='commercial-record-expiry-date') Commercial Record Expiry Date
+                                        input#commercial-record-expiry-date.form-control(type='date' placeholder='Date' required)
+                //- Address Details
+                .form-item-box
+                    button(type="button" data-bs-toggle="collapse" data-bs-target="#address-details" aria-expanded="true" aria-controls="address-details").form-item-header
+                        .heading.d-flex.algin-items-center.justify-content-start.gap-2
+                            img(src="assets/images/supplier/location.svg" alt="")
+                            p.fs-16.fw-700.text-secondary-1.text-capitalize.mb-0.mt-1 Address Details
+                        .icon-box
+                            img(src="assets/images/supplier/down.svg" alt="")
+                    #address-details.collapse.show.form-item-body
+                        div.custom-form
+                            .row
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='Country') Country*
+                                        select.filter-select(name='type')
+                                            option(value='1') Select
+                                            option(value='2') Quality Management
+                                            option(value='3') The law
+                                            option(value='4') Audit
+                                            option(value='5') Finance and Accounting
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='street') Street
+                                        input#street.form-control(type='text' placeholder='Enter street' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='building-no') Building No
+                                        input#building-no.form-control(type='text' placeholder='Enter building number' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='p-o-box') P.O.BOX
+                                        input#p-o-box.form-control(type='text' placeholder='Enter P.O Box number' required)
+                //- Contact Details
+                .form-item-box
+                    button(type="button" data-bs-toggle="collapse" data-bs-target="#contact-details" aria-expanded="true" aria-controls="contact-details").form-item-header
+                        .heading.d-flex.algin-items-center.justify-content-start.gap-2
+                            img(src="assets/images/supplier/phone.svg" alt="")
+                            p.fs-16.fw-700.text-secondary-1.text-capitalize.mb-0.mt-1 Contact Details
+                        .icon-box
+                            img(src="assets/images/supplier/down.svg" alt="")
+                    #contact-details.collapse.show.form-item-body
+                        div.custom-form
+                            .row
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='telephone') Telephone
+                                        input#telephone.form-control(type='text' placeholder='Enter telephone number' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='fax') Fax
+                                        input#fax.form-control(type='text' placeholder='Enter fax' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='sms-no') SMS No
+                                        input#sms-no.form-control(type='text' placeholder='Enter sms number' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='company-mail') Company Mail
+                                        input#company-mail.form-control(type='text' placeholder='Enter company mail' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='responsible-manager-full-name') Responsible Manager Full Name
+                                        input#responsible-manager-full-name.form-control(type='text' placeholder='Enter name' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='responsible-manager-number') Responsible Manager Number
+                                        input#responsible-manager-number.form-control(type='text' placeholder='Enter number' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='representative-name') Representative Name
+                                        input#representative-name.form-control(type='text' placeholder='Enter name' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='representative-mobile') Representative Mobile
+                                        input#representative-mobile.form-control(type='text' placeholder='Enter phone number' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='representative-email') Representative Email
+                                        input#representative-email.form-control(type='text' placeholder='Enter email address' required)
+                                .col-12
+                                    .mb-24px.mt-3
+                                        .d-flex.align-items-center.justify-content-start.gap-2
+                                            img(src="assets/images/supplier/shield.svg" width="20" height="20" alt="Shield Icon")
+                                            p.fs-16.fw-700.text-primary.mb-0 Working with QOC Before
+                                .col-12
+                                    .mb-24px
+                                        .radio-box.d-sm-flex.align-items-center.justify-content-start.gap-3
+                                            p.desc.fs-16.fw-700.text-secondary-1.mb-0
+                                                |Have you ever worked with QOC before?*
+                                            .d-flex.align-items-center.justify-content-start.gap-3
+                                                .form-check
+                                                    input#yes.form-check-input(type='radio' name='worked')
+                                                    label.form-check-label.mb-0(for='yes')
+                                                        | Yes
+                                                .form-check
+                                                    input#no.form-check-input(type='radio' name='worked' checked)
+                                                    label.form-check-.mb-0(for='no')
+                                                        | No
+                                //- Show After Yes
+                                .worked-with-QOC#workedWithQOC
+                                    .row
+                                        .col-lg-4.col-md-6.col-12
+                                            .mb-24px
+                                                label.form-label(for='wwq-date') Date
+                                                input#wwq-date.form-control(type='date' placeholder='Enter date')
+                                        .col-lg-4.col-md-6.col-12
+                                            .mb-24px
+                                                label.form-label(for='wwq-service-type') Service Type
+                                                input#wwq-service-type.form-control(type='text' placeholder='Enter Service Type' required)
+                                        .col-lg-4.col-md-6.col-12
+                                            .mb-24px
+                                                label.form-label(for='wwq-content-person') Contact Person
+                                                input#wwq-content-person.form-control(type='text' placeholder='Enter Contact Person' required)
+                                        .col-lg-4.col-md-6.col-12
+                                            .mb-24px
+                                                label.form-label(for='wwq-designation') Designation
+                                                input#wwq-designation.form-control(type='text' placeholder='Enter your designation' required)
+                                        .col-lg-4.col-md-6.col-12
+                                            .mb-24px
+                                                label.form-label(for='wwq-telephone') Telephone
+                                                input#wwq-telephone.form-control(type='text' placeholder='Enter your telephone' required)
+                                        .col-lg-4.col-md-6.col-12
+                                            .mb-24px
+                                                label.form-label(for='wwq-email') Email
+                                                input#wwq-email.form-control(type='mail' placeholder='Enter your email' required)
+                                    
+                //- Commercial record Activities / Categories
+                .form-item-box
+                    button(type="button" data-bs-toggle="collapse" data-bs-target="#commercial-categories" aria-expanded="true" aria-controls="commercial-categories").form-item-header
+                        .heading.d-flex.algin-items-center.justify-content-start.gap-2
+                            img(src="assets/images/supplier/form-lines.svg" alt="")
+                            p.fs-16.fw-700.text-secondary-1.text-capitalize.mb-0.mt-1 Commercial record Activities / Categories
+                        .icon-box
+                            img(src="assets/images/supplier/down.svg" alt="")
+                    #commercial-categories.collapse.show.form-item-body
+                        div.custom-form
+                            .row
+                                .col-12
+                                    .commercial-activity-list
+                                    .commercial-activity-append-box.mt-5
+                                        button.activity-btn.fs-16.fw-500.text-secondary-1(type="button" data-bs-toggle="modal" data-bs-target="#commercial-activity-modal")
+                                            img(src="assets/images/supplier/plus-circle.svg" alt="")
+                                            |Add Activity
+                                        p.fs-14.fw-500.text-secondary-1
+                                            |*The activity/ category with the company would like to include in QOC, MUST match the activity on the (Commercial Registration & Trade License)
+                                //- Modal
+                                #commercial-activity-modal.modal.fade(tabindex='-1' aria-labelledby='commercial-activity-modal-Label' aria-hidden='true')
+                                    .modal-dialog.modal-dialog-centered
+                                        .modal-content
+                                            .modal-body
+                                                h3.title.fs-32.fw-800.text-secondary-1.text-uppercase.mb-40px
+                                                    |Please select Commercial Record Activities
+                                                .input-search-box.mb-40px
+                                                    .input-group.mb-3
+                                                        span#search.input-group-text
+                                                            img(src="assets/images/supplier/search.svg" alt="")
+                                                        input.form-control(type='text' placeholder='Search' aria-label='Search' aria-describedby='search')
+                                                .checked-items-box.mb-40px
+
+                                                    .form-check.d-flex.align-items-center.gap-2
+                                                        input#item1.form-check-input(type='checkbox' checked)
+                                                        label.form-check-label(for='item1')
+                                                            | Industrial Gases ( Helium ) غازات صناعية ( الهيليوم )
+
+                                                    // ✅ ITEM 2 (with arrow + collapse)
+                                                    
+                                                    .form-check.collapse-item
+                                                        span.collapse-arrow
+                                                            img(src="assets/images/supplier/down.svg" alt="toggle")
+                                                        input#item2.form-check-input(
+                                                            type="checkbox"
+                                                            data-bs-toggle="collapse"
+                                                            data-bs-target="#collapseItem2"
+                                                        )
+                                                        label.form-check-label(for="item2")
+                                                            | الشركات المساهمة في بورصة قطر
+
+                                                    .collapse.mt-2#collapseItem2
+                                                        ul
+                                                            li
+                                                                |شركات دولية معتمدة لدى الاتحاد الدولي لكرة السلة
+                                                            li
+                                                                |Synthetic Flooring
+                                                            li
+                                                                |Video System
+                                                            li
+                                                                |Wooden Floorings
+
+                                                    .form-check
+                                                        input#item3.form-check-input(type='checkbox')
+                                                        label.form-check-label(for='item3')
+                                                            | Hospitality Houses (Design, Built & Operate)
+
+                                                    .form-check
+                                                        input#item4.form-check-input(type='checkbox')
+                                                        label.form-check-label(for='item4')
+                                                            | Educational Software
+
+                                                    // ✅ ITEM 5 (with arrow + collapse)
+                                                    
+                                                    .form-check.collapse-item
+                                                        span.collapse-arrow
+                                                            img(src="assets/images/supplier/down.svg" alt="toggle")
+                                                        input#item5.form-check-input(
+                                                            type="checkbox"
+                                                            data-bs-toggle="collapse"
+                                                            data-bs-target="#collapseItem5"
+                                                        )
+                                                        label.form-check-label(for="item5")
+                                                            | الشركات الدولية المعتمدة الاتحاد القطري للتايكوندو والجودو
+
+                                                    .collapse.mt-2#collapseItem5
+                                                        ul
+                                                            li
+                                                                |شركات دولية معتمدة لدى الاتحاد الدولي لكرة السلة
+                                                            li
+                                                                |Synthetic Flooring
+                                                            li
+                                                                |Video System
+                                                            li
+                                                                |Wooden Floorings
+
+
+                                                    .form-check
+                                                        input#item6.form-check-input(type='checkbox')
+                                                        label.form-check-label(for='item6')
+                                                            | International Weightlifting Federation
+
+                                                    .form-check
+                                                        input#item7.form-check-input(type='checkbox')
+                                                        label.form-check-label(for='item7')
+                                                            | كاميرات التصوير واكسسواراتها
+                                                
+                                                .button-box
+                                                    button.btn.btn-secondary.rounded-0(type='button') Add Activity
+                                                    button.btn.btn-outline-secondary.rounded-0(type='button' data-bs-dismiss='modal') Back
+                //- Contracts Details
+                .form-item-box
+                    button(type="button" data-bs-toggle="collapse" data-bs-target="#contracts-details" aria-expanded="true" aria-controls="contracts-details").form-item-header
+                        .heading.d-flex.algin-items-center.justify-content-start.gap-2
+                            img(src="assets/images/supplier/form-single-line.svg" alt="")
+                            p.fs-16.fw-700.text-secondary-1.text-capitalize.mb-0.mt-1 Five Major Contract's or Work Orders executed during last three years
+                        .icon-box
+                            img(src="assets/images/supplier/down.svg" alt="")
+                    #contracts-details.collapse.show.form-item-body
+                        .table-box.custom-div.table-responsive
+                            table.table.table-borderless
+                                thead
+                                    tr
+                                        th(scope='col') 
+                                        th(scope='col').fs-14.fw-700.text-gray-600 Contract/Work date
+                                        th(scope='col').fs-14.fw-700.text-gray-600 Scope of Contract
+                                        th(scope='col').fs-14.fw-700.text-gray-600 Organization
+                                        th(scope='col').fs-14.fw-700.text-gray-600 Country
+                                        th(scope='col').fs-14.fw-700.text-gray-600 Contract/Work Value In QR
+                                        th(scope='col') 
+                                tbody
+                                    each val, index in [1,2,3,4,5]
+                                        tr
+                                            th(scope='row') #{index + 1}
+                                            td 
+                                                .table-div
+                                                    input#commercial-record-creation-date.form-control(type='date' placeholder='Date' required)
+                                            td 
+                                                .table-div
+                                                    select.filter-select(name='type')
+                                                        option(value='1') Select
+                                                        option(value='2') Quality Management
+                                                        option(value='3') The law
+                                                        option(value='4') Audit
+                                                        option(value='5') Finance and Accounting
+                                            td 
+                                                .table-div
+                                                    input#telephone.form-control(type='text' placeholder='Enter namer' required)
+                                            td 
+                                                .table-div
+                                                    select.filter-select(name='type')
+                                                        option(value='1') Select
+                                                        option(value='2') Quality Management
+                                                        option(value='3') The law
+                                                        option(value='4') Audit
+                                                        option(value='5') Finance and Accounting
+                                            
+                                            td 
+                                                .table-div
+                                                    input#telephone.form-control(type='text' placeholder='Enter namer' required)
+                                            
+                                            td 
+                                                button.delete-btn(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="")
+                //- references Details
+                .form-item-box
+                    button(type="button" data-bs-toggle="collapse" data-bs-target="#references-details" aria-expanded="true" aria-controls="references-details").form-item-header
+                        .heading.d-flex.algin-items-center.justify-content-start.gap-2
+                            img(src="assets/images/supplier/form-single-line.svg" alt="")
+                            p.fs-16.fw-700.text-secondary-1.text-capitalize.mb-0.mt-1 Please provide 5 references
+                        .icon-box
+                            img(src="assets/images/supplier/down.svg" alt="")
+                    #references-details.collapse.show.form-item-body
+                        .table-box.custom-div.table-responsive
+                            table.table.table-borderless
+                                thead
+                                    tr
+                                        th(scope='col') 
+                                        th(scope='col').fs-14.fw-700.text-gray-600 Organization
+                                        th(scope='col').fs-14.fw-700.text-gray-600 Contact person
+                                        th(scope='col').fs-14.fw-700.text-gray-600 Designation
+                                        th(scope='col').fs-14.fw-700.text-gray-600 Telephone
+                                        th(scope='col').fs-14.fw-700.text-gray-600 Company email
+                                        th(scope='col') 
+                                tbody
+                                    each val, index in [1,2,3,4,5]
+                                        tr
+                                            th(scope='row') #{index + 1}
+                                            td 
+                                                .table-div
+                                                    input.form-control(type='text' placeholder='Enter organization')
+                                            td 
+                                                .table-div
+                                                    input.form-control(type='text' placeholder='Enter name')
+                                            td 
+                                                .table-div
+                                                    input.form-control(type='text' placeholder='Enter designation')
+                                            td 
+                                                .table-div
+                                                    input.form-control(type='text' placeholder='Telephone')
+                                            
+                                            td 
+                                                .table-div
+                                                    input.form-control(type='text' placeholder='Enter company mail')
+                                            
+                                            td 
+                                                button.delete-btn(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="")
+                
+
+                
+                //- Bank Account Details
+                .form-item-box
+                    button(type="button" data-bs-toggle="collapse" data-bs-target="#bank-account-details" aria-expanded="true" aria-controls="bank-account-details").form-item-header
+                        .heading.d-flex.algin-items-center.justify-content-start.gap-2
+                            img(src="assets/images/supplier/briefcase.svg" alt="")
+                            p.fs-16.fw-700.text-secondary-1.text-capitalize.mb-0.mt-1 Bank Account Details
+                        .icon-box
+                            img(src="assets/images/supplier/down.svg" alt="")
+                    #bank-account-details.collapse.show.form-item-body
+                        div.custom-form
+                            .row
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='bank-name') Bank Name
+                                        input#bank-name.form-control(type='text' placeholder='Enter bank name' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='branch') Branch
+                                        input#branch.form-control(type='text' placeholder='Enter branch' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='address') Address
+                                        input#address.form-control(type='text' placeholder='Enter address' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='telephone') Telephone
+                                        input#aelephone.form-control(type='text' placeholder='Enter telephone number' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='fax') Fax
+                                        input#fax.form-control(type='text' placeholder='Enter fax')
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='account-name') Account Name
+                                        input#account-name.form-control(type='text' placeholder='Enter account name' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='account-number') Account Number
+                                        input#account-number.form-control(type='text' placeholder='Enter account number' required)
+                                .col-lg-4.col-md-6.col-12
+                                    .mb-24px
+                                        label.form-label(for='iban') IBAN
+                                        input#iban.form-control(type='text' placeholder='Enter IBAN number' required)
+                
+                //- Attachments - 1
+                .form-item-box
+                    button(type="button" data-bs-toggle="collapse" data-bs-target="#attachment-details" aria-expanded="true" aria-controls="attachment-details").form-item-header
+                        .heading.d-flex.algin-items-center.justify-content-start.gap-2
+                            img(src="assets/images/supplier/attachment.svg" alt="")
+                            p.fs-16.fw-700.text-secondary-1.text-capitalize.mb-0.mt-1 Attachments
+                        .icon-box
+                            img(src="assets/images/supplier/down.svg" alt="")
+                    #attachment-details.collapse.show.form-item-body
+                        div.custom-form
+                            .attachment-item.mb-24px
+                                .row
+                                    .col-lg-3.col-md-6.col-12
+                                        p.label.mb-0.d-flex.align-items-center.justify-content-between.fs-16.fw-700.text-secondary-1
+                                            |Company Type*
+                                            span :
+                                    .col-lg-9.col-md-6.col-12
+                                        .d-flex.align-items-center.justify-content-start.gap-3
+                                            .form-check
+                                                input#Product.form-check-input(type='radio' name='company-type' checked)
+                                                label.form-check-label.mb-0(for='Product')
+                                                    | Product / Service
+                                            .form-check
+                                                input#Contractors.form-check-input(type='radio' name='company-type')
+                                                label.form-check-.mb-0(for='Contractors')
+                                                    | Contractors / Consultants
+                            .attachment-item.mb-24px
+                                .row.align-items-center.attachment-row
+                                    .col-lg-3.col-12
+                                        p.label.mb-0.fs-16.fw-700.text-secondary-1.d-flex.align-items-center.justify-content-between 
+                                            |Commercial Register*
+                                            span :
+                                    .col-lg-7.col-md-9.col-12
+                                        .attachment-inner-box
+                                            .file-box
+                                                label.file-btn
+                                                    | Choose file
+                                                    input(type="file" hidden)
+                                                span.file-name-placeholder No file chosen
+                                                .file-pill.d-none
+                                                    img.file-icon(src="assets/images/supplier/pdf.svg" alt="")
+                                                    span.file-name
+                                            .text-end.action-box
+                                                button.btn.btn-outline-secondary.add-file(type="button")
+                                                    | Add this file
+                                                button.icon-btn.view.d-none(type="button")
+                                                    img(src="assets/images/supplier/eye.svg" alt="View")
+                                                button.icon-btn.delete.d-none(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="Delete")
+                                    .col-lg-2.col-md-3.col-12
+                                        .hard-copy-check.form-check.d-flex.align-items-center.gap-2
+                                            input#hardcoy1.form-check-input(type='checkbox')
+                                            label.form-check-label.mb-0(for='hardcoy1')
+                                                | Hard copy
+                            .attachment-item.mb-24px
+                                .row.align-items-center.attachment-row
+                                    .col-lg-3.col-12
+                                        p.label.mb-0.fs-16.fw-700.text-secondary-1.d-flex.align-items-center.justify-content-between 
+                                            |Commercial license*
+                                            span :
+                                    .col-lg-7.col-md-9.col-12
+                                        .attachment-inner-box
+                                            .file-box
+                                                label.file-btn
+                                                    | Choose file
+                                                    input(type="file" hidden)
+                                                span.file-name-placeholder No file chosen
+                                                .file-pill.d-none
+                                                    img.file-icon(src="assets/images/supplier/pdf.svg" alt="")
+                                                    span.file-name
+                                            .text-end.action-box
+                                                button.btn.btn-outline-secondary.add-file(type="button")
+                                                    | Add this file
+                                                button.icon-btn.view.d-none(type="button")
+                                                    img(src="assets/images/supplier/eye.svg" alt="View")
+                                                button.icon-btn.delete.d-none(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="Delete")
+                                    .col-lg-2.col-md-3.col-12
+                                        .hard-copy-check.form-check.d-flex.align-items-center.gap-2
+                                            input#hardcoy1.form-check-input(type='checkbox')
+                                            label.form-check-label.mb-0(for='hardcoy1')
+                                                | Hard copy
+                            .attachment-item.mb-24px
+                                .row.align-items-center.attachment-row
+                                    .col-lg-3.col-12
+                                        p.label.mb-0.fs-16.fw-700.text-secondary-1.d-flex.align-items-center.justify-content-between 
+                                            |Valid mother company registration
+                                            span :
+                                    .col-lg-7.col-md-9.col-12
+                                        .attachment-inner-box
+                                            .file-box
+                                                label.file-btn
+                                                    | Choose file
+                                                    input(type="file" hidden)
+                                                span.file-name-placeholder No file chosen
+                                                .file-pill.d-none
+                                                    img.file-icon(src="assets/images/supplier/pdf.svg" alt="")
+                                                    span.file-name
+                                            .text-end.action-box
+                                                button.btn.btn-outline-secondary.add-file(type="button")
+                                                    | Add this file
+                                                button.icon-btn.view.d-none(type="button")
+                                                    img(src="assets/images/supplier/eye.svg" alt="View")
+                                                button.icon-btn.delete.d-none(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="Delete")
+                                    .col-lg-2.col-md-3.col-12
+                                        .hard-copy-check.form-check.d-flex.align-items-center.gap-2
+                                            input#hardcoy1.form-check-input(type='checkbox')
+                                            label.form-check-label.mb-0(for='hardcoy1')
+                                                | Hard copy
+                            .attachment-item.mb-24px
+                                .row.align-items-center.attachment-row
+                                    .col-lg-3.col-12
+                                        p.label.mb-0.fs-16.fw-700.text-secondary-1.d-flex.align-items-center.justify-content-between 
+                                            |Computer card
+                                            span :
+                                    .col-lg-7.col-md-9.col-12
+                                        .attachment-inner-box
+                                            .file-box
+                                                label.file-btn
+                                                    | Choose file
+                                                    input(type="file" hidden)
+                                                span.file-name-placeholder No file chosen
+                                                .file-pill.d-none
+                                                    img.file-icon(src="assets/images/supplier/pdf.svg" alt="")
+                                                    span.file-name
+                                            .text-end.action-box
+                                                button.btn.btn-outline-secondary.add-file(type="button")
+                                                    | Add this file
+                                                button.icon-btn.view.d-none(type="button")
+                                                    img(src="assets/images/supplier/eye.svg" alt="View")
+                                                button.icon-btn.delete.d-none(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="Delete")
+                                    .col-lg-2.col-md-3.col-12
+                                        .hard-copy-check.form-check.d-flex.align-items-center.gap-2
+                                            input#hardcoy1.form-check-input(type='checkbox')
+                                            label.form-check-label.mb-0(for='hardcoy1')
+                                                | Hard copy
+                            .attachment-item.mb-24px.with-checkbox
+                                .row.align-items-center.attachment-row
+                                    .col-lg-3.col-12
+                                        p.label.mb-0.fs-16.fw-700.text-secondary-1.d-flex.align-items-center.justify-content-between 
+                                            |Company profile
+                                            span :
+                                    .col-lg-7.col-md-9.col-12
+                                        .attachment-inner-box
+                                            .file-box
+                                                label.file-btn
+                                                    | Choose file
+                                                    input(type="file" hidden)
+                                                span.file-name-placeholder No file chosen
+                                                .file-pill.d-none
+                                                    img.file-icon(src="assets/images/supplier/pdf.svg" alt="")
+                                                    span.file-name
+                                            .text-end.action-box
+                                                button.btn.btn-outline-secondary.add-file(type="button")
+                                                    | Add this file
+                                                button.icon-btn.view.d-none(type="button")
+                                                    img(src="assets/images/supplier/eye.svg" alt="View")
+                                                button.icon-btn.delete.d-none(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="Delete")
+                                    .col-lg-2.col-md-3.col-12
+                                        .hard-copy-check.form-check.d-flex.align-items-center.gap-2
+                                            input#hardcoy1.form-check-input(type='checkbox')
+                                            label.form-check-label.mb-0(for='hardcoy1')
+                                                | Hard copy
+                            .attachment-item.mb-24px.with-checkbox
+                                .row.align-items-center.attachment-row
+                                    .col-lg-3.col-12
+                                        p.label.mb-0.fs-16.fw-700.text-secondary-1.d-flex.align-items-center.justify-content-between 
+                                            |Companies References List
+                                            span :
+                                    .col-lg-7.col-md-9.col-12
+                                        .attachment-inner-box
+                                            .file-box
+                                                label.file-btn
+                                                    | Choose file
+                                                    input(type="file" hidden)
+                                                span.file-name-placeholder No file chosen
+                                                .file-pill.d-none
+                                                    img.file-icon(src="assets/images/supplier/pdf.svg" alt="")
+                                                    span.file-name
+                                            .text-end.action-box
+                                                button.btn.btn-outline-secondary.add-file(type="button")
+                                                    | Add this file
+                                                button.icon-btn.view.d-none(type="button")
+                                                    img(src="assets/images/supplier/eye.svg" alt="View")
+                                                button.icon-btn.delete.d-none(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="Delete")
+                                    .col-lg-2.col-md-3.col-12
+                                        .hard-copy-check.form-check.d-flex.align-items-center.gap-2
+                                            input#hardcoy1.form-check-input(type='checkbox')
+                                            label.form-check-label.mb-0(for='hardcoy1')
+                                                | Hard copy
+                            .attachment-item.mb-24px.with-checkbox
+                                .row.align-items-center.attachment-row
+                                    .col-lg-3.col-12
+                                        p.label.mb-0.fs-16.fw-700.text-secondary-1.d-flex.align-items-center.justify-content-between 
+                                            |Recommendation Letters
+                                            span :
+                                    .col-lg-7.col-md-9.col-12
+                                        .attachment-inner-box
+                                            .file-box
+                                                label.file-btn
+                                                    | Choose file
+                                                    input(type="file" hidden)
+                                                span.file-name-placeholder No file chosen
+                                                .file-pill.d-none
+                                                    img.file-icon(src="assets/images/supplier/pdf.svg" alt="")
+                                                    span.file-name
+                                            .text-end.action-box
+                                                button.btn.btn-outline-secondary.add-file(type="button")
+                                                    | Add this file
+                                                button.icon-btn.view.d-none(type="button")
+                                                    img(src="assets/images/supplier/eye.svg" alt="View")
+                                                button.icon-btn.delete.d-none(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="Delete")
+                                    .col-lg-2.col-md-3.col-12
+                                        .hard-copy-check.form-check.d-flex.align-items-center.gap-2
+                                            input#hardcoy1.form-check-input(type='checkbox')
+                                            label.form-check-label.mb-0(for='hardcoy1')
+                                                | Hard copy
+                            .attachment-item.mb-24px
+                                .row.align-items-center.attachment-row
+                                    .col-lg-3.col-12
+                                        p.label.mb-0.fs-16.fw-700.text-secondary-1.d-flex.align-items-center.justify-content-between 
+                                            |Certificate of classification from ministry of finance “if applicable”
+                                            span :
+                                    .col-lg-7.col-md-9.col-12
+                                        .attachment-inner-box
+                                            .file-box
+                                                label.file-btn
+                                                    | Choose file
+                                                    input(type="file" hidden)
+                                                span.file-name-placeholder No file chosen
+                                                .file-pill.d-none
+                                                    img.file-icon(src="assets/images/supplier/pdf.svg" alt="")
+                                                    span.file-name
+                                            .text-end.action-box
+                                                button.btn.btn-outline-secondary.add-file(type="button")
+                                                    | Add this file
+                                                button.icon-btn.view.d-none(type="button")
+                                                    img(src="assets/images/supplier/eye.svg" alt="View")
+                                                button.icon-btn.delete.d-none(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="Delete")
+                                    .col-lg-2.col-md-3.col-12
+                                        .hard-copy-check.form-check.d-flex.align-items-center.gap-2
+                                            input#hardcoy1.form-check-input(type='checkbox')
+                                            label.form-check-label.mb-0(for='hardcoy1')
+                                                | Hard copy
+                            .attachment-item.mb-24px
+                                .row.align-items-center.attachment-row
+                                    .col-lg-3.col-12
+                                        p.label.mb-0.fs-16.fw-700.text-secondary-1.d-flex.align-items-center.justify-content-between 
+                                            span
+                                                |Supplier self assessment questionnaire
+                                                a.ms-1(href="") Download form
+                                                |*
+                                            span :
+                                    .col-lg-7.col-md-9.col-12
+                                        .attachment-inner-box
+                                            .file-box
+                                                label.file-btn
+                                                    | Choose file
+                                                    input(type="file" hidden)
+                                                span.file-name-placeholder No file chosen
+                                                .file-pill.d-none
+                                                    img.file-icon(src="assets/images/supplier/pdf.svg" alt="")
+                                                    span.file-name
+                                            .text-end.action-box
+                                                button.btn.btn-outline-secondary.add-file(type="button")
+                                                    | Add this file
+                                                button.icon-btn.view.d-none(type="button")
+                                                    img(src="assets/images/supplier/eye.svg" alt="View")
+                                                button.icon-btn.delete.d-none(type="button")
+                                                    img(src="assets/images/supplier/delete.svg" alt="Delete")
+                                    .col-lg-2.col-md-3.col-12
+                                        .hard-copy-check.form-check.d-flex.align-items-center.gap-2
+                                            input#hardcoy1.form-check-input(type='checkbox')
+                                            label.form-check-label.mb-0(for='hardcoy1')
+                                                | Hard copy
+                            
+
+                            
+                //- Attachments - 2
+                .form-item-box
+                    button(type="button" data-bs-toggle="collapse" data-bs-target="#remarks-details" aria-expanded="true" aria-controls="remarks-details").form-item-header
+                        .heading.d-flex.algin-items-center.justify-content-start.gap-2
+                            img(src="assets/images/supplier/attachment.svg" alt="")
+                            p.fs-16.fw-700.text-secondary-1.text-capitalize.mb-0.mt-1 Attachments
+                        .icon-box
+                            img(src="assets/images/supplier/down.svg" alt="")
+                    #remarks-details.collapse.show.form-item-body
+                        div.custom-form
+                            .row
+                                .col-12
+                                    .mb-24px
+                                        label.form-label(for='Remarks') Remarks
+                                        textarea#Remarks.form-control(type='text' rows="6" placeholder='Write your message' required)
+                
+                //- Attachments - 2
+                .form-item-box
+                    button(type="button" data-bs-toggle="collapse"  aria-expanded="true" aria-controls="captcha-details").form-item-header
+                        .heading.d-flex.algin-items-center.justify-content-start.gap-2
+                            //- img(src="assets/images/supplier/attachment.svg" alt="")
+                            p.fs-16.fw-700.text-primary.text-capitalize.mb-0.mt-1 Enter the text in the image*
+                        //- .icon-box
+                            //- img(src="assets/images/supplier/down.svg" alt="")
+                    #captcha-details.collapse.show.form-item-body
+                        div.custom-form
+                            .reCAPTCHA-box.mb-24px
+                                img(src="assets/images/supplier/captcha.svg" alt="captcha")
+                                .captcha-input
+                                    label.form-label(for='company-name') Text
+                                    input#company-name.form-control(type='text' placeholder='Enter text' required)
+                            .row
+                                .col-12
+                                    .form-check.d-flex.align-items-center.gap-2.mb-24px
+                                        input#confirmation1.form-check-input(type='checkbox')
+                                        label.form-check-label.mb-0(for='confirmation1')
+                                            | I confirm that all information provided up is  correct 
+                                            button(type="button" data-bs-toggle='modal' data-bs-target='#confirmationModal')
+                                                |confirmation form
+                                .col-12
+                                    .form-check.d-flex.align-items-center.gap-2.mb-24px
+                                        input#confirmation2.form-check-input(type='checkbox')
+                                        label.form-check-label.mb-0(for='confirmation2')
+                                            | I hereby acknowledge that i have completely read and fully understand the
+                                            a(href="#")
+                                                | Sustainable Procurement policy
+                                            |and 
+                                            a(href="#")
+                                                |the Sustainable Supplier code
+                                .col-12
+                                    .form-check.d-flex.align-items-center.gap-2.mb-24px
+                                        input#confirmation3.form-check-input(type='checkbox')
+                                        label.form-check-label.mb-0(for='confirmation3')
+                                            | By clicking this box I hereby acknowledge that I have completely read and fully understand the
+                                            button(type="button" data-bs-toggle='modal' data-bs-target='#commitmentModal')
+                                                |QOC supplier letter of commitment
+                                .col-12
+                                    p.note
+                                        |Note: The registration fee is QR100 to br paid after registration approval
+                //-Confirmation Certificate Modal
+                #confirmationModal.modal.fade(tabindex='-1' aria-labelledby='confirmationModalLabel' aria-hidden='true')
+                    .modal-dialog.modal-dialog-centered
+                        .modal-content
+                            .modal-body
+                                .content-box
+                                    img.mb-24px(src="assets/images/supplier/check.svg" alt="")
+                                    h4.fs-18.fw-700.text-black.text-uppercase A certificate of confirmation
+                                    p.desc.fs-16.fw-400.mb-24px
+                                        |We certify that the provided details are correct and according to the records of the company, and also acknowledge that we had reviewed all the terms and conditions for the registration and that we are in compliance with its instructions, in case of any changes to the data provided upon registration we will inform you immediately. We also certify that the company was not banned in any of the ministries and governmental bodies and institutions in the State of Qatar, and we bear the legal liability according to the established procedures at Qatar Olympic Committee
+                                    button.btn.btn-outline-secondary.rounded-0.w-100(type='button' data-bs-dismiss='modal') Close
+                //-commitment Modal
+                #commitmentModal.modal.fade(tabindex='-1' aria-labelledby='commitmentModalLabel' aria-hidden='true')
+                    .modal-dialog.modal-dialog-centered
+                        .modal-content
+                            .modal-body
+                                .content-box
+                                    img.mb-24px(src="assets/images/supplier/mail.svg" alt="")
+                                    h4.fs-18.fw-700.text-black.text-uppercase SUPPLIER COMMITMENT LETTER
+                                    p.desc.fs-16.fw-400.mb-24px
+                                        |That we have received and taken due note of the QOC Supplier Code of Conduct and commit ourselves, in addition to our commitments as set out in the agreement or the Contract with QOC, to fully comply with its principles and requirements.
+                                    p.desc.fs-16.fw-400.mb-24px
+                                        |Suppliers are expected to implement management systems to facilitate compliance with all applicable laws and to promote continuous improvement with respect to the expectations set forth in this Supplier Code of Conduct That we agree that QOC or a third party appointed by QOC may carry out periodic audits surrounding the areas mentioned in the Supplier Code of Conduct to verify our compliance with the Code.
+                                    p.desc.fs-16.fw-400.mb-24px
+                                        |That we effectively communicate the content of the Code to our employees, agents, subcontractors and all other suppliers involved in the agreement with QOC and ensure all reasonable measures required are implemented accordingly.
+                                    button.btn.btn-outline-secondary.rounded-0.w-100(type='button' data-bs-dismiss='modal') Close
+
+                .supplier-submission-box
+                    .supplier-submission-box-inner
+                        .regular-btn
+                            button.btn.btn-outline-secondary.rounded-0.fs-16.fw-700(type="button")
+                                |Back
+                            button.btn.btn-outline-secondary.rounded-0.fs-16.fw-700(type="button")
+                                |Reset
+                        <input class="btn btn-secondary rounded-0 fs-16 fw-700 button js-form-submit form-submit" data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="Submit">
+                        //- button.btn.btn-secondary.rounded-0.fs-16.fw-700(type="button")
+                        //-     |Submit

@@ -1,0 +1,370 @@
+//- section.partners-listing-section.py-70px
+//-     .container-lg
+//-         .row
+//-             .col-12
+//-                 .partners-listing-tabs-box.mb-30px
+//-                     nav(style="--bs-breadcrumb-divider: '/';" aria-label='breadcrumb')
+//-                         ul#pills-tab.nav.nav-pills.breadcrumb(role='tablist')
+//-                             li.nav-item.breadcrumb-item(role='presentation')
+//-                                 button#pills-images-tab.nav-link.active(data-bs-toggle='pill' data-bs-target='#pills-images' type='button' role='tab' aria-controls='pills-images' aria-selected='true') 
+//-                                     span
+//-                                         |images
+//-                                     span
+//-                                         |(12)
+//-                             li.nav-item.breadcrumb-item(role='presentation')
+//-                                 button#pills-videos-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-videos' type='button' role='tab' aria-controls='pills-videos' aria-selected='false') 
+//-                                     span
+//-                                         |Videos
+//-                                     span
+//-                                         |(12)
+//-             .col-12
+//-                 #pills-tabContent.tab-content
+//-                     #pills-images.tab-pane.fade.show.active(role='tabpanel' aria-labelledby='pills-images-tab' tabindex='0')
+//-                         .row
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image1.png' data-fancybox='images' data-caption='kjhgjkh')
+//-                                     img(src='assets/images/galleryDetails/image1.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image2.png' data-fancybox='images' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image2.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image3.png' data-fancybox='images' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image3.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image4.png' data-fancybox='images' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image4.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image5.png' data-fancybox='images' data-caption='')
+//-                                     img(src='assets/images/galleryDetails/image5.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image6.png' data-fancybox='images' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image6.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image7.png' data-fancybox='images' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image7.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image8.png' data-fancybox='images' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image8.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image9.png' data-fancybox='images' data-caption='')
+//-                                     img(src='assets/images/galleryDetails/image9.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image10.png' data-fancybox='images' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image10.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image11.png' data-fancybox='images' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image11.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item(href='assets/images/galleryDetails/image12.png' data-fancybox='images' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image12.png')
+                            
+//-                     #pills-videos.tab-pane.fade(role='tabpanel' aria-labelledby='pills-videos-tab' tabindex='0')
+//-                         .row
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item.video(href='assets/images/galleryDetails/image1.png' data-fancybox='' data-caption='kjhgjkh')
+//-                                     img(src='assets/images/galleryDetails/image1.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item.video(href='assets/images/galleryDetails/image2.png' data-fancybox='' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image2.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item.video(href='assets/images/galleryDetails/image3.png' data-fancybox='' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image3.png')
+//-                             .col-lg-3.col-md-6.col-12
+//-                                 a.fancyBox-gallery-item.video(href='assets/images/galleryDetails/image4.png' data-fancybox='' data-caption='Single image')
+//-                                     img(src='assets/images/galleryDetails/image4.png')
+
+
+
+
+section.partners-listing-section.py-70px
+    .container-lg
+        .row
+            .col-12
+                .partners-listing-tabs-box.mb-30px
+                    nav(style="--bs-breadcrumb-divider: '/';" aria-label='breadcrumb')
+                        ul#pills-tab.nav.nav-pills.breadcrumb(role='tablist')
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-images-tab.nav-link.active(data-bs-toggle='pill' data-bs-target='#pills-images' type='button' role='tab' aria-controls='pills-images' aria-selected='true') 
+                                    span
+                                        |images
+                                    span
+                                        |(12)
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-videos-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-videos' type='button' role='tab' aria-controls='pills-videos' aria-selected='false') 
+                                    span
+                                        |Videos
+                                    span
+                                        |(12)
+            .col-12
+                #pills-tabContent.tab-content
+                    #pills-images.tab-pane.fade.show.active(role='tabpanel' aria-labelledby='pills-images-tab' tabindex='0')
+                        .row
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image1.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image1.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image2.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image2.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image3.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image3.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image4.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image4.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image5.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image5.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image6.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image6.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image7.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image7.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image8.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image8.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image9.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image9.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image10.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image10.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image11.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image11.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item(
+                                    href='assets/images/galleryDetails/image12.png'
+                                    data-popup-category='images'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image12.png')
+                            
+                            
+                    #pills-videos.tab-pane.fade(role='tabpanel' aria-labelledby='pills-videos-tab' tabindex='0')
+                        .row
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/video/sample-video-from-ba.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image1.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='https://www.youtube.com/watch?v=dQw4w9WgXcQ'
+                                    data-video-type='youtube'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image2.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/images/dummyVideo.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image3.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/images/dummyVideo.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image4.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/images/dummyVideo.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image5.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/images/dummyVideo.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image6.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/images/dummyVideo.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image7.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/images/dummyVideo.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image8.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/images/dummyVideo.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image9.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/images/dummyVideo.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image10.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/images/dummyVideo.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image11.png')
+                            .col-lg-3.col-md-6.col-12
+                                a.gallery-detail-item.video(
+                                    href='assets/images/dummyVideo.mp4'
+                                    data-popup-category='video'
+                                    data-details-date-day='15'
+                                    data-details-date='SEP 25'
+                                    data-details-description='Celebrated every second Tuesday of February, the NSD is an initiative adopted after a 2011 decree by H.H. the Amir Sheikh Tamim bin Hamad Al Thani.'
+                                    data-details-tag='Sports, Meeting, Events'
+                                )
+                                    img(src='assets/images/galleryDetails/image12.png')
+                            
+.gallery-popup-modal
+    .gallery-popup-overlay
+    .gallery-popup-content
+        button.gallery-popup-close.fs-20.fw-500
+            | Close
+            span.fs-20.fw-500 ✕
+        .gallery-popup-inner
+            .gallery-left
+                .swiper.gallery-main
+                    .swiper-wrapper
+                    .gallery-navigation
+                        button.gallery-prev 
+                            img(src="assets/images/icons/doubleArrowLeft.svg" alt="")
+                        span.gallery-counter
+                            span.fs-20.fw-500.text-white.current 1
+                            | -
+                            span.fs-20.fw-500.text-white.total 1
+                        button.gallery-next
+                            img(src="assets/images/icons/doubleArrowRight.svg" alt="")
+            .gallery-right
+                .swiper.gallery-thumbs
+                    .swiper-wrapper
+

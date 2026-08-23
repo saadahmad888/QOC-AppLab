@@ -1,0 +1,109 @@
+.inner-page-heading-section {
+    padding: 56px 0;
+
+    // @include fluid-steps(padding-top, (40px, 40px, 40px, 46px));
+
+    @include fluid-steps(padding-top, (15px, 18px, 20px, 46px));
+    @include fluid-steps(padding-bottom, (15px, 18px, 20px, 46px));
+
+    // padding-inline: 0 !important;
+
+    border-bottom: 1px solid #00000033;
+    // border: 1px solid red;
+    // @media only screen and (min-width: 1400px) and (max-width: 1599px) {
+    //     padding: 30px 0;
+    // }
+    // @media only screen and (max-width: 575.98px) {
+    //     // padding: 20px 0;
+    //     padding-block: 40px 20px;
+    // }
+
+    &.border-bottom-0 {
+        border-bottom: 0;
+    }
+    &.less-padding {
+        @include fluid-steps(padding-bottom, (30px, 20px, 20px, 25px));
+    }
+    &.olympic-sports {
+        @include fluid-steps(padding-top, (40px, 45px, 45px, 75px));
+    }
+    &.olympic-sports-details {
+        @include fluid-steps(padding-top, (40px, 45px, 45px, 75px));
+        // border-bottom: 0;
+    }
+    &.with-logo {
+        img {
+            width: 150px;
+            aspect-ratio: 1/1;
+            object-fit: contain;
+            @media only screen and (max-width: 575.98px) {
+                width: 80px;
+            }
+        }
+    }
+    // &.olympic-games {
+    //     border-bottom: 0;
+    // }
+    &.no-sub-heading {
+        h2 {
+            span {
+                display: none;
+            }
+        }
+    }
+    .text-end {
+        [dir="rtl"] & {
+            text-align: left !important;
+        }
+    }
+    h2 {
+        font-size: 88px;
+        @include fluid-steps(font-size, (20px, 50px, 50px, 88px));
+        font-weight: 800;
+        color: #043d56;
+        text-transform: uppercase;
+        line-height: 1;
+        margin-bottom: 0;
+        span {
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 16px, 16px, 20px));
+            margin-bottom: 10px;
+            // @include fluid-steps(margin-bottom, (10px, 10px, 5px, 10px));
+            font-weight: 700;
+            color: #043d56;
+            text-transform: uppercase;
+            line-height: 1;
+            opacity: 40%;
+            display: block;
+        }
+    }
+    .breadcrumb {
+        opacity: 1;
+        margin-top: 20px;
+        margin-bottom: 0;
+        @media only screen and (max-width: 757.98px) {
+            flex-direction: column;
+            align-items: start;
+            margin-top: 20px;
+        }
+        .breadcrumb-item {
+            opacity: 40%;
+            transition: 0.4s all ease;
+            a {
+                color: #043d56;
+            }
+            &::before {
+                @media only screen and (max-width: 757.98px) {
+                    display: none;
+                }
+            }
+            &.active {
+                opacity: 1;
+            }
+            &:hover {
+                opacity: 1;
+                transition: 0.4s all ease;
+            }
+        }
+    }
+}

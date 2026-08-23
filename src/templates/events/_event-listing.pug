@@ -1,0 +1,172 @@
+section.event-listing-section
+    .container-lg
+        .row
+            .col-12
+                .filter-header
+                    .heading-box
+                        h2
+                            |All Events 
+            .col-12
+                .filter-header
+                    .heading-box
+                        a.download-btn(type="button")
+                            |Download PDF
+                            img(src="assets/images/icons/downloadIcon.svg" alt="")
+                        button.collapse-btn.d-block.d-lg-none(type='button' data-bs-toggle='collapse' data-bs-target='#filterCollapse' aria-expanded='false' aria-controls='filterCollapse')
+                            img(src="assets/images/events/filter-icon.svg" alt="")
+                    #filterCollapse.collapse.d-lg-block
+                        .filter-box
+                            select.filter-select(name='type')
+                                option(value='all') All Type
+                                option(value='sports') Sports
+                                option(value='community') Community
+
+                            select.search-filter-select(name='type')
+                                option(value='all') All Months
+                                option(value='January') January
+                                option(value='February') February
+                                option(value='March') March
+                                option(value='April') April
+                                option(value='May') May
+                                option(value='June') June
+                                option(value='July') July
+                                option(value='August') August
+
+                            select.search-filter-select(name='type')
+                                option(value='all') All Sports
+                                option(value='Aquatics') Aquatics
+                                option(value='Archery') Archery
+                                option(value='Athletics') Athletics
+                                option(value='Badminton') Badminton
+                                option(value='Basketball') Basketball
+                                option(value='Boxing') Boxing
+                                option(value='Cricket') Cricket
+                                option(value='Equestrian') Equestrian
+
+                            select.search-filter-select(name='type')
+                                option(value='all') All Locations
+                                option(value='Local') Local
+                                option(value='International') International
+                                option(value='Arab') Arab
+                                option(value='Asian') Asian
+                                option(value='Gulf') Gulf
+                            //- Use "disabled" class to disable the button
+                            button.filter-btn(type="button")
+                                |Apply
+                            button.filter-btn.d-none(type="button")
+                                |Clear All
+
+
+
+        .row
+            .col-lg-6.col-md-6.col-12
+                .event-item
+                    .img-box
+                        img(src="assets/images/events/item1.png" alt="Event")
+                    .content-box
+                        .date-box
+                            p
+                                |20
+                            span
+                                |OCT’ 25
+                        h4
+                            |The international friendly tournament..
+                        .location
+                            img(src="assets/images/events/location-primary.svg" alt="location")
+                            p
+                                |Al Gharafa playgrounds
+                        a(href="#")
+                            |Read More
+            .col-lg-6.col-md-6.col-12
+                .event-item
+                    .img-box
+                        img(src="assets/images/events/item2.png" alt="Event")
+                    .content-box
+                        .date-box
+                            p
+                                |24
+                            span
+                                |OCT’ 25
+                        h4
+                            |FIBA Asia Cup 2025 Qualifiers
+                        .location
+                            img(src="assets/images/events/location-primary.svg" alt="location")
+                            p
+                                |Al Gharafa Sports Club Hall
+                        a(href="#")
+                            |Read More
+            .col-lg-6.col-md-6.col-12
+                .event-item
+                    .img-box
+                        img(src="assets/images/events/item3.png" alt="Event")
+                    .content-box
+                        .date-box
+                            p
+                                |15
+                            span
+                                |NOV’ 25
+                        h4
+                            |QOC HALF MARATHON 2025
+                        .location
+                            img(src="assets/images/events/location-primary.svg" alt="location")
+                            p
+                                |Al Gharafa Sports Club Hall
+                        a(href="#")
+                            |Read More
+            .col-lg-6.col-md-6.col-12
+                .event-item
+                    .img-box
+                        img(src="assets/images/events/item4.png" alt="Event")
+                    .content-box
+                        .date-box
+                            p
+                                |20
+                            span
+                                |NOV’ 25
+                        h4
+                            |Flag Relay
+                        .location
+                            img(src="assets/images/events/location-primary.svg" alt="location")
+                            p
+                                |Al Gharafa playgrounds
+                        a(href="#")
+                            |Read More
+            .col-lg-6.col-md-6.col-12
+                .event-item
+                    .img-box
+                        img(src="assets/images/events/item1.png" alt="Event")
+                    .content-box
+                        .date-box
+                            p
+                                |20
+                            span
+                                |OCT’ 25
+                        h4
+                            |The international friendly tournament..
+                        .location
+                            img(src="assets/images/events/location-primary.svg" alt="location")
+                            p
+                                |Al Gharafa playgrounds
+                        a(href="#")
+                            |Read More
+            .col-lg-6.col-md-6.col-12
+                .event-item
+                    .img-box
+                        img(src="assets/images/events/item2.png" alt="Event")
+                    .content-box
+                        .date-box
+                            p
+                                |24
+                            span
+                                |OCT’ 25
+                        h4
+                            |FIBA Asia Cup 2025 Qualifiers
+                        .location
+                            img(src="assets/images/events/location-primary.svg" alt="location")
+                            p
+                                |Al Gharafa Sports Club Hall
+                        a(href="#")
+                            |Read More
+            .col-12
+                .pagination-box
+                    include ../global/_pagination

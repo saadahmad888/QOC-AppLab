@@ -1,0 +1,486 @@
+.strategy-organizational-section {
+    padding-bottom: 150px;
+    @include fluid-steps(padding-bottom, (70px, 100px, 100px, 150px));
+    padding-top: 70px;
+    @include fluid-steps(padding-top, (30px, 50px, 50px, 70px));
+    .section-heading {
+        margin-bottom: 65px;
+        @include fluid-steps(margin-bottom, (25px, 45px, 45px, 65px));
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (22px, 22px, 22px, 32px));
+            line-height: 36px;
+            letter-spacing: -2%;
+            text-transform: uppercase;
+            color: #043d56;
+        }
+        p {
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+            line-height: 1.4;
+            letter-spacing: -1px;
+            color: #043d56;
+            margin-inline-start: auto;
+            width: fit-content;
+        }
+    }
+}
+
+.organizational-gird.temp-animated-class {
+    // display: grid;
+    // // gap: 30px;
+    // gap: clamp(16px, 3vw, 30px);
+    // grid-template-columns: 1fr;
+    // @media (min-width: 767.98px) {
+    //     grid-template-columns: repeat(2, 1fr);
+    // }
+    // @media (min-width: 991.98px) {
+    //     grid-template-columns: repeat(3, 1fr);
+    // }
+    display: flex !important;
+    align-items: end !important;
+    justify-content: center !important;
+    height: 100% !important;
+    margin-top: 200px !important;
+    // transition: 5s all ease;
+    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+        margin-top: 0px !important;
+    }
+}
+
+.organizational-item {
+    // position: relative;
+    &.temp-animated-class {
+        position: absolute !important;
+        width: 460px !important;
+        height: 274px !important;
+        // transition: 5s all ease;
+        &:nth-child(1) {
+            top: 500px !important;
+            z-index: 6 !important;
+            transition: 5s all ease !important;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                top: 350px !important;
+            }
+        }
+        &:nth-child(2) {
+            top: 450px !important;
+            z-index: 5 !important;
+            transition: 5s all ease !important;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                top: 300px !important;
+            }
+        }
+        &:nth-child(3) {
+            top: 400px !important;
+            z-index: 4 !important;
+            transition: 5s all ease !important;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                top: 250px !important;
+            }
+        }
+        &:nth-child(4) {
+            top: 350px !important;
+            z-index: 3 !important;
+            transition: 5s all ease !important;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                top: 200px !important;
+            }
+        }
+        &:nth-child(5) {
+            top: 300px !important;
+            z-index: 2 !important;
+            transition: 5s all ease !important;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                top: 150px !important;
+            }
+        }
+        &:nth-child(6) {
+            top: 250px !important;
+            z-index: 1 !important;
+            transition: 5s all ease !important;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                top: 100px !important;
+            }
+        }
+        span {
+            top: 40px !important;
+            inset-inline-start: 10px !important;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                top: 15px !important;
+                inset-inline-start: 15px !important;
+            }
+        }
+        .organizational-item-inner-mask {
+            p {
+                @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                    bottom: 40px !important;
+                    inset-inline-start: 70px !important;
+                }
+            }
+        }
+    }
+
+    @media only screen and (max-width: 767.98px) {
+        width: fit-content;
+        margin: 0 auto;
+    }
+
+    span {
+        position: absolute;
+        top: clamp(8px, 1vw, 15px);
+        inset-inline-start: clamp(10px, 2vw, 15px);
+
+        font-weight: 800;
+        font-size: 40px;
+        @include fluid-steps(font-size, (20px, 26px, 26px, 40px));
+        letter-spacing: -2px;
+        color: #34677e;
+        opacity: 0.4;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            top: 7px !important;
+            inset-inline-start: 11px !important;
+        }
+    }
+}
+
+.organizational-item-inner-mask {
+    background-color: #9bbcc0;
+
+    /* Keep same shape as desktop */
+    aspect-ratio: 4 / 5; // adjust if your SVG is slightly different
+
+    width: 100%;
+    // max-height: 375px;
+
+    /* Fluid height */
+    // height: clamp(220px, 20vw, 375px);
+    height: 100%;
+    // transition: 5s all ease ;
+
+    /* Mask */
+    -webkit-mask-image: url("../images/strategy/oe-mask.svg");
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+
+    mask-image: url("../images/strategy/oe-mask.svg");
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+
+    /* Fluid padding */
+    padding-inline: clamp(24px, 5vw, 75px);
+
+    position: relative;
+
+    @media only screen and (max-width: 991.98px) {
+        height: clamp(300px, 20vw, 375px);
+    }
+    @media only screen and (max-width: 767.98px) {
+        width: 450px;
+    }
+    @media only screen and (max-width: 575.98px) {
+        height: clamp(230px, 20vw, 375px);
+        width: 350px;
+    }
+
+    p {
+        position: absolute;
+        // bottom: clamp(24px, 6vw, 75px);
+        // inset-inline-start: clamp(24px, 5vw, 75px);
+        bottom: 20px;
+        inset-inline-start: 80px;
+        width: calc(100% - clamp(48px, 10vw, 150px));
+        // transition: 5s all ease ;
+
+        font-weight: 700;
+        font-size: 23px;
+        @include fluid-steps(font-size, (14px, 14px, 14px, 23px));
+        line-height: 1.35;
+        text-transform: uppercase;
+        color: #043d56;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            bottom: 40px !important;
+            inset-inline-start: 40px !important;
+        }
+    }
+}
+
+.organizational-item {
+    &:nth-child(1) {
+        .organizational-item-inner-mask {
+            background-color: #ee334e;
+        }
+    }
+    &:nth-child(2) {
+        .organizational-item-inner-mask {
+            background-color: #e4d9c5;
+        }
+    }
+    &:nth-child(3) {
+        .organizational-item-inner-mask {
+            background-color: #9bbcc0;
+        }
+    }
+    &:nth-child(4) {
+        .organizational-item-inner-mask {
+            background-color: #67bbaa;
+        }
+    }
+    &:nth-child(5) {
+        .organizational-item-inner-mask {
+            background-color: #cdda51;
+        }
+    }
+    &:nth-child(6) {
+        .organizational-item-inner-mask {
+            background-color: #d8d4d7;
+        }
+    }
+}
+.strategy-organizational-section {
+    &.animated {
+        .organizational-item {
+            &.temp-animated-class {
+                position: absolute !important;
+                width: 460px !important;
+                height: 274px !important;
+                // transition: 5s all ease;
+                &:nth-child(1) {
+                    top: 300px !important;
+                    inset-inline-start: calc(50% - 150px) !important;
+                    z-index: 6 !important;
+                    transition: 3s all ease !important;
+                    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                        top: 200px !important;
+                    }
+                }
+                &:nth-child(2) {
+                    top: 300px !important;
+                    inset-inline-start: calc(50% - 150px) !important;
+                    z-index: 5 !important;
+                    transition: 3s all ease !important;
+                    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                        top: 200px !important;
+                    }
+                }
+                &:nth-child(3) {
+                    top: 300px !important;
+                    inset-inline-start: calc(50% - 150px) !important;
+                    z-index: 4 !important;
+                    transition: 3s all ease !important;
+                    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                        top: 200px !important;
+                    }
+                }
+                &:nth-child(4) {
+                    top: 300px !important;
+                    inset-inline-start: calc(50% - 150px) !important;
+                    z-index: 3 !important;
+                    transition: 3s all ease !important;
+                    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                        top: 200px !important;
+                    }
+                }
+                &:nth-child(5) {
+                    top: 300px !important;
+                    inset-inline-start: calc(50% - 150px) !important;
+                    z-index: 2 !important;
+                    transition: 3s all ease !important;
+                    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                        top: 200px !important;
+                    }
+                }
+                &:nth-child(6) {
+                    top: 300px !important;
+                    inset-inline-start: calc(50% - 150px) !important;
+                    z-index: 1 !important;
+                    transition: 3s all ease !important;
+                    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                        top: 200px !important;
+                    }
+                }
+                span {
+                    opacity: 0;
+                    transition: 3s all ease 1s !important;
+                    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                        top: 15px !important;
+                        inset-inline-start: 74px !important;
+                    }
+                }
+                .organizational-item-inner-mask {
+                    p {
+                        @media (min-width: 1200px) and (max-width: 1399px),
+                            (min-width: 1400px) and (max-width: 1599px) {
+                            bottom: 40px !important;
+                            inset-inline-start: 70px !important;
+                        }
+                    }
+                }
+            }
+
+            @media only screen and (max-width: 767.98px) {
+                width: fit-content;
+                margin: 0 auto;
+            }
+
+            span {
+                position: absolute;
+                top: clamp(8px, 1vw, 15px);
+                inset-inline-start: clamp(10px, 2vw, 15px);
+
+                font-weight: 800;
+                font-size: 40px;
+                @include fluid-steps(font-size, (20px, 26px, 26px, 40px));
+                letter-spacing: -2px;
+                color: #34677e;
+                opacity: 0.4;
+                @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                    top: 7px !important;
+                    inset-inline-start: 11px !important;
+                }
+            }
+        }
+    }
+}
+.strategy-organizational-section {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+   
+
+
+    &.animated {
+        height: 100%; 
+        
+        @media (max-width: 768px) {
+            .organizational-gird {
+                display: grid;
+                // gap: 30px;
+                gap: clamp(16px, 3vw, 30px);
+                grid-template-columns: 1fr;
+                transition: 5s all ease;
+                @media (min-width: 767.98px) {
+                    grid-template-columns: repeat(2, 1fr);
+                }
+                @media (min-width: 991.98px) {
+                    grid-template-columns: repeat(3, 1fr);
+                }
+            }
+        }
+        
+        .organizational-item {
+            position: relative;              
+            width: unset;
+            height: unset;
+            transition: 1s all ease;
+
+            &:nth-child(1) {
+                top: unset;
+                inset-inline-start: unset;
+                z-index: unset;
+                transition: 1s all ease;
+            }
+
+            &:nth-child(2) {
+                top: unset;
+                inset-inline-start: unset;
+                z-index: unset;
+                transition: 1s all ease;
+            }
+
+            &:nth-child(3) {
+                top: unset;
+                inset-inline-start: unset;
+                z-index: unset;
+                transition: 1s all ease;
+            }
+
+            &:nth-child(4) {
+                top: unset;
+                inset-inline-start: unset;
+                z-index: unset;
+                transition: 1s all ease;
+            }
+
+            &:nth-child(5) {
+                top: unset;
+                inset-inline-start: unset;
+                z-index: unset;
+                transition: 1s all ease;
+            }
+
+            &:nth-child(6) {
+                top: unset;
+                inset-inline-start: unset;
+                z-index: unset;
+                transition: 1s all ease;
+            }
+
+            @media (min-width: 767.98px) {
+                position: absolute;
+                width: 33.33%;
+
+                &:nth-child(1) {
+                    top: 0;
+                    inset-inline-start: 0; 
+                }
+                &:nth-child(2) {
+                    top: 0;
+                    inset-inline-start: 33.33%; 
+                }
+                &:nth-child(3) {
+                    top: 0;
+                    inset-inline-start: 66.66%; 
+                }
+                &:nth-child(4) {
+                    top: calc(clamp(220px, 20vw, 375px) + 20px);
+                    inset-inline-start: 0; 
+                }
+                &:nth-child(5) {
+                    top: calc(clamp(220px, 20vw, 375px) + 20px);
+                    inset-inline-start: 33.33%; 
+                }
+                &:nth-child(6) {
+                    top: calc(clamp(220px, 20vw, 375px) + 20px);
+                    inset-inline-start: 66.66%; 
+                }
+            }
+
+            span {
+                top: clamp(8px, 1vw, 15px);
+                inset-inline-start: clamp(10px, 2vw, 15px);
+                // transition: 5s all ease;
+            }
+
+            .organizational-item-inner-mask {
+                height: clamp(220px, 20vw, 375px);
+                // transition: 5s all ease;
+                // p {
+                //     bottom: clamp(24px, 6vw, 75px) !important;
+                //     inset-inline-start: clamp(24px, 5vw, 75px) !important;
+                //     transition: 5s all ease;
+                //     @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                //         bottom: 40px !important;
+                //         inset-inline-start: 40px !important;
+                //     }
+                // }
+
+                // @media (min-width: 767.98px) {
+                //     border: 2px solid red; 
+                // }
+            }
+        }
+    }
+
+    @media (min-width: 767.98px) {
+        & > .container-lg .organizational-gird  {
+            position: relative;
+            min-height: 640px;
+            min-height: clamp(470px, 42vw, 800px);
+        }
+    }
+}

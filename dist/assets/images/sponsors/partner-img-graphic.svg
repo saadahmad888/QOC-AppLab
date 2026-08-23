@@ -1,0 +1,49 @@
+<svg width="180" height="238" viewBox="0 0 180 238" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_n_1400_15991)">
+<path d="M119.961 59.0859L149.595 88.9189L149.401 59.0859H119.961Z" fill="#5478B7"/>
+<path d="M179.339 89.0234H149.898L179.058 118.404H149.898L179.533 148.236L179.339 118.684L179.533 118.856L179.339 89.0234Z" fill="#5478B7"/>
+<path d="M119.961 0L149.595 29.8328L149.401 0H119.961Z" fill="#5478B7"/>
+<path d="M179.339 29.9375H149.898L179.102 59.3609H149.898L179.533 89.1937L179.339 59.598L179.533 59.7704L179.339 29.9375Z" fill="#5478B7"/>
+<path d="M179.339 0.28125H149.898L179.533 30.1142L179.339 0.28125Z" fill="#5478B7"/>
+<path d="M58.9453 0L88.5794 29.8328L88.3855 0H58.9453Z" fill="#5478B7"/>
+<path d="M88.8828 29.9375L118.517 59.7704L118.323 29.9375H88.8828Z" fill="#5478B7"/>
+<path d="M88.8828 0.28125L118.517 30.1142L118.323 0.28125H88.8828Z" fill="#5478B7"/>
+<path d="M59.5716 59.3654L59.3776 30.3516H29.9375L58.6233 59.2361H29.9375L59.5716 89.0689L59.3776 60.012L59.5716 60.2061V59.9905L88.5806 89.1982L88.3867 59.3654H59.5716Z" fill="#5478B7"/>
+<path d="M118.323 89.3281H88.8828L117.763 118.407H88.8828L118.517 148.239L118.323 118.967L118.517 119.161L118.323 89.3281Z" fill="#5478B7"/>
+<path d="M88.8828 59.6406L118.517 89.4734L118.323 59.6406H88.8828Z" fill="#5478B7"/>
+<path d="M0 0.40625L29.6341 30.2391L29.4401 0.40625H0Z" fill="#5478B7"/>
+<path d="M59.3776 0.6875H29.9375L59.5716 30.5204L59.3776 0.6875Z" fill="#5478B7"/>
+<path d="M0 58.9531L29.6341 88.7861L29.4401 58.9531H0Z" fill="#5478B7"/>
+<path d="M119.961 177.211L149.595 207.044L149.401 177.211H119.961Z" fill="#5478B7"/>
+<path d="M149.898 207.148L179.533 237.003L179.339 207.148H149.898Z" fill="#5478B7"/>
+<path d="M119.961 118.125L149.595 147.958L149.401 118.125H119.961Z" fill="#5478B7"/>
+<path d="M179.339 148.062H149.898L179.102 177.486H149.898L179.533 207.319L179.339 177.723L179.533 177.917L179.339 148.062Z" fill="#5478B7"/>
+<path d="M59.5716 118.128L59.3776 88.8984H29.9375L58.9465 118.128L88.5806 147.961L88.3867 118.128H59.5716Z" fill="#5478B7"/>
+<path d="M88.8828 148.062L118.517 177.917L118.323 148.062H88.8828Z" fill="#5478B7"/>
+<path d="M88.3867 177.49H59.5716L59.3776 148.477H29.9375L58.6017 177.361H29.9375L59.5716 207.194L59.3776 178.137L59.5716 178.331V178.115L88.5806 207.345L88.3867 177.49Z" fill="#5478B7"/>
+<path d="M88.8828 207.453L118.517 237.286L118.323 207.453H88.8828Z" fill="#5478B7"/>
+<path d="M88.8828 177.766L118.517 207.599L118.323 177.766H88.8828Z" fill="#5478B7"/>
+<path d="M0 118.531L29.6341 148.364L29.4401 118.531H0Z" fill="#5478B7"/>
+<path d="M59.3776 118.812H29.9375L59.5716 148.645L59.3776 118.812Z" fill="#5478B7"/>
+<path d="M0 177.078L29.6341 206.911L29.4401 177.078H0Z" fill="#5478B7"/>
+<path d="M29.9375 207.023L59.5716 236.878L59.3776 207.023H29.9375Z" fill="#5478B7"/>
+</g>
+<defs>
+<filter id="filter0_n_1400_15991" x="0" y="0" width="179.533" height="237.285" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="2 2" stitchTiles="stitch" numOctaves="3" result="noise" seed="7551" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="#FFFFFF" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect1_noise_1400_15991">
+<feMergeNode in="shape" />
+<feMergeNode in="color1" />
+</feMerge>
+</filter>
+</defs>
+</svg>

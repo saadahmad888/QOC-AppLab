@@ -1,0 +1,95 @@
+.venues-section {
+    .venues-slider {
+        overflow: hidden;
+
+        .swiper-wrapper {
+            display: flex;
+        }
+
+        .swiper-slide {
+            height: 100%;
+        }
+    }
+    .ms-md-auto {
+        [dir="rtl"] & {
+            margin-left: unset !important;
+            margin-inline-start: auto !important;
+        }
+    }
+}
+.venues-item {
+    padding: 22px;
+    border: 1px solid #0000001a;
+    figure {
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+        height: 222px;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            height: 170px;
+        }
+        @media only screen and (max-width: 575.98px) {
+            height: 150px;
+        }
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center center;
+            transition: 0.5s all ease;
+        }
+        a {
+            position: absolute;
+            bottom: -100px;
+            inset-inline-start: -100px;
+            background: #00000080;
+
+            width: 78px;
+            height: 78px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.5s all ease;
+            img {
+                width: 35px;
+                height: 35px;
+                object-fit: contain;
+                transition: 0.5s all ease;
+            }
+        }
+    }
+    &:hover {
+        figure {
+            overflow: hidden;
+            img {
+                transform: scale(1.15);
+                transition: 0.5s all ease;
+            }
+            a {
+                bottom: 0;
+                inset-inline-start: 0;
+                transition: 0.5s all ease;
+                img {
+                    width: 35px;
+                    height: 35px;
+                    object-fit: contain;
+                    transform: scale(1);
+                    transition: 0.5s all ease;
+                }
+            }
+        }
+    }
+    p {
+        margin-bottom: 5px;
+    }
+    .location {
+        img {
+            width: auto;
+            height: 17px;
+        }
+        span {
+            opacity: 60%;
+        }
+    }
+}

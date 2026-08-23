@@ -1,0 +1,42 @@
+- var currentPage = currentPage || ''
+
+if floating_search=='olympic'
+    .floating-search
+        .input-group
+            span#search-sports.input-group-text
+                img(src="assets/images/icons/search.svg" alt="Search Icon")
+            input.form-control(type="text" placeholder="Search for sports...")
+
+        .button-box
+            a(
+                href="/olympic-sports-listing.html"
+                class=currentPage === '/olympic-sports-listing.html' ? 'active' : ''
+            ) Sports
+
+            a(
+                href="/commisions-sports-listing.html"
+                class=currentPage === '/commisions-sports-listing.html' ? 'active' : ''
+            ) Commissions
+else if floating_search=='federation'
+    .floating-search
+        .input-group
+            span#search-sports.input-group-text
+                img(src="assets/images/icons/search.svg" alt="Search Icon")
+            input.form-control(type="text" placeholder="Search for sports...")
+else if floating_search=='mediaCenter'
+    .floating-search
+        .input-group
+            span#search-sports.input-group-text
+                img(src="assets/images/icons/search.svg" alt="Search Icon")
+            input.form-control(type="text" placeholder="Search for sports...")
+
+        .button-box
+            a(
+                href="/media-center.html"
+                class=currentPage === '/media-center.html' ? 'active' : ''
+            ) News
+
+            a(
+                href="/gallery.html"
+                class=currentPage === '/gallery.html' ? 'active' : ''
+            ) Gallery

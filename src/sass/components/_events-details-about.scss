@@ -1,0 +1,108 @@
+.events-details-about-section {
+    padding: 72px 0 0 0;
+    @include fluid-steps(padding-top, (30px, 50px, 50px, 72px));
+    margin-bottom: 120px;
+    @include fluid-steps(margin-bottom, (40px, 70px, 70px, 120px));
+    position: relative;
+    &::before {
+        content: "";
+        position: absolute;
+        bottom: 0%;
+        inset-inline-end: 0;
+        width: 47%;
+        height: 300px;
+        background-image: url("../images/events/details/about-bg.svg");
+        background-repeat: no-repeat;
+        background-position: center right;
+        background-size: cover;
+        z-index: -1;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            width: 45%;
+            height: 220px;
+            bottom: 10px;
+            background-position: center left;
+        }
+        @media only screen and (max-width: 1199.98px) {
+            background-position: center left;
+        }
+        @media only screen and (max-width: 767.98px) {
+            background-image: none;
+        }
+    }
+    .content-side {
+        padding-inline-end: 80px;
+        @media only screen and (max-width: 767.98px) {
+            padding-inline-end: 0;
+        }
+        @include fluid-steps(padding-inline-end, (30px, 50px, 50px, 80px));
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+            text-transform: uppercase;
+            color: #043d56;
+            margin-bottom: 120px;
+            @include fluid-steps(margin-bottom, (20px, 70px, 70px, 120px));
+        }
+        p {
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+            line-height: 1.8;
+            color: #043d56;
+            opacity: 80%;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                letter-spacing: -1px;
+            }
+        }
+    }
+    .location-box {
+        height: 300px;
+        width: 100%;
+        padding: 24px;
+        border: 1px solid #0000001a;
+        background-color: #fff;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            height: 250px;
+        }
+        @media only screen and (max-width: 1199.98px) {
+            height: 250px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            margin-top: 30px;
+            padding: 16px;
+        }
+        .location-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 24px;
+            @include fluid-steps(margin-bottom, (12px, 14px, 14px, 18px));
+        }
+        p {
+            font-weight: 700;
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+            text-transform: uppercase;
+            color: #043d56;
+            margin-bottom: 0;
+        }
+        a {
+            font-weight: 500;
+            font-size: 18px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 18px));
+            letter-spacing: 0%;
+            color: #34677e;
+        }
+        .map-box {
+            height: calc(100% - 48px);
+            @media only screen and (max-width: 1199.98px) {
+                height: calc(100% - 35px);
+            }
+            iframe {
+                width: 100%;
+                height: 100%;
+            }
+        }
+    }
+}

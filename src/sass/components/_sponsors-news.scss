@@ -1,0 +1,18 @@
+.sponsors-news {
+    .text-end {
+        [dir="rtl"] & {
+            text-align: end !important;
+        }
+    }
+    .news-slider {
+        overflow: hidden;
+
+        .swiper-wrapper {
+            display: flex;
+        }
+
+        .swiper-slide {
+            height: 100%;
+        }
+    }
+}

@@ -1,0 +1,47 @@
+.policy-tabs {
+    background-color: rgba(98, 100, 105, 0.73);
+    //padding: 10px;
+    @include fluid-steps(padding, (8px, 10px));
+    border-radius: 16px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    backdrop-filter: blur(17px);
+    box-shadow: 0px 42px 50px 0px rgba(0, 0, 0, 0.03);
+    position: fixed;
+    bottom: 100px;
+    z-index: 9;
+    justify-content: space-between;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    border: none;
+
+    @media (max-width:1200px) {
+        width: calc(100% - 40px); 
+        
+    }
+
+
+    body:has(&) .footer { 
+        padding-bottom: 150px;
+    }
+
+    .nav-link {
+        color: $white;
+        font-weight: 500; 
+	    @include fluid-steps(font-size, (10px, 17px));
+        border: none; 
+        @include fluid-steps(padding-inline, (13px, 16px));
+        @include fluid-steps(padding-top, (12px, 17px));
+        @include fluid-steps(padding-bottom, (11px, 16px));
+
+        &.active {
+            color: $white;
+            box-shadow: inset 0.05rem 0.05rem 0px 0.00rem #D1D2D3, 0px 6px 43px 0px rgba(0, 0, 0, 0.25);
+            border: 1px solid;
+            border-image-source: linear-gradient(146.99deg, #FFFFFF -31.85%, rgba(255, 255, 255, 0) 94.91%);
+            background: rgba(187, 190, 196, 0.3); 
+            @include fluid-steps(border-radius, (6px, 12px));
+        }
+    }
+}

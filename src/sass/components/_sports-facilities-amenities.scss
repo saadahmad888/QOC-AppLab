@@ -1,0 +1,35 @@
+.amenities-box {
+    background-color: #fafafa;
+    padding: 50px;
+    padding-inline-end: 0;
+    @media only screen and (max-width: 767.98px) {
+        padding: 30px;
+    }
+    @media only screen and (max-width: 575.98px) {
+        padding: 20px;
+    }
+    .amenities-slider {
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        padding-bottom: 30px;
+        @media only screen and (max-width: 575.98px) {
+            padding: 20px;
+        }
+    }
+    .controls-with-progress {
+        margin-top: 30px;
+        @media only screen and (max-width: 575.98px) {
+            margin-top: 10px;
+        }
+    }
+}
+.amenities-item {
+    figure {
+        width: 100%;
+        aspect-ratio: 627 / 392;
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    }
+}

@@ -1,0 +1,26 @@
+/*!
+* Style Sheet for ""
+* version: 1
+* last modified:2023 By Applab
+* author: Applab
+* website: www.applab.qa
+*/
+
+/*b5 start -------------------------------------------------------------------------------------------------------------------*/
+
+@import "../../node_modules/bootstrap/scss/functions";
+@import "../../node_modules/bootstrap/scss/variables";
+@import "../../node_modules/bootstrap/scss/maps";
+@import "../../node_modules/bootstrap/scss/mixins";
+@import "../../node_modules/bootstrap/scss/utilities";
+
+/*b5 end ---------------------------------------------------------------------------------------------------------------------*/
+
+@import "base/fonts";
+@import "utilities/variables";
+@import "utilities/mixins";
+@import "utilities/functions";
+
+@import "components/section-banner", "components/section-whatson", "components/section-about", "components/section-gallery", "components/section-news", "components/section-spotlight", "components/section-sports";
+
+// @import 'components/section-banner', 'components/section-news', 'components/section-gateway', 'components/section-gallery', 'components/section-spotlight', 'components/section-events';

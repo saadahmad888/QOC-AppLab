@@ -1,0 +1,98 @@
+.facilities-listing-section {
+    .heading {
+        border-bottom: 1px solid #0000001a;
+    }
+    .pagination-box {
+        width: 100%;
+        border-top: 1px solid #16161614;
+        padding-top: 20px;
+        @include fluid-steps(padding-bottom, (30px, 40px, 40px, 75px));
+    }
+}
+.facility-item {
+    padding: 22px;
+    border: 1px solid #0000001a;
+    background-color: #fff;
+    .img-box {
+        margin-bottom: 30px;
+        position: relative;
+        overflow: hidden;
+        figure {
+            aspect-ratio: 16 / 9;
+            width: 100%;
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: 0.5s all ease;
+            }
+        }
+        a {
+            position: absolute;
+            bottom: -100px;
+            inset-inline-start: -100px;
+            background: #00000080;
+
+            width: 78px;
+            height: 78px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.5s all ease;
+            img {
+                width: 35px;
+                height: 35px;
+                object-fit: contain;
+            }
+        }
+    }
+    &:hover {
+        figure {
+            overflow: hidden;
+            img {
+                transform: scale(1.1);
+                transition: 0.5s all ease;
+            }
+        }
+        a {
+            bottom: 0;
+            inset-inline-start: 0;
+            transition: 0.5s all ease;
+            img {
+                width: 35px;
+                height: 35px;
+                object-fit: contain;
+            }
+        }
+    }
+    .content-box {
+        .desc {
+            p {
+                min-height: 46px;
+                height: 46px;
+                @media only screen and (min-width: 767.98px) and (max-width: 1499.98px) {
+                    min-height: 37px;
+                    height: 37px;
+                }
+                @media only screen and (max-width: 767.98px) {
+                    min-height: auto;
+                    height: auto;
+                }
+            }
+        }
+    }
+}
+.facility-tag {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    background-color: #f2f2f2;
+    padding: 5px 10px;
+    img {
+        width: 29px;
+        aspect-ratio: 29/16;
+        object-fit: contain;
+    }
+}

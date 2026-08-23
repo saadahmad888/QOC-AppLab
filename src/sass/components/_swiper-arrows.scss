@@ -1,0 +1,39 @@
+.pagination-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    .swiper-button {
+        &-next, &-prev {
+            position: static !important;
+            margin: 0;
+            &:after {
+                content: "";
+                display: inline-block;
+                @include size(16px);
+                -webkit-mask-image: url('../images/icons/doubleArrowRight.svg');
+                -webkit-mask-size: contain;
+                -webkit-mask-repeat: no-repeat;
+                background-color: $secondary-1;
+
+                [dir="rtl"] &{
+                    transform: rotate(180deg);
+                }
+            }
+        }
+        &-prev {
+            &:after {
+                transform: rotate(180deg);
+
+                [dir="rtl"] &{
+                    transform: rotate(0deg);
+                }
+            }
+        }
+    }
+    .swiper-count {
+        font-size: 20px;
+        color: $secondary-1;
+        font-weight: 500;
+    }
+}

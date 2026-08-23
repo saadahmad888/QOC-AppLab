@@ -1,0 +1,35 @@
+.awards-discover-section {
+    &.custom-margin {
+        margin-top: 70px;
+    }
+    .heading {
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 10px;
+        }
+    }
+    .desc {
+        width: 500px;
+        margin-inline-start: auto;
+        [dir="rtl"] & {
+            width: 100%;
+        }
+        @media only screen and (max-width: 991.98px) {
+            width: 100%;
+        }
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 40px;
+        }
+        p {
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+            font-weight: 500;
+            color: #043d56;
+            letter-spacing: -1px;
+            opacity: 80%;
+            [dir="rtl"] & {
+                width: fit-content;
+                margin-inline-start: auto;
+            }
+        }
+    }
+}

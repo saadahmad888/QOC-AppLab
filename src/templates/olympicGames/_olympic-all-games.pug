@@ -1,0 +1,386 @@
+section.olympic-games-section
+    .container-lg
+        .heading
+            .row
+                .col-lg-6.col-md-6.col-12
+                    h2
+                        |Past Games
+                .col-lg-6.col-md-6.col-12
+                    p
+                        |Qatar’s participation, achievements, and key milestones in previous Olympics.
+        .row.align-items-center
+            .col-lg-8.col-12
+                .olympic-games-tabs-box
+                    nav(style="--bs-breadcrumb-divider: '/';" aria-label='breadcrumb')
+                        ul#pills-tab.nav.nav-pills.breadcrumb(role='tablist')
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-all-tab.nav-link.active(data-bs-toggle='pill' data-bs-target='#pills-all' type='button' role='tab' aria-controls='pills-all' aria-selected='true') 
+                                    span
+                                        |ALL
+                                    span
+                                        | (20)
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-olympic-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-olympic' type='button' role='tab' aria-controls='pills-olympic' aria-selected='false') 
+                                    span
+                                        |Olympic Sports
+                                    span
+                                        | (20)
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-paralympic-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-paralympic' type='button' role='tab' aria-controls='pills-paralympic' aria-selected='false') 
+                                    span
+                                        |Paralympic sports
+                                    span
+                                        | (20)
+            .col-lg-4.col-12
+                .filter-box
+                    select.search-filter-select(name='type')
+                        option(value='all') Select Years
+                        option(value='2019') 2019
+                        option(value='2020') 2020
+                        option(value='2021') 2021
+                        option(value='2022') 2022
+                        option(value='2023') 2023
+                        option(value='2024') 2024
+                        option(value='2025') 2025
+                        option(value='2026') 2026
+            .col-12
+                #pills-tabContent.tab-content
+                    #pills-olympic.tab-pane.fade(role='tabpanel' aria-labelledby='pills-olympic-tab' tabindex='0')
+                        .row
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item1.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Paris 2024
+                                        p
+                                            |Olympic Summer Games
+                                        span
+                                            |26 Jul’ 2024  -  11 Aug’ 2024
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item2.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Gangwon 2024
+                                        p
+                                            |Olympic Winter Youth Games
+                                        span
+                                            |19 Jan’ 2024  -  2 Feb’ 2024
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item3.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Trinidad and Tobago 2023
+                                        p
+                                            |Commonwealth Youth Games
+                                        span
+                                            |4 Aug ‘2023  -  11 Aug’ 2023
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item4.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Birmingham 2022
+                                        p
+                                            |Commonwealth Games
+                                        span
+                                            |28 Jul’ 2022  -  8 Aug’ 2022
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item5.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Beijing 2022
+                                        p
+                                            |Olympic Winter  Games
+                                        span
+                                            |4 Feb’ 2022  -  20 Feb’ 2022
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item6.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Tokyo 2020
+                                        p
+                                            |Olympic Summer Games
+                                        span
+                                            |23 Jul’ 2021  -  8 Aug’’ 2021
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item7.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Lausanne 2020
+                                        p
+                                            |Olympic Winter Youth Games
+                                        span
+                                            |10 Jan’ 2020  -  19 Jan’ 2020
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item8.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Buenos Aires 2018
+                                        p
+                                            |Olympic Summer Youth Games
+                                        span
+                                            |6 Oct’ 2018  -  18 OcT’  2018
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item9.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Gold Coast 2018
+                                        p
+                                            |Commonwealth Games
+                                        span
+                                            |4 Apr’ 2018  -  15 Apr’ 2018
+                            .col-12
+                                .pagination-box
+                                    include ../global/_pagination
+                    #pills-paralympic.tab-pane.fade(role='tabpanel' aria-labelledby='pills-paralympic-tab' tabindex='0')
+                        .row
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item1.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Paris 2024
+                                        p
+                                            |Olympic Summer Games
+                                        span
+                                            |26 Jul’ 2024  -  11 Aug’ 2024
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item2.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Gangwon 2024
+                                        p
+                                            |Olympic Winter Youth Games
+                                        span
+                                            |19 Jan’ 2024  -  2 Feb’ 2024
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item3.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Trinidad and Tobago 2023
+                                        p
+                                            |Commonwealth Youth Games
+                                        span
+                                            |4 Aug ‘2023  -  11 Aug’ 2023
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item4.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Birmingham 2022
+                                        p
+                                            |Commonwealth Games
+                                        span
+                                            |28 Jul’ 2022  -  8 Aug’ 2022
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item5.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Beijing 2022
+                                        p
+                                            |Olympic Winter  Games
+                                        span
+                                            |4 Feb’ 2022  -  20 Feb’ 2022
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item6.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Tokyo 2020
+                                        p
+                                            |Olympic Summer Games
+                                        span
+                                            |23 Jul’ 2021  -  8 Aug’’ 2021
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item7.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Lausanne 2020
+                                        p
+                                            |Olympic Winter Youth Games
+                                        span
+                                            |10 Jan’ 2020  -  19 Jan’ 2020
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item8.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Buenos Aires 2018
+                                        p
+                                            |Olympic Summer Youth Games
+                                        span
+                                            |6 Oct’ 2018  -  18 OcT’  2018
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item9.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Gold Coast 2018
+                                        p
+                                            |Commonwealth Games
+                                        span
+                                            |4 Apr’ 2018  -  15 Apr’ 2018
+                            .col-12
+                                .pagination-box
+                                    include ../global/_pagination
+                    #pills-all.tab-pane.fade.show.active(role='tabpanel' aria-labelledby='pills-all-tab' tabindex='0')
+                        .row
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item1.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Paris 2024
+                                        p
+                                            |Olympic Summer Games
+                                        span
+                                            |26 Jul’ 2024  -  11 Aug’ 2024
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item2.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Gangwon 2024
+                                        p
+                                            |Olympic Winter Youth Games
+                                        span
+                                            |19 Jan’ 2024  -  2 Feb’ 2024
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item3.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Trinidad and Tobago 2023
+                                        p
+                                            |Commonwealth Youth Games
+                                        span
+                                            |4 Aug ‘2023  -  11 Aug’ 2023
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item4.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Birmingham 2022
+                                        p
+                                            |Commonwealth Games
+                                        span
+                                            |28 Jul’ 2022  -  8 Aug’ 2022
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item5.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Beijing 2022
+                                        p
+                                            |Olympic Winter  Games
+                                        span
+                                            |4 Feb’ 2022  -  20 Feb’ 2022
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item6.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Tokyo 2020
+                                        p
+                                            |Olympic Summer Games
+                                        span
+                                            |23 Jul’ 2021  -  8 Aug’’ 2021
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item7.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Lausanne 2020
+                                        p
+                                            |Olympic Winter Youth Games
+                                        span
+                                            |10 Jan’ 2020  -  19 Jan’ 2020
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item8.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Buenos Aires 2018
+                                        p
+                                            |Olympic Summer Youth Games
+                                        span
+                                            |6 Oct’ 2018  -  18 OcT’  2018
+                            .col-lg-4.col-md-6.col-12
+                                a.d-block.olympic-game-item(href="#")
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/olympicGames/item9.svg" alt="") 
+                                    .content-box
+                                        h6
+                                            |Gold Coast 2018
+                                        p
+                                            |Commonwealth Games
+                                        span
+                                            |4 Apr’ 2018  -  15 Apr’ 2018
+                            .col-12
+                                .pagination-box
+                                    include ../global/_pagination

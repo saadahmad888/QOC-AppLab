@@ -1,0 +1,18 @@
+.terms-and-conditions-section {
+    .desc-box {
+        margin-bottom: 45px;
+        @include fluid-steps(margin-bottom, (20px, 30px, 30px, 45px));
+    }
+    p {
+        font-weight: 400;
+        font-size: 20px;
+        @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+        color: #34677e;
+    }
+    h5 {
+        font-weight: 700;
+        font-size: 24px;
+        @include fluid-steps(font-size, (16px, 16px, 16px, 24px));
+        color: #043d56;
+    }
+}

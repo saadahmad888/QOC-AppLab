@@ -1,0 +1,109 @@
+.strategy-outcomes-section {
+    padding-top: 150px;
+    @include fluid-steps(padding-top, (70px, 100px, 100px, 150px));
+    padding-bottom: 70px;
+    @include fluid-steps(padding-bottom, (30px, 50px, 50px, 70px));
+    .section-heading {
+        margin-bottom: 65px;
+        @include fluid-steps(margin-bottom, (25px, 45px, 45px, 65px));
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (22px, 22px, 22px, 32px));
+            line-height: 36px;
+            letter-spacing: -2%;
+            text-transform: uppercase;
+            color: #043d56;
+        }
+        p {
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+            line-height: 1.4;
+            letter-spacing: -1px;
+            color: #043d56;
+            margin-inline-start: auto;
+            width: fit-content;
+        }
+    }
+    .animation-row {
+        transform: translateX(110%);
+        transition: 1s all ease;
+    }
+    &.animated {
+        .animation-row {
+            transform: translateX(0);
+            transition: 1s all ease;
+        }
+    }
+}
+
+.outcome-item {
+    background-color: #e5f2f9;
+    padding: 8px 10px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    width: 100%;
+    @media only screen and (max-width: 991.98px) {
+        margin-bottom: 30px;
+    }
+    &.last {
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 0px;
+        }
+    }
+
+    .number-side {
+        width: 150px;
+        @include fluid-steps(width, (70px, 100px, 100px, 150px));
+        padding: 27px 40px;
+        @include fluid-steps(padding-block, (18px, 18px, 18px, 27px));
+        @include fluid-steps(padding-inline, (30px, 30px, 30px, 40px));
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px){
+            padding: 20px 20px;
+        }
+        span {
+            font-weight: 800;
+            font-size: 40px;
+            @include fluid-steps(font-size, (25px, 25px, 25px, 40px));
+            letter-spacing: -4%;
+            opacity: 10%;
+            color: #043d56;
+        }
+    }
+    .content-side {
+        background-color: #fff;
+        padding: 33px 20px 46px 33px;
+        width: 100%;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px){
+            padding: 25px 20px 30px 33px;
+        }
+        figure {
+            width: 72px;
+            height: 72px;
+            margin-bottom: 75px;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                width: 62px;
+                height: 62px;
+                margin-bottom: 55px;
+            }
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                object-position: center center;
+            }
+        }
+        h4 {
+            font-weight: 800;
+            font-size: 22px;
+            @include fluid-steps(font-size, (16px, 16px, 16px, 22px));
+            letter-spacing: -2%;
+            color: #043d56;
+            text-transform: uppercase;
+            padding-inline-start: 10px;
+            margin-bottom: 0;
+        }
+    }
+}

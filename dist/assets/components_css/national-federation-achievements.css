@@ -1,0 +1,21 @@
+body:has(#nf-milestone-section) .nf-achiveements-sec {
+  margin-top: 60px !important;
+}
+body:has(#nf-milestone-section) .nf-achiveements-sec::before {
+  display: block !important;
+}
+
+.nf-achiveements-sec {
+  margin-top: 0 !important;
+}
+.nf-achiveements-sec::before {
+  display: none !important;
+}
+.nf-achiveements-sec .lifelong-info p {
+  display: unset;
+  -webkit-line-clamp: unset;
+  -webkit-box-orient: unset;
+  overflow: unset;
+}
+
+/*# sourceMappingURL=national-federation-achievements.css.map */

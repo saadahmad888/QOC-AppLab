@@ -1,0 +1,78 @@
+.practice-box {
+    border: 1px solid rgba(52, 103, 126, 0.1);
+    height: 100%;
+    background-color: $white;
+    &-head {
+        background-color: rgba($light-green, 0.10);
+        padding: 16px 24px;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        figure {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background-color: $secondary-2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        p {
+            font-weight: 700;
+            color: $secondary-1;
+            font-size: 20px;
+	        @include fluid-steps(font-size, (16px, 18px, 20px));
+            margin: 0;
+        }
+    }
+    &-body {
+        padding: 24px;
+    }
+}
+.policy-ims {
+    margin-top: 20px;
+    @include fluid-steps(padding-top, (20px, 30px, 60px, 100px)); 
+
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+
+
+    figure {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background-color: $secondary-1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+    h4 {
+        font-weight: 700;
+        font-size: 30px;
+	    @include fluid-steps(font-size, (20px, 25px, 30px));
+        color: $secondary-1;
+        margin-bottom: 15px;
+    }
+    p {
+        font-size: 18px;
+        font-weight: 400;
+	    @include fluid-steps(font-size, (14px, 16px, 18px));
+        color: $secondary-2;
+        margin-bottom: 30px;
+    }
+}
+
+.policy-download {
+    margin-top: 40px;
+    border-top: 1px solid $grey-5;
+    padding-top:40px;
+    p {
+        margin: 0;
+        font-weight: 500;
+        color: $secondary-1;
+        font-size: 18px;
+        @include fluid-steps(font-size, (14px, 16px, 18px));
+    }
+}

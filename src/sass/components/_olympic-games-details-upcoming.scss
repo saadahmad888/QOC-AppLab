@@ -1,0 +1,34 @@
+.olympic-upcoming-games {
+    padding: 0px 0 70px 0;
+    @media only screen and (max-width: 767.98px) {
+        padding: 0px 0 30px 0;
+    }
+    .section-heading {
+        margin-bottom: 45px;
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+            text-transform: uppercase;
+            color: #043d56;
+        }
+        a {
+            font-weight: 500;
+            font-size: 18px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 18px));
+            text-transform: uppercase;
+            text-decoration: underline;
+            text-decoration-style: solid;
+            text-decoration-offset: 0%;
+            text-decoration-thickness: 0%;
+            text-decoration-skip-ink: auto;
+            color: #043d56;
+            margin-inline-start: auto;
+            display: block;
+            width: fit-content;
+        }
+    }
+}

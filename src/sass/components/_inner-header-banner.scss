@@ -1,0 +1,340 @@
+// .inner-header-banner {
+//     height: 500px;
+//     @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+//         height: 375px;
+//     }
+//     @media only screen and (max-width: 1200px) {
+//         height: 350px;
+//     }
+//     @media only screen and (max-width: 767.98px) {
+//         height: 300px;
+//     }
+//     @media only screen and (max-width: 575.98px) {
+//         height: 200px;
+//     }
+//     &.president {
+//         height: 400px;
+//         @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+//             height: 355px;
+//         }
+//         @media only screen and (max-width: 1200px) {
+//             height: 350px;
+//         }
+//         @media only screen and (max-width: 767.98px) {
+//             height: 300px;
+//         }
+//         @media only screen and (max-width: 575.98px) {
+//             height: 200px;
+//         }
+//     }
+//     &.strategy {
+//         height: 556px;
+//         @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+//             height: 450px;
+//         }
+//         @media only screen and (max-width: 1200px) {
+//             height: 350px;
+//         }
+//         @media only screen and (max-width: 767.98px) {
+//             height: 300px;
+//         }
+//         @media only screen and (max-width: 575.98px) {
+//             height: auto;
+//         }
+//     }
+//     &.no-pattern{
+//         figure{
+//             &::after{
+//                 display: none;
+//             }
+//         }
+//     }
+//     &.olympic-sport-details{
+//         margin-bottom: 130px;
+//         @include fluid-steps(margin-bottom, (50px, 90px, 90px, 130px));
+//     }
+//     figure {
+//         overflow: hidden;
+//         position: relative;
+//         height: 100%;
+//         margin: 0;
+
+//         .image-wrapper {
+//             height: 100%;
+//         }
+
+//         img {
+//             width: 100%;
+//             height: 100%;
+//             display: block;
+//             object-fit: cover;
+//             [dir="rtl"] & {
+//                 transform: scaleX(-1);
+//             }
+//         }
+//         &::after {
+//             content: "";
+//             display: block;
+//             background-image: url("../images/fig-graphic-1.svg");
+//             background-repeat: no-repeat;
+//             background-size: auto;
+//             width: 760px;
+//             height: 100%;
+//             position: absolute;
+//             top: 0;
+//             inset-inline-end: 0;
+//             z-index: 1;
+//             [dir="rtl"] & {
+//                 transform: scaleX(-1);
+//             }
+//             @media only screen and (max-width: 767.98px) {
+//                 width: 50%;
+//                 background-size: cover;
+//             }
+//         }
+//         &::before {
+//             content: "";
+//             display: block;
+//             background-image: url("../images/fig-corner.svg");
+//             background-repeat: no-repeat;
+//             background-size: auto;
+//             width: 150px;
+//             height: 56px;
+//             position: absolute;
+//             top: 0;
+//             inset-inline-start: 0;
+//             z-index: 1;
+//             [dir="rtl"] & {
+//                 transform: scaleX(-1);
+//             }
+//             @media only screen and (max-width: 767.98px) {
+//                 transform: scaleX(0.8);
+//                 inset-inline-start: -40px;
+//             }
+//         }
+//     }
+//     &.with-black-overlay {
+//         figure {
+//             height: 100%;
+//             .image-wrapper {
+//                 position: relative;
+//                 height: 100%;
+//                 &::after {
+//                     content: "";
+//                     display: block;
+//                     background:
+//                         radial-gradient(98.39% 281.26% at 47.45% 40.05%, rgba(0, 0, 0, 0) 0%, #000000 100%),
+//                         linear-gradient(178.28deg, rgba(0, 0, 0, 0) 61.22%, #000000 102.26%);
+//                     width: 100%;
+//                     height: 100%;
+//                     position: absolute;
+//                     top: 0;
+//                     inset-inline-start: 0;
+//                     z-index: 2;
+//                     // @media only screen and (max-width: 767.98px) {
+//                     //     width: 50%;
+//                     // }
+//                 }
+//                 &::before {
+//                     content: "";
+//                     display: block;
+//                     background-image: url("../images/fig-corner.svg");
+//                     background-repeat: no-repeat;
+//                     background-size: auto;
+//                     width: 150px;
+//                     height: 56px;
+//                     position: absolute;
+//                     top: 0;
+//                     inset-inline-start: 0;
+//                     z-index: 3;
+//                     [dir="rtl"] & {
+//                         transform: scaleX(-1);
+//                     }
+//                     @media only screen and (max-width: 767.98px) {
+//                         transform: scaleX(0.8);
+//                         inset-inline-start: -40px;
+//                     }
+//                 }
+//             }
+//         }
+//     }
+// }
+
+// ------------------------------
+// Height mixin (simple + reusable)
+// ------------------------------
+@mixin banner-height($desktop, $lg, $md, $sm, $xs) {
+    height: $desktop;
+
+    @media (min-width: 1200px) and (max-width: 1599px) {
+        height: $lg;
+    }
+    @media (max-width: 1200px) {
+        height: $md;
+    }
+    @media (max-width: 767.98px) {
+        height: $sm;
+    }
+    @media (max-width: 575.98px) {
+        height: $xs;
+    }
+}
+
+// ------------------------------
+// Base banner styles
+// ------------------------------
+.inner-header-banner {
+    @include banner-height(500px, 375px, 350px, 300px, 200px);
+
+    figure {
+        position: relative;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+
+        .image-wrapper {
+            position: relative;
+            height: 100%;
+        }
+
+        img,
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+
+            [dir="rtl"] & {
+                transform: scaleX(-1);
+            }
+        }
+        video {
+            pointer-events: none;
+        }
+
+        // Right graphic
+        &::after {
+            content: "";
+            position: absolute;
+            inset-inline-end: 0;
+            top: 0;
+            width: 760px;
+            height: 100%;
+            background: url("../images/fig-graphic-1.svg") no-repeat;
+            z-index: 1;
+
+            @media (max-width: 767.98px) {
+                width: 50%;
+                background-size: cover;
+            }
+
+            [dir="rtl"] & {
+                transform: scaleX(-1);
+            }
+        }
+
+        // Corner graphic
+        &::before {
+            content: "";
+            position: absolute;
+            inset-inline-start: 0;
+            top: 0;
+            width: 150px;
+            height: 56px;
+            background: url("../images/fig-corner.svg") no-repeat;
+            z-index: 1;
+
+            @media (max-width: 767.98px) {
+                transform: scaleX(0.8);
+                inset-inline-start: -40px;
+            }
+
+            [dir="rtl"] & {
+                transform: scaleX(-1);
+            }
+        }
+    }
+
+    // &.has-graphic {
+    //     figure::after {
+    //         content: "";
+    //         position: absolute;
+    //         inset-inline-end: 0;
+    //         top: 0;
+    //         width: 760px;
+    //         height: 100%;
+    //         background: url("../images/fig-graphic-1.svg") no-repeat;
+    //         z-index: 1;
+
+    //         @media (max-width: 767.98px) {
+    //             width: 50%;
+    //             background-size: cover;
+    //         }
+
+    //         [dir="rtl"] & {
+    //             transform: scaleX(-1);
+    //         }
+    //     }
+    // }
+
+    // ------------------------------
+    // Banner Variations
+    // ------------------------------
+
+    &.has-video{
+        @include banner-height(550px, 455px, 400px, 300px, 200px);
+    }
+
+    &.president {
+        @include banner-height(400px, 355px, 350px, 300px, 200px);
+    }
+
+    &.strategy {
+        @include banner-height(556px, 450px, 350px, 300px, auto);
+    }
+
+    &.no-pattern {
+        figure::after {
+            display: none;
+        }
+    }
+
+    &.olympic-sport-details {
+        margin-bottom: 130px;
+        @include fluid-steps(margin-bottom, (50px, 90px, 90px, 130px));
+    }
+
+    &.with-black-overlay {
+        .image-wrapper {
+            position: relative;
+            &::before {
+                content: "";
+                position: absolute;
+                inset-inline-start: 0;
+                top: 0;
+                width: 150px;
+                height: 56px;
+                background: url("../images/fig-corner.svg") no-repeat;
+                z-index: 3;
+
+                @media (max-width: 767.98px) {
+                    transform: scaleX(0.8);
+                    inset-inline-start: -40px;
+                }
+
+                [dir="rtl"] & {
+                    transform: scaleX(-1);
+                }
+            }
+            &::after {
+                content: "";
+                position: absolute;
+                inset: 0;
+                z-index: 2;
+                background:
+                    radial-gradient(98% 281% at 47% 40%, rgba(0, 0, 0, 0) 0%, #000 100%),
+                    linear-gradient(178deg, rgba(0, 0, 0, 0) 61%, #000 102%);
+            }
+        }
+    }
+}

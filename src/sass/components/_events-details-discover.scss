@@ -1,0 +1,100 @@
+.events-details-discover {
+    padding: 100px 0 70px 0;
+    @media only screen and (max-width: 767.98px) {
+        padding: 50px 0 30px 0;
+    }
+    .section-heading {
+        margin-bottom: 45px;
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+            text-transform: uppercase;
+            color: #043d56;
+        }
+        a {
+            font-weight: 500;
+            font-size: 18px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 18px));
+            text-transform: uppercase;
+            text-decoration: underline;
+            text-decoration-style: solid;
+            text-decoration-offset: 0%;
+            text-decoration-thickness: 0%;
+            text-decoration-skip-ink: auto;
+            color: #043d56;
+            margin-inline-start: auto;
+            display: block;
+            width: fit-content;
+        }
+    }
+    .discover-slider {
+        overflow: hidden;
+
+        .swiper-wrapper {
+            display: flex;
+        }
+
+        .swiper-slide {
+            height: 100%;
+        }
+    }
+
+    .controls {
+        display: flex;
+        align-items: center;
+        justify-self: center;
+        gap: 15px;
+        margin-top: 56px;
+        @media only screen and (max-width: 767.98px) {
+            margin-top: 20px;
+        }
+        button {
+            background-color: transparent;
+            border: 0;
+            [dir="rtl"] & {
+                transform: scaleX(-1);
+            }
+        }
+        p {
+            font-size: 16px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 16px));
+            font-weight: 500;
+            margin-bottom: 0;
+            color: #043d56;
+        }
+        .progress {
+            width: 300px;
+            height: 4px;
+            background: hsla(198, 91%, 18%, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+
+            @media (min-width: 1400px) and (max-width: 1599px) {
+                width: 200px;
+            }
+
+            @media (min-width: 1200px) and (max-width: 1399px) {
+                width: 180px;
+            }
+
+            @media only screen and (max-width: 991.98px) {
+                width: 180px;
+            }
+
+            @media only screen and (max-width: 767.98px) {
+                width: 150px;
+            }
+
+            .active-progress-bar {
+                height: 100%;
+                width: 0;
+                background: #043d56;
+                transition: width 0.4s ease;
+            }
+        }
+    }
+}

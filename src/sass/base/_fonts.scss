@@ -1,0 +1,130 @@
+//font-family: "Roboto", sans-serif;
+
+@font-face {
+    font-family: 'Loew Next Arabic';
+    src: url('../fonts/loewnextarabic-regular.eot');
+    src: url('../fonts/loewnextarabic-regular.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/loewnextarabic-regular.woff2') format('woff2'),
+         url('../fonts/loewnextarabic-regular.woff') format('woff'),
+         url('../fonts/loewnextarabic-regular.ttf') format('truetype'),
+         url('../fonts/loewnextarabic-regular.svg#loew_next_arabicregular') format('svg');
+    font-weight: 400;
+    font-style: normal;
+
+}
+@font-face {
+    font-family: 'Loew Next Arabic';
+    src: url('../fonts/loew-next-arabic-bold.eot');
+    src: url('../fonts/loew-next-arabic-bold.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/loew-next-arabic-bold.woff2') format('woff2'),
+         url('../fonts/loew-next-arabic-bold.woff') format('woff'),
+         url('../fonts/loew-next-arabic-bold.ttf') format('truetype'),
+         url('../fonts/loew-next-arabic-bold.svg#loew_next_arabicbold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+
+}
+@font-face {
+    font-family: 'Loew Next Arabic';
+    src: url('../fonts/loew_next_arabic_thin.eot');
+    src: url('../fonts/loew_next_arabic_thin.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/loew_next_arabic_thin.woff2') format('woff2'),
+         url('../fonts/loew_next_arabic_thin.woff') format('woff'),
+         url('../fonts/loew_next_arabic_thin.ttf') format('truetype'),
+         url('../fonts/loew_next_arabic_thin.svg#loew_next_arabicthin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+
+}
+@font-face {
+    font-family: 'Loew Next Arabic';
+    src: url('../fonts/loew_next_arabic_medium.eot');
+    src: url('../fonts/loew_next_arabic_medium.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/loew_next_arabic_medium.woff2') format('woff2'),
+         url('../fonts/loew_next_arabic_medium.woff') format('woff'),
+         url('../fonts/loew_next_arabic_medium.ttf') format('truetype'),
+         url('../fonts/loew_next_arabic_medium.svg#loew_next_arabicmedium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+
+}
+@font-face {
+    font-family: 'Loew Next Arabic';
+    src: url('../fonts/loew_next_arabic_light.eot');
+    src: url('../fonts/loew_next_arabic_light.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/loew_next_arabic_light.woff2') format('woff2'),
+         url('../fonts/loew_next_arabic_light.woff') format('woff'),
+         url('../fonts/loew_next_arabic_light.ttf') format('truetype'),
+         url('../fonts/loew_next_arabic_light.svg#loew_next_arabiclight') format('svg');
+    font-weight: 300;
+    font-style: normal;
+
+}
+@font-face {
+    font-family: 'Loew Next Arabic';
+    src: url('../fonts/loew_next_arabic_heavy.eot');
+    src: url('../fonts/loew_next_arabic_heavy.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/loew_next_arabic_heavy.woff2') format('woff2'),
+         url('../fonts/loew_next_arabic_heavy.woff') format('woff'),
+         url('../fonts/loew_next_arabic_heavy.ttf') format('truetype'),
+         url('../fonts/loew_next_arabic_heavy.svg#loew_next_arabicheavy') format('svg');
+    font-weight: 850;
+    font-style: normal;
+
+}
+@font-face {
+    font-family: 'Loew Next Arabic';
+    src: url('../fonts/loew_next_arabic_extrabold.eot');
+    src: url('../fonts/loew_next_arabic_extrabold.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/loew_next_arabic_extrabold.woff2') format('woff2'),
+         url('../fonts/loew_next_arabic_extrabold.woff') format('woff'),
+         url('../fonts/loew_next_arabic_extrabold.ttf') format('truetype'),
+         url('../fonts/loew_next_arabic_extrabold.svg#loew_next_arabicextrabold') format('svg');
+    font-weight: 800;
+    font-style: normal;
+
+}
+@font-face {
+    font-family: 'Loew Next Arabic';
+    src: url('../fonts/loew_next_arabic_black.eot');
+    src: url('../fonts/loew_next_arabic_black.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/loew_next_arabic_black.woff2') format('woff2'),
+         url('../fonts/loew_next_arabic_black.woff') format('woff'),
+         url('../fonts/loew_next_arabic_black.ttf') format('truetype'),
+         url('../fonts/loew_next_arabic_black.svg#loew_next_arabicblack') format('svg');
+    font-weight: 900;
+    font-style: normal;
+
+}
+
+
+@font-face {
+    font-family: 'LoewNextArabic';
+    src: url('../fonts/LoewNextArabicBold.eot');
+    src: url('../fonts/LoewNextArabicBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/LoewNextArabicBold.woff2') format('woff2'),
+        url('../fonts/LoewNextArabicBold.woff') format('woff'),
+        url('../fonts/LoewNextArabicBold.ttf') format('truetype'),
+        url('../fonts/LoewNextArabicBold.svg#LoewNextArabic-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'LoewNextArabic';
+    src: url('../fonts/LoewNextArabicRegular.eot');
+    src: url('../fonts/LoewNextArabicRegular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/LoewNextArabicRegular.woff2') format('woff2'),
+        url('../fonts/LoewNextArabicRegular.woff') format('woff'),
+        url('../fonts/LoewNextArabicRegular.ttf') format('truetype'),
+        url('../fonts/LoewNextArabicRegular.svg#LoewNextArabic-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --primary-font: "Loew Next Arabic";
+    --secondary-font: "LoewNextArabic";
+}

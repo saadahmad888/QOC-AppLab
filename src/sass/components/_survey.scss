@@ -1,0 +1,116 @@
+.survey-form-section {
+    position: relative;
+    // &::before{
+    //     content: "";
+    //     position: absolute;
+    //     top: 50%;
+    //     inset-inline-start: 0;
+    //     width: 100%;
+    //     height: 200px;
+    //     background-image: url("");
+    //     background-repeat: no-repeat;
+    //     background-position: center center;
+    //     background-size: cover;
+    // }
+    &::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        inset-inline-start: -5%;
+        transform: translate(0, -50%);
+        width: 50%;
+        height: 200px;
+        background-image: url("../images/survey/graphics.svg");
+        background-repeat: no-repeat;
+        background-position: right;
+        background-size: cover;
+        [dir="rtl"] & {
+            transform: translate(0, -50%) scaleX(-1);
+        }
+        @media only screen and (max-width: 991.98px) {
+            display: none;
+        }
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        inset-inline-end: -5%;
+        transform: translate(0, -50%) scaleX(-1);
+        width: 50%;
+        height: 200px;
+        background-image: url("../images/survey/graphics.svg");
+        background-repeat: no-repeat;
+        background-position: right;
+        background-size: cover;
+        [dir="rtl"] & {
+            transform: translate(0, -50%) scaleX(1);
+        }
+        @media only screen and (max-width: 991.98px) {
+            display: none;
+        }
+    }
+    .survey-form-inner {
+        border: 1px solid #e9eaeb;
+        background-color: #fff;
+        position: relative;
+        z-index: 1;
+    }
+}
+.survey-form-header {
+    position: relative;
+    border-top: 8px solid #043d56;
+    padding: 24px 32px 19px 32px;
+    background-color: #e5f2f999;
+}
+.survey-form {
+    .form-division {
+        padding: 40px 32px 20px 32px;
+        border-bottom: 1px solid #e9eaeb;
+        &:last-child {
+            border-bottom: 0;
+            padding: 12px 24px;
+        }
+    }
+    .btn-secondary-1 {
+        padding: 10px 30px;
+        background-color: #043d56 !important;
+        &:hover{
+            background-color: rgba(4, 61, 86, 0.8) !important;
+        }
+    }
+    .achievement-btn {
+        padding: 12px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        border: 1px solid #043d564d;
+        background-color: #fff;
+        box-shadow: 0px 1px 2px 0px #0a0d120d;
+        box-shadow: 0px 1px 2px 0px #0a0d120d;
+    }
+    .event-wrapper{
+        input{
+            width: 100%;
+        }
+    }
+}
+
+
+#survey-form .modal-header{
+    justify-content: space-between;
+    .btn-close{
+        margin: 0;
+    }
+}
+
+#ui-datepicker-div,
+.ui-datepicker{
+    background-color: #fff !important;
+}
+
+
+.form-text{
+    margin-top: 0 !important;
+}

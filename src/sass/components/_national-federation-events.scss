@@ -1,0 +1,250 @@
+.nf-event-section {
+    padding: 100px 0 70px 0;
+    @media only screen and (max-width: 767.98px) {
+        padding: 50px 0 30px 0;
+    }
+    .section-heading {
+        margin-bottom: 45px;
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+            text-transform: uppercase;
+            color: #043d56;
+        }
+        a {
+            font-weight: 500;
+            font-size: 18px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 18px));
+            text-transform: uppercase;
+            text-decoration: underline;
+            text-decoration-style: solid;
+            text-decoration-offset: 0%;
+            text-decoration-thickness: 0%;
+            text-decoration-skip-ink: auto;
+            color: #043d56;
+            margin-inline-start: auto;
+            display: block;
+            width: fit-content;
+        }
+    }
+    .nf-slider {
+        overflow: hidden;
+
+        .swiper-wrapper {
+            display: flex;
+        }
+
+        .swiper-slide {
+            height: 100%;
+        }
+    }
+
+    .controls {
+        display: flex;
+        align-items: center;
+        justify-self: center;
+        gap: 15px;
+        margin-top: 56px;
+        @media only screen and (max-width: 767.98px) {
+            margin-top: 20px;
+        }
+        button {
+            background-color: transparent;
+            border: 0;
+        }
+        p {
+            font-size: 16px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 16px));
+            font-weight: 500;
+            margin-bottom: 0;
+            color: #043d56;
+        }
+        .progress {
+            width: 300px;
+            height: 4px;
+            background: hsla(198, 91%, 18%, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+
+            @media (min-width: 1400px) and (max-width: 1599px) {
+                width: 200px;
+            }
+
+            @media (min-width: 1200px) and (max-width: 1399px) {
+                width: 180px;
+            }
+
+            @media only screen and (max-width: 991.98px) {
+                width: 180px;
+            }
+
+            @media only screen and (max-width: 767.98px) {
+                width: 150px;
+            }
+
+            .active-progress-bar {
+                height: 100%;
+                width: 0;
+                background: #043d56;
+                transition: width 0.4s ease;
+            }
+        }
+    }
+}
+.nf-item {
+    .event-item {
+        display: flex;
+        align-items: start;
+        justify-content: start;
+        gap: 24px;
+        height: 350px;
+        margin-bottom: 0;
+        @media (min-width: 1200px) and (max-width: 1399px) {
+            height: 250px;
+            gap: 15px;
+            margin-bottom: 0;
+        }
+        @media (min-width: 1400px) and (max-width: 1599px) {
+            height: 300px;
+            gap: 20px;
+            margin-bottom: 0;
+        }
+        @media only screen and (max-width: 1199px) {
+            height: 250px;
+        }
+        @media only screen and (max-width: 991.98px) {
+            height: 200px;
+        }
+        @media only screen and (max-width: 575.98px) {
+            flex-direction: column;
+            height: auto;
+        }
+        .img-box {
+            img {
+                height: 100%;
+                width: auto;
+                object-fit: cover;
+                object-position: center center;
+                @media (min-width: 1200px) and (max-width: 1399px) {
+                    height: 250px;
+                }
+                @media (min-width: 1400px) and (max-width: 1599px) {
+                    height: 300px;
+                }
+                @media only screen and (max-width: 1199px) {
+                    height: 250px;
+                }
+                @media only screen and (max-width: 991.98px) {
+                    height: 200px;
+                }
+                @media only screen and (max-width: 575.98px) {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+        }
+        .content-box {
+            position: relative;
+            height: 100%;
+            .date-box {
+                background-color: #fff;
+                border: 1px solid #0000001a;
+                padding: 15px 8px;
+                width: fit-content;
+                text-align: center;
+                width: 72px;
+                height: 72px;
+                margin-bottom: 32px;
+                @include fluid-steps(margin-bottom, (18px, 20px, 20px, 32px));
+                @media (min-width: 1200px) and (max-width: 1399px) {
+                    width: 55px;
+                    height: 55px;
+                }
+                @media (min-width: 1400px) and (max-width: 1599px) {
+                    width: 62px;
+                    height: 62px;
+                }
+                @media only screen and (max-width: 575.98px) {
+                    width: 62px;
+                    height: 62px;
+                }
+                p {
+                    font-weight: 800;
+                    font-size: 24px;
+                    @include fluid-steps(font-size, (14px, 16px, 16px, 24px));
+                    line-height: 1;
+                    color: #043d56;
+                    margin-bottom: 0;
+                }
+                span {
+                    font-weight: 500;
+                    font-size: 14px;
+                    @include fluid-steps(font-size, (8px, 8px, 8px, 14px));
+                    line-height: 1;
+                    color: #043d56;
+                    opacity: 70%;
+                    margin-bottom: 0;
+                    white-space: nowrap;
+                }
+            }
+            h4 {
+                font-weight: 700;
+                font-size: 24px;
+                @include fluid-steps(font-size, (14px, 16px, 16px, 24px));
+                text-transform: uppercase;
+                color: #043d56;
+                margin-bottom: 32px;
+                @include fluid-steps(margin-bottom, (18px, 20px, 20px, 32px));
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .location {
+                display: flex;
+                align-items: center;
+                justify-content: start;
+                gap: 8px;
+                opacity: 80%;
+                img {
+                    width: 20px;
+                    height: 20px;
+                }
+                p {
+                    font-weight: 500;
+                    font-size: 18px;
+                    @include fluid-steps(font-size, (12px, 13px, 13px, 18px));
+                    color: #043d56;
+                }
+            }
+            a {
+                font-weight: 500;
+                font-size: 18px;
+                @include fluid-steps(font-size, (12px, 13px, 13px, 18px));
+                vertical-align: middle;
+                text-transform: uppercase;
+                text-decoration: underline;
+                text-decoration-style: solid;
+                text-decoration-offset: 0%;
+                text-decoration-thickness: 0%;
+                text-decoration-skip-ink: auto;
+                color: #043d56;
+
+                position: absolute;
+                bottom: 0;
+
+                @media only screen and (max-width: 575.98px) {
+                    position: relative;
+                    margin-top: 20px;
+                    display: block;
+                    width: fit-content;
+                }
+            }
+        }
+    }
+}

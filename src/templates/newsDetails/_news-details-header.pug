@@ -1,0 +1,45 @@
+section.news-details-header
+    include ../global/_inner-page-header
+    .container-lg
+        .social-box.with-border.mb-4
+            ul
+                li
+                    a(href="#")
+                        img(src="assets/images/awards/link.svg" alt="Link")
+
+                li
+                    a(href="#")
+                        img(src="assets/images/thePresidentPage/twitter.svg" alt="Twitter X")
+            
+                li
+                    a(href="#")
+                        img(src="assets/images/thePresidentPage/facebook.svg" alt="FaceBook")
+            
+                li
+                    a(href="#")
+                        img(src="assets/images/awards/icon-watsapp.svg" alt="WhatsApp")
+            
+    .news-main-slider.swiper
+        .swiper-wrapper
+            .news-header-slider-item.with-black-overlay.swiper-slide
+                figure
+                    .image-wrapper
+                        img(src="assets/images/newDetails/slide1.png" alt="News Banner Image")
+
+            .news-header-slider-item.with-black-overlay.swiper-slide
+                figure
+                    .image-wrapper
+                        img(src="assets/images/newDetails/slide2.png" alt="News Banner Image")
+
+            .news-header-slider-item.with-black-overlay.swiper-slide
+                figure
+                    .image-wrapper
+                        img(src="assets/images/newDetails/slide3.png" alt="News Banner Image")
+    .controls
+        button.previous-btn
+            img(src="assets/images/majorEventDetails/slider-arrow.svg" alt="")
+        button.next-btn
+            img(src="assets/images/majorEventDetails/slider-arrow.svg" alt="")
+    a.scroll-indicator.white(href="#new-details-content-section")
+        .mouse
+            span.wheel

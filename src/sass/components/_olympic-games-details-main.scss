@@ -1,0 +1,322 @@
+.ogd-main-details {
+    padding-top: 60px;
+    .left-side {
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 50px;
+        }
+        .game-detail-box {
+            margin-bottom: 80px;
+            @include fluid-steps(margin-bottom, (30px, 50px, 50px, 80px));
+            .game-detail-heading {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                p {
+                    font-weight: 700;
+                    font-size: 20px;
+                    @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+                    text-transform: uppercase;
+                    color: #9bbcc0;
+                }
+            }
+            .game-detail-item {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                p {
+                    font-weight: 800;
+                    font-size: 20px;
+                    @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+                    text-transform: uppercase;
+                    color: #043d56;
+                }
+            }
+            .booking-button {
+                display: block;
+                text-align: center;
+                margin-top: 40px;
+                @include fluid-steps(margin-top, (20px, 30px, 30px, 40px));
+
+                width: 100%;
+                padding: 26px 20px;
+                background-color: #043d56;
+                border: 1px solid #043d56;
+                box-shadow: 0px 1px 2px 0px #0a0d120d;
+
+                font-weight: 700;
+                font-size: 22px;
+                @include fluid-steps(font-size, (14px, 16px, 16px, 22px));
+                color: #fff;
+
+                @media only screen and (max-width: 767.98px) {
+                    padding: 16px 20px;
+                }
+            }
+        }
+    }
+    .content-side {
+        p {
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+            color: #043d56;
+            opacity: 80%;
+            margin-bottom: 30px;
+            @include fluid-steps(margin-bottom, (14px, 20px, 20px, 30px));
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+    }
+}
+.main-bottom-banner {
+    padding-bottom: 80px;
+    @include fluid-steps(padding-bottom, (30px, 50px, 50px, 80px));
+    padding-top: 130px;
+    @include fluid-steps(padding-top, (50px, 90px, 100px, 130px));
+    figure {
+        position: relative;
+        width: 100%;
+        height: 400px;
+        @media only screen and (max-width: 767.98px) {
+            height: 150px;
+        }
+        .main-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center center;
+        }
+        .logo-img {
+            width: auto;
+            height: 250px;
+
+            position: absolute;
+            top: 50%;
+            inset-inline-end: 0%;
+            transform: translate(-50%, -50%);
+
+            [dir="rtl"] & {
+                inset-inline-end: 15%;
+            }
+
+            @media only screen and (max-width: 767.98px) {
+                height: 60px;
+            }
+        }
+    }
+}
+.fact-box {
+    width: 100%;
+    min-height: 500px;
+    background-color: #5478b7;
+    clip-path: polygon(0% 0%, 0% 88.4%, 9.86% 100%, 100% 100%, 100% 11.6%, 89.97% 0%);
+    padding-top: 50px;
+    padding-bottom: 60px;
+    padding-inline-start: 60px;
+    border-radius: 10px;
+    position: relative;
+    @media only screen and (max-width: 767.98px) {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        padding-inline-start: 30px;
+        min-height: auto;
+    }
+
+    /*
+    &::after {
+        content: "";
+        position: absolute;
+        top: 163px;
+        inset-inline-end: -9px;
+        width: 100px;
+        height: calc(100% - 222px);
+        z-index: 10;
+
+        background-color: #fff;
+
+        -webkit-mask-image: url("../images/olympicGames/details/factor_pattern.svg");
+        -webkit-mask-repeat: repeat;
+        -webkit-mask-position: center top;
+        -webkit-mask-size: 100px 100px;
+
+        mask-image: url("../images/olympicGames/details/factor_pattern.svg");
+        mask-repeat: repeat;
+        mask-position: center top;
+        mask-size: 100px 100px;
+
+        @media only screen and (max-width: 767.98px) {
+            top: 25%;
+        }
+    }
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 163px;
+        inset-inline-end: -10px;
+        width: 100px;
+        height: calc(100% - 222px);
+        z-index: 9;
+
+        background-color: #5478b7;
+
+        -webkit-mask-image: url("../images/olympicGames/details/factor_pattern.svg");
+        -webkit-mask-repeat: repeat;
+        -webkit-mask-position: center top;
+        -webkit-mask-size: 100px 100px;
+
+        mask-image: url("../images/olympicGames/details/factor_pattern.svg");
+        mask-repeat: repeat;
+        mask-position: center top;
+        mask-size: 100px 100px;
+
+        @media only screen and (max-width: 767.98px) {
+            top: 25%;
+        }
+    } */
+
+    // &::before {
+    //     content: "";
+    //     position: absolute;
+    //     top: 151px;
+    //     inset-inline-end: -12px;
+    //     width: 100px;
+    //     height: calc(100% - 211px);
+    //     z-index: 9;
+    //     background-color: #5478b7;
+    //     mask-image: url(../images/olympicGames/details/factor_pattern.svg);
+    //     mask-repeat: repeat-y;
+    //     mask-position: -17px 12px;
+
+    //     // @media only screen and (max-width: 767.98px) {
+    //     //     top: 25%;
+    //     // }
+    // }
+
+    .fact-box-heading {
+        padding-bottom: 20px;
+        background: #5478b7;
+        border-end-end-radius: 10px;
+        bottom: -2px;
+        position: relative;
+        z-index: 3;
+        // box-shadow: 13px 0px 0 #fff;
+
+        span {
+            font-weight: 700;
+            font-size: 20px;
+            @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+            text-transform: uppercase;
+            color: #ffffff;
+            opacity: 60%;
+            margin-bottom: 15px;
+        }
+        p {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+            text-transform: uppercase;
+            color: #fff;
+        }
+    }
+    .fact-inner-box {
+        position: relative;
+        min-height: 300px;
+        z-index: 1;
+
+        @media only screen and (max-width: 767.98px) {
+            min-height: auto;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            inset-inline-end: 0px;
+            width: 64px;
+            height: calc(100% - 1px);
+            z-index: 10;
+            background: url(../images/factor_pattern00.png);
+            background-repeat: repeat-y;
+            background-position: 0px -5px;
+            [dir="rtl"] & {
+                transform: scaleX(-1);
+            }
+        }
+
+        // .shadow-box {
+        //     width: calc(100% + 11px);
+        //     height: 100%;
+        //     background-color: #154772;
+        //     clip-path: polygon(0% 0%, 0% 88.4%, 9.86% 100%, 100% 100%, 100% 0%, 0% 0%);
+        //     position: absolute;
+        //     bottom: -11px;
+        //     inset-inline-start: -11px;
+        // }
+        .main-box {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            z-index: 1;
+
+            padding: 60px 100px 40px 40px;
+
+            [dir="rtl"] & {
+                padding: 60px 40px 40px 100px;
+            }
+
+            &::before {
+                content: "";
+                position: absolute;
+                width: calc(100% + 11px);
+                height: 100%;
+                background-color: #154772;
+                clip-path: polygon(0% 0%, 0% 88.4%, 9.86% 100%, 100% 100%, 100% 0%, 0% 0%);
+                position: absolute;
+                bottom: -11px;
+                inset-inline-start: -11px;
+            }
+            &::after {
+                content: "";
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                background-color: #fafafa;
+                clip-path: polygon(0% 0%, 0% 88.4%, 9.86% 100%, 100% 100%, 100% 0%, 0% 0%);
+                position: absolute;
+                bottom: 0;
+                inset-inline-start: 0;
+            }
+
+            ul {
+                position: relative;
+                z-index: 1;
+                li {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    margin-bottom: 12px;
+
+                    p {
+                        font-weight: 700;
+                        font-size: 22px;
+                        @include fluid-steps(font-size, (14px, 16px, 16px, 22px));
+                        text-transform: uppercase;
+                        color: #043d56;
+                        margin-bottom: 0;
+                    }
+                    span {
+                        font-weight: 700;
+                        font-size: 22px;
+                        @include fluid-steps(font-size, (14px, 16px, 16px, 22px));
+                        text-transform: uppercase;
+                        color: #043d56;
+                        opacity: 60%;
+                        margin-bottom: 0;
+                    }
+                }
+            }
+        }
+    }
+}

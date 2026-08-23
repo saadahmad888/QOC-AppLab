@@ -1,0 +1,66 @@
+.awards-discover-section {
+    position: relative;
+    background-color: #f9f7f5;
+    padding: 80px 0;
+    margin: 100px 0 98px 0;
+    @media only screen and (min-width: 1400px) and (max-width: 1599px) {
+        padding: 70px 0;
+    }
+    @media only screen and (max-width: 767.98px) {
+        margin-top: 45px;
+        padding: 40px 0 60px 0;
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        top: -50px;
+        inset-inline-start: 0;
+        width: 100%;
+        height: 100px;
+        background-image: url("../images/awards/awards-top.svg");
+        background-repeat: no-repeat;
+    }
+    &::before {
+        content: "";
+        position: absolute;
+        bottom: -98px;
+        inset-inline-start: 0;
+        width: 100%;
+        height: 98px;
+        background-image: url("../images/awards/awards-bottom.svg");
+        background-repeat: no-repeat;
+        background-position: center bottom;
+    }
+    .heading {
+        margin-bottom: 20px;
+        @media only screen and (min-width: 1400px) and (max-width: 1599px) {
+            margin-bottom: 20px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            position: relative;
+            z-index: 1;
+        }
+        h3 {
+            font-size: 32px;
+            @include fluid-steps(font-size, (22px, 28px, 24px, 32px));
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            color: #043d56;
+        }
+    }
+}
+.awards-list-outer {
+    position: relative;
+    padding-bottom: 50px;
+    @include fluid-steps(padding-bottom, (20px, 30px, 30px, 50px));
+    &::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        inset-inline-start: 25px;
+        width: calc(100% - 50px);
+        height: 1px;
+        background-color: #0000001a;
+    }
+}

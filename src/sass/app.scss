@@ -1,0 +1,148 @@
+/*!
+* Style Sheet for ""
+* version: 1
+* last modified:2023 By Applab
+* author: Applab
+* website: www.applab.qa
+*/
+
+/*b5 start -------------------------------------------------------------------------------------------------------------------*/
+
+
+@import "../../node_modules/bootstrap/scss/bootstrap";
+
+/*b5 end ---------------------------------------------------------------------------------------------------------------------*/
+
+@import 'base/fonts';
+@import 'themes/ltr';
+@import 'utilities/variables';
+
+
+
+@import 'utilities/mixins', 'utilities/functions';
+
+@import 'modules/buttons', 'base/reset', 'base/base';
+
+@import 'layout/header', 'layout/footer', 'layout/menu';
+
+// Global Components
+@import "components/_inner-page-header", "components/_inner-header-banner", "components/awards-list-section", "components/pagination", "components/floating-search", "components/controls-with-progressbar.scss", "components/filters";
+
+// President Page Components
+@import "components/_president-header", "components/_president-page-detail";
+
+// Leader Page Components
+@import "components/ourLeaders-header", "components/ourLeaders-leadership";
+
+// Our Team Page Components
+@import "components/_ourTeam-main";
+
+// Awards Pages
+@import "components/awards-details-header", "components/awards-overview", "components/awards-discover-section", "components/awards-latest-section", "components/awards-header";
+
+
+// Our Strategy Page Components
+@import "components/strategy-header", "components/_strategy-vision-mission", "components/_strategy-outcomes", "components/_strategy-stakeholders", "components/_strategy-internal-processes", "components/_strategy-organizational", "components/_strategy-values", "components/_strategy-map";
+
+// Olympic Sports Listing Page Components
+@import "components/olympic-sports", "components/olympic-commission";
+
+// Olympic Sports Details Page Components
+@import "components/olympic-sports-overview", "components/olympic-sports-athletes", "components/olympic-sports-news";
+
+// Olympic Commission Details Page Components
+@import "components/olympic-commission-details-header", "components/olympic-commission-details-vision-mission", "components/olympic-commission-details-responsibilities", "components/olympic-commission-details-objectives", "components/olympic-commission-details-members", "components/olympic-commission-details-contact";
+
+// National Federation Listing Page Components
+@import "components/national-federation";
+
+// National Federation Details Page Components
+@import "components/national-federation-header", "components/national-federation-overview", "components/national-federation-milestones", "components/national-federation-achievements", "components/national-federation-events";
+
+
+// Events Listing Page Components
+@import "components/events-header", "components/events-listing";
+
+// Events Details Page Components
+@import "components/events-details-header", "components/events-details-about", "components/events-details-partners", "components/events-details-banner", "components/events-details-discover";
+
+// Olympic Games Page Components
+@import "components/olympic-games-header", "components/olympic-all-games";
+
+// Olympic Games Details Page Components
+@import "components/olympic-games-details-header", "components/olympic-games-details-main", "components/olympic-games-details-news", "components/olympic-games-details-team", "components/olympic-games-details-upcoming";
+
+// Our Athletes Page Components
+@import "components/our-athletes-listing";
+
+// Our Athletes Details Page Components
+@import "components/athlete-details-header", "components/athlete-details-achievements", "components/athlete-details-news", "components/athlete-details-discover";
+
+// Major Event Details Page Components
+@import "components/major-event-details-header", "components/major-event-details-main", "components/major-event-details-sports", "components/major-event-details-venues", "components/major-event-details-information", "components/major-event-details-mascots";
+
+// Sports Facilities Page Components
+@import "components/sports-facilities-listing", "components/sports-facilities-map";
+
+// Sports Facilities Details Page Components
+@import "components/sports-facilities-about", "components/sports-facilities-amenities", "components/sports-facilities-explore";
+
+// Media Center Landing Page Components
+@import "components/media-center-header", "components/media-center-news-listing";
+
+// Gallery Page Components
+@import "components/gallery-listing";
+
+// Gallery Details Page Components
+@import "components/gallery-details-listing";
+
+// News Details Page Components
+@import "components/news-details-header", "components/news-details-content", "components/news-details-more-news";
+
+// Partners Page Components
+@import "components/partner-listing";
+
+// Terms and Conditions page Components
+@import "components/terms-and-conditions";
+
+// Privacy Policy page Components
+@import "components/privacy-policy";
+
+// Careers Page Components
+@import "components/careers-header", "components/careers-form";
+
+// Contact Us page Components
+@import "components/contact-us";
+
+// Sponsors page Components
+@import "components/sponsors-header", "components/sponsors-overview", "components/sponsors-news", "components/sponsors-partner";
+
+// Survey page Components
+@import "components/survey";
+
+// Annual Report page Components
+@import "components/annual-report-listing";
+
+// Search Results page Components
+@import "components/search-results-listing";
+
+
+// Supplier form page Components
+@import "components/supplier-form";
+
+// 2FA Setting page Components
+@import "components/2fa-form";
+
+
+// Policy Page Components
+@import "components/_policyTab", "components/_policyArea", "components/_policyFAQ", "components/_policyFor", "components/_policyPractice";
+
+@import "components/partnerOlympic";
+
+@import "components/ourPresident", "components/section-whatson", "components/leader-details";
+
+@import "components/_programs";
+
+@import "components/newTimeline";
+@import "components/swiper-arrows";
+@import "components/olympicSlider";

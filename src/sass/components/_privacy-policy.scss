@@ -1,0 +1,38 @@
+.privacy-policy-section {
+    .desc-box {
+        margin-bottom: 45px;
+        @include fluid-steps(margin-bottom, (20px, 30px, 30px, 45px));
+    }
+    ul {
+        margin-inline-start: 30px;
+        margin-bottom: 10px;
+        li {
+            list-style-type: disc;
+            font-weight: 400;
+            font-size: 20px;
+            @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+            color: #34677e;
+        }
+    }
+    p {
+        font-weight: 400;
+        font-size: 20px;
+        @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+        color: #34677e;
+        a {
+            display: block;
+            width: fit-content;
+            font-weight: 700;
+            font-size: 20px;
+            @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+            color: #34677e;
+            text-decoration: underline;
+        }
+    }
+    h5 {
+        font-weight: 700;
+        font-size: 24px;
+        @include fluid-steps(font-size, (16px, 16px, 16px, 24px));
+        color: #043d56;
+    }
+}

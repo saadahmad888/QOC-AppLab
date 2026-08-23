@@ -1,0 +1,449 @@
+section.olympic-Sports-section
+    .container-lg
+        .row
+            .col-12
+                .olympic-Sports-tabs-box
+                    nav(style="--bs-breadcrumb-divider: '/';" aria-label='breadcrumb')
+                        ul#pills-tab.nav.nav-pills.breadcrumb(role='tablist')
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-olympic-tab.nav-link.active(data-bs-toggle='pill' data-bs-target='#pills-olympic' type='button' role='tab' aria-controls='pills-olympic' aria-selected='true') 
+                                    span
+                                        |Olympic Sports
+                                    span
+                                        | (20)
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-paralympic-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-paralympic' type='button' role='tab' aria-controls='pills-paralympic' aria-selected='false') 
+                                    span
+                                        |Paralympic sports
+                                    span
+                                        | (20)
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-all-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-all' type='button' role='tab' aria-controls='pills-all' aria-selected='false') 
+                                    span
+                                        |ALL Sports
+                                    span
+                                        | (20)
+                    p
+                        |Qatari athletes shine in a variety of Summer Olympic sports—from athletics and swimming to shooting and weightlifting. With dedication, skill, and strong support from the Qatar Olympic Committee they inspire the nation on the world stage.
+                #pills-tabContent.tab-content
+                    #pills-olympic.tab-pane.fade.show.active(role='tabpanel' aria-labelledby='pills-olympic-tab' tabindex='0')
+                        .row
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item.without-arrow
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo1.svg" alt="Flag")
+                                        figure.main-img
+                                            //- img(src="assets/images/olympicSports/slide1.gif" alt="Athlete")
+                                            video(
+                                                muted
+                                                playsinline
+                                                preload="auto"
+                                                autoplay
+                                                loop
+                                            )
+                                                source(src="assets/images/olympicSports/cricket.mov" type="video/mp4")
+                                                source(src="assets/images/olympicSports/slide1.webm" type="video/webm")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/athletics-logo.svg" alt="Athletics Logo")
+                                    .content-box
+                                        h4
+                                            |Athletics With Ninja Techniques
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo3.svg" alt="Flag")
+                                        figure.main-img
+                                            //- img(src="assets/images/olympicSports/basketball.png" alt="Athlete")
+                                            video(
+                                                muted
+                                                playsinline
+                                                preload="auto"
+                                                autoplay
+                                                loop
+                                            )
+                                                source(src="assets/images/olympicSports/cricket.mov" type="video/mp4")
+                                                source(src="assets/images/olympicSports/boxing.webm" type="video/webm")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/basketball-logo.svg" alt="Basketball Logo")
+                                    .content-box
+                                        h4
+                                            |BASKETBALL
+                                        //- p
+                                        //-     |Summer Sports
+                            
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/cycling.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/cycling.png" alt="Cycling")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/cycling-logo.svg" alt="Cycling Logo")
+                                    .content-box
+                                        h4
+                                            |Cycling
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo4.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/diving.png" alt="diving")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/diving-logo.svg" alt="DIVING Logo")
+                                    .content-box
+                                        h4
+                                            |DIVING
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo6.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/golf.png" alt="golf")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/golf-logo.svg" alt="Golf Logo")
+                                    .content-box
+                                        h4
+                                            |Golf
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo4.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/diving.png" alt="diving")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/diving-logo.svg" alt="diving Logo")
+                                    .content-box
+                                        h4
+                                            |SWIMMING
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo2.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/weightligting.png" alt="weightlifting")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/weightlifting-logo.svg" alt="weightlifting Logo")
+                                    .content-box
+                                        h4
+                                            |weightlifting
+                                        p
+                                            |Summer Sports
+                            .col-12
+                                .load-more-btn
+                                    a(href="")
+                                        |Load more
+                    #pills-paralympic.tab-pane.fade(role='tabpanel' aria-labelledby='pills-paralympic-tab' tabindex='0')
+                        .row
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item.without-arrow
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo1.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/slide1.gif" alt="Athlete")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/athletics-logo.svg" alt="Athletics Logo")
+                                    .content-box
+                                        h4
+                                            |Athletics
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo3.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/basketball.png" alt="Athlete")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/basketball-logo.svg" alt="Basketball Logo")
+                                    .content-box
+                                        h4
+                                            |PARA-BASKETBALL
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/cricket-flag.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/cricket.png" alt="cricket")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/cricket-logo.svg" alt="cricket Logo")
+                                    .content-box
+                                        h4
+                                            |PARA-Cricket
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/cycling.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/cycling.png" alt="Cycling")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/cycling-logo.svg" alt="Cycling Logo")
+                                    .content-box
+                                        h4
+                                            |PARA-Cycling
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo4.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/diving.png" alt="diving")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/diving-logo.svg" alt="DIVING Logo")
+                                    .content-box
+                                        h4
+                                            |PARA-DIVING
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo6.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/golf.png" alt="golf")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/golf-logo.svg" alt="Golf Logo")
+                                    .content-box
+                                        h4
+                                            |PARA-Golf
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/skewing-logo.png" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/skeying.png" alt="Skating")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/skewing-logo.png" alt="Skating Logo")
+                                    .content-box
+                                        h4
+                                            |PARA-Skating
+                                        p
+                                            |WINTER SPORTS
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo4.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/diving.png" alt="diving")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/diving-logo.svg" alt="diving Logo")
+                                    .content-box
+                                        h4
+                                            |SWIMMING
+                                        p
+                                            |Summer Sports
+                            .col-12
+                                .load-more-btn
+                                    a(href="")
+                                        |Load more
+                    #pills-all.tab-pane.fade(role='tabpanel' aria-labelledby='pills-all-tab' tabindex='0')
+                        .row
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item.without-arrow
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo1.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/slide1.gif" alt="Athlete")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/athletics-logo.svg" alt="Athletics Logo")
+                                    .content-box
+                                        h4
+                                            |Athletics
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo3.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/basketball.png" alt="Athlete")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/basketball-logo.svg" alt="Basketball Logo")
+                                    .content-box
+                                        h4
+                                            |BASKETBALL
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/cricket-flag.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/cricket.png" alt="cricket")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/cricket-logo.svg" alt="cricket Logo")
+                                    .content-box
+                                        h4
+                                            |Cricket
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/cycling.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/cycling.png" alt="Cycling")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/cycling-logo.svg" alt="Cycling Logo")
+                                    .content-box
+                                        h4
+                                            |Cycling
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo4.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/diving.png" alt="diving")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/diving-logo.svg" alt="DIVING Logo")
+                                    .content-box
+                                        h4
+                                            |DIVING
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo6.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/golf.png" alt="golf")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/golf-logo.svg" alt="Golf Logo")
+                                    .content-box
+                                        h4
+                                            |Golf
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/skewing-logo.png" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/skeying.png" alt="Skating")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/skewing-logo.png" alt="Skating Logo")
+                                    .content-box
+                                        h4
+                                            |PARA-Skating
+                                        p
+                                            |WINTER SPORTS
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo4.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/diving.png" alt="diving")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/diving-logo.svg" alt="diving Logo")
+                                    .content-box
+                                        h4
+                                            |SWIMMING
+                                        p
+                                            |Summer Sports
+                            .col-lg-3.col-md-6.col-sm-6.col-12
+                                .sports-item
+                                    .img-box
+                                        figure.flag
+                                            img(src="assets/images/olympicSports/sliderItemLogo2.svg" alt="Flag")
+                                        figure.main-img
+                                            img(src="assets/images/olympicSports/weightligting.png" alt="weightlifting")
+                                            a(href="")
+                                                img(src="assets/images/icons/RightArrowWhite.svg" alt="Arrow")
+                                        figure.logo
+                                            img(src="assets/images/olympicSports/weightlifting-logo.svg" alt="weightlifting Logo")
+                                    .content-box
+                                        h4
+                                            |weightlifting
+                                        p
+                                            |Summer Sports
+                            .col-12
+                                .load-more-btn
+                                    a(href="")
+                                        |Load more

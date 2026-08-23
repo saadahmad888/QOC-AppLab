@@ -1,0 +1,128 @@
+.vision-mission-section {
+    background-color: #043d56;
+    @include fluid-steps(padding-block, (50px, 70px, 70px, 100px));
+    position: relative;
+    margin-bottom: 128px;
+    @media only screen and (max-width: 575.98px) {
+        margin-bottom: 50px;
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        bottom: -128px;
+        inset-inline-start: 0;
+        width: 100%;
+        height: 157px;
+        background-image: url("../images/strategy/section-decore.svg");
+        background-size: cover;
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        @media only screen and (max-width: 575.98px) {
+            background-size: cover;
+            height: 48px;
+            bottom: -48px;
+        }
+    }
+    h2 {
+        font-weight: 800;
+        font-size: 56px;
+        @include fluid-steps(font-size, (20px, 32px, 32px, 56px));
+        text-transform: uppercase;
+        color: #fff;
+        @include fluid-steps(margin-bottom, (20px, 5px, 5px, 30px));
+    }
+    p {
+        font-weight: 500;
+        font-size: 20px;
+        @include fluid-steps(font-size, (12px, 13px, 13px, 20px));
+        color: #fff;
+        opacity: 80%;
+    }
+    img {
+        margin-bottom: 45px;
+        @include fluid-steps(margin-bottom, (20px, 20px, 20px, 45px));
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            width: 45px;
+            height: 45px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            width: 45px;
+            height: 45px;
+        }
+    }
+}
+.vision-box {
+    @include fluid-steps(padding-top, (10px, 10px, 10px, 30px));
+    @include fluid-steps(padding-bottom, (30px, 50px, 50px, 82px));
+    position: relative;
+    overflow: hidden;
+    &::after {
+        content: "";
+        position: absolute;
+        top: 30px;
+        inset-inline-end: -70%;
+        width: 100%;
+        height: 50px;
+        background-image: url("../images/strategy/vision-graphics.svg");
+        background-size: contain;
+        background-position: center center;
+        background-repeat: no-repeat;
+        transition: 1.5s all ease;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            top: 5px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            top: 15px;
+            background-size: cover;
+            background-position: center left;
+            height: 30px;
+        }
+    }
+}
+
+.mission-box {
+    text-align: end;
+    position: relative;
+    overflow: hidden;
+    &::after {
+        content: "";
+        position: absolute;
+        top: 5px;
+        inset-inline-start: -70%;
+        width: 100%;
+        height: 50px;
+        background-image: url("../images/strategy/vision-graphics.svg");
+        background-size: contain;
+        background-position: center center;
+        background-repeat: no-repeat;
+        transition: 1.5s all ease;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            top: 0px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            top: 10px;
+            background-size: cover;
+            background-position: center right;
+            height: 30px;
+        }
+    }
+}
+
+.animated .vision-box {
+    &::after {
+        inset-inline-end: -30%;
+        transition: 1.5s all ease;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            inset-inline-end: -33%;
+        }
+    }
+}
+.animated .mission-box {
+    &::after {
+        inset-inline-start: -30%;
+        transition: 1.5s all ease;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            inset-inline-start: -33%;
+        }
+    }
+}

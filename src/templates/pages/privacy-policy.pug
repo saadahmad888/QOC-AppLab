@@ -1,0 +1,115 @@
+doctype html
+html(lang="en" dir="ltr")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+        title QOC - Privacy Policy
+        - var inner_page_header = 'privacyPolicy'
+    body
+        
+        include ../partials/_header
+        include ../global/_inner-page-header
+        section.privacy-policy-section.mt-50px.mb-75px
+            .container-lg
+                .row
+                    .col-12
+                        .desc-box
+                            p
+                                |Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend faucibus eget vestibulum felis. Dictum quis montes, sit sit. Tellus aliquam enim urna, etiam. Mauris posuere vulputate arcu amet, vitae nisi, tellus tincidunt. At feugiat sapien varius id.
+                            p
+                                |Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor. Porttitor fames arcu quis fusce augue enim. Quis at habitant diam at. Suscipit tristique risus, at donec. In turpis vel et quam imperdiet. Ipsum molestie aliquet sodales id est ac volutpat. 
+                        .desc-box
+                            h5
+                                |Privacy Policy
+                            p
+                                |This site is operated by the Qatar Olympic Committee (QOC). This privacy statement outlines how the QOC collects and uses information related to you, the user of the site. By using this website, you consent to the collection, use, and (where applicable) transfer of your information as described below.
+                        .desc-box
+                            h5
+                                |What Information Do We Collect?
+                            p
+                                |We collect the following types of information from visitors to our website:
+                            ul
+                                li
+                                    |Information about the pages you visit (e.g., athlete or sports pages).
+                                li
+                                    |Log data, including browser type and settings, and usage patterns (such as how and when you accessed the site).
+                                li
+                                    |Device information, such as the type of device or operating system being used.
+                                li
+                                    |Information you voluntarily provide, such as through online or offline registration forms (including the Team Qatar Club), which may include contact details, email address, and date of birth.
+                            p
+                                |You may also grant us access to information from third-party services. For example, by linking your social media accounts (such as Facebook or Twitter) to our services, you allow us to obtain information from those accounts. The data we receive will depend on your privacy settings and the privacy policies of those services, so we encourage you to review them.
+                        .desc-box
+                            h5
+                                |How Do We Use Your Information?
+                            p
+                                |We use the information collected to better understand how our website is being used and to communicate with you. This may include providing updates about QOC activities or services that may be of interest to you, either from us or selected third parties, unless you have opted out of such communications.
+                        .desc-box
+                            h5
+                                |How Do We Use Your Personal Information?
+                            p
+                                |If you choose to provide personal information (such as your name and contact details), we may use it for the following purposes:
+                            ul
+                                li
+                                    |To deliver services you have requested, including communication via email or post.
+                                li
+                                    |To make parts of the website more convenient by avoiding repeated entry of your information.
+                                li
+                                    |For fraud detection and market research purposes.
+                                li
+                                    |If you have given consent (e.g., by checking a consent box), we may use your personal data for marketing QOC and/or third-party products, offers, and services, or as otherwise specified by you.
+                        .desc-box
+                            h5
+                                |Cookies
+                            p
+                                |The QOC website does not use cookies.
+                        .desc-box
+                            h5
+                                |Updating Your Information & Opting Out
+                            p
+                                |The QOC is committed to applying appropriate security measures to protect personal data. However, we cannot accept responsibility for any loss, disruption, or damage to your data or device that may occur while using content from this website. As a precaution, we strongly recommend regularly using antivirus software when downloading materials from the internet.
+                        .desc-box
+                            h5
+                                |Internet Security
+                            p
+                                |Our website may contain links to external sites that are beyond our control and not covered by this Privacy Policy. If you access these sites via our links, please note that they may collect and use your information in accordance with their own privacy policies, which may differ from ours.
+                        .desc-box
+                            h5
+                                |Changes to the Privacy Policy
+                            p
+                                |If any changes are made to this Privacy Policy, they will be posted on this page. We may also display a notice on other parts of the website or contact you directly via email. Continued use of the site indicates your acceptance of any changes to the policy.
+                        .desc-box
+                            h5
+                                |How to Contact the QOC
+                            p
+                                |We welcome your feedback regarding our website and privacy practices. For questions or comments, please contact us at:
+                                a(href="mailto:marcoms@olumpic.qa")
+                                    |marcoms@olumpic.qa
+                        
+
+        include ../partials/_footer
+
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+        script(src="assets/js/custom.js")
+        script(defer src="assets/js/vendor/jQuery-inView.min.js")
+        //- script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(type="importmap").
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module").
+            import { Popover } from 'bootstrap';
+            //- new Popover(document.getElementById('popoverButton'))
+
+        script.         
+            $(function () {
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            });

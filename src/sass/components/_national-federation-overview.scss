@@ -1,0 +1,224 @@
+body:has(#nf-milestone-section) .nf-overview-section {
+    margin-bottom: 80px;
+    @include fluid-steps(margin-bottom, (30px, 55px, 55px, 80px));
+    &::after {
+        display: block;
+    }
+}
+.nf-overview-section {
+    background-color: #e6f3fa;
+    padding-top: 70px;
+    @include fluid-steps(padding-top, (30px, 50px, 50px, 70px));
+    padding-bottom: 100px;
+    @include fluid-steps(padding-bottom, (30px, 70px, 70px, 100px));
+    margin-top: 70px;
+    @include fluid-steps(margin-top, (30px, 50px, 50px, 70px));
+    margin-bottom: 0;
+    position: relative;
+    &::before {
+        content: "";
+        position: absolute;
+        top: -58px;
+        inset-inline-start: 0;
+        width: 100%;
+        height: 148px;
+        background-image: url("../images/nationalFederation/details/overview-graphics.svg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: top center;
+        @media only screen and (max-width: 767.98px) {
+            background-size: contain;
+            height: 80px;
+            background-position: bottom center;
+        }
+        @media only screen and (max-width: 575.98px) {
+            background-size: contain;
+            height: 50px;
+            background-position: bottom center;
+            top: -40px;
+        }
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        bottom: -64px;
+        inset-inline-start: 0;
+        width: 100%;
+        height: 148px;
+        background-image: url("../images/nationalFederation/details/overview-graphics.svg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: bottom center;
+        display: none;
+        @media only screen and (max-width: 575.98px) {
+            background-size: contain;
+            height: 80px;
+            background-position: top center;
+        }
+        @media only screen and (max-width: 575.98px) {
+            background-size: contain;
+            height: 50px;
+            background-position: top center;
+            bottom: -40px;
+        }
+    }
+    .content-side {
+        position: relative;
+        z-index: 1;
+        @media only screen and (max-width: 991.98px) {
+            margin-bottom: 30px;
+        }
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+            text-transform: uppercase;
+            color: #043d56;
+            margin-bottom: 100px;
+            @include fluid-steps(margin-bottom, (30px, 70px, 70px, 100px));
+        }
+        p {
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+            letter-spacing: -1px;
+            color: #043d56;
+            opacity: 80%;
+        }
+    }
+}
+.nf-leaders-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    row-gap: 50px;
+    column-gap: 60px;
+    position: relative;
+    z-index: 1;
+    @media only screen and (max-width: 991.98px) {
+        column-gap: 0px;
+    }
+    @media only screen and (max-width: 767.98px) {
+        flex-direction: column;
+        column-gap: 140px;
+        row-gap: 30px;
+    }
+}
+
+.nf-leader-item {
+    // text-align: center;
+    min-width: 355px;
+    flex: 0 0 calc((100% - 0px) / 3);
+    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+        min-width: 40%;
+    }
+    @media only screen and (max-width: 1250px) {
+        min-width: 50%;
+    }
+    @media only screen and (max-width: 1199.98px) {
+        // width: 300px;
+        min-width: 50%;
+    }
+    @media only screen and (max-width: 991.98px) {
+        min-width: 300px;
+    }
+    @media only screen and (max-width: 767.98px) {
+        min-width: 50%;
+    }
+    .img-box {
+        width: 290px;
+        height: 290px;
+        position: relative;
+        margin: 0 auto;
+        transition: 0.3s all ease;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            width: 70%;
+            height: auto;
+        }
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            inset-inline-start: 7.5%;
+            width: 85%;
+            height: 100%;
+            background-image: url("../images/ourLeaders/leadershipImgBg.svg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: top center;
+            z-index: 0;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                background-size: contain;
+            }
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            inset-inline-start: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(
+                121.64% 82.73% at 53.3% 9.95%,
+                rgba(229, 242, 249, 0) 0%,
+                rgba(229, 242, 249, 0.184314) 60.56%,
+                #e5f2f9 100%
+            );
+            z-index: 1;
+        }
+        img {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+        }
+    }
+    &:hover {
+        .img-box {
+            scale: 1.05;
+            transform: translateY(-6px);
+            transition: 0.3s all ease;
+        }
+    }
+    p {
+        font-size: 19px;
+        @include fluid-steps(font-size, (14px, 14px, 14px, 19px));
+        font-weight: 700;
+        color: #043d56;
+        margin-bottom: 4px;
+        @media only screen and (min-width: 1500px) {
+            white-space: nowrap;
+        }
+        @media only screen and (max-width: 991.98px) {
+            padding-inline-start: 20px;
+        }
+    }
+    span {
+        display: block;
+        font-size: 18px;
+        @include fluid-steps(font-size, (12px, 13px, 13px, 18px));
+        font-weight: 500;
+        color: #34677e;
+        margin-bottom: 15px;
+        @include fluid-steps(margin-bottom, (7px, 5px, 5px, 15px));
+        @media only screen and (max-width: 991.98px) {
+            padding-inline-start: 20px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 0px;
+        }
+    }
+    a {
+        display: block;
+        width: fit-content;
+        margin: 0 auto;
+        font-size: 16px;
+        @include fluid-steps(font-size, (12px, 12px, 12px, 16px));
+        font-weight: 500;
+        color: #043d56;
+        text-transform: uppercase;
+        text-decoration: underline;
+        margin-bottom: 10px;
+    }
+}

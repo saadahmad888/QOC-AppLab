@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <noscript>
+      <link rel="stylesheet" href="assets/_css/app.css">
+    </noscript>
+    <title>QOC - Sports Facilities</title>
+  </head>
+  <body>
+    <header class="header inner-pages-header"> 
+      <div class="container-lg">
+        <div class="row navbar navbar-expand-lg">
+          <div class="col"><a href="#"> <img class="img-fluid logo-img" src="assets/images/Logo-dark.svg" alt="Qatar Olympic Committee"></a></div>
+          <div class="col-auto d-flex">
+            <button class="header-menu-btn" type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop"><span>Menu</span></button>
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+              <div class="header-menu">
+                <ul class="navbar-nav mx-auto">
+                  <li class="nav-item"><a class="nav-link active" data-menu="about" aria-current="page" href="#">About Us</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#" data-menu="sports">sports hub</a></li>
+                  <li class="nav-item"><a class="nav-link" href="our-athletes.html">Athletes Zone  </a></li>
+                  <li class="nav-item"><a class="nav-link" href="media-center.html">Media Center</a></li>
+                  <li class="nav-item"><a class="nav-link" href="/index.html">Contact Us </a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="header-right d-flex align-items-center gap-2 px-3"><a class="btn-search" href="#">Search  </a>
+              <div class="dropdown">
+                <button class="btn-accessibility dropdown-toggle" id="btnAccessibility" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true" aria-controls="accessibilityMenu" aria-label="Open accessibility options"></button>
+                <div class="dropdown-menu dropdown-menu-end p-3" id="accessibilityMenu" aria-labelledby="btnAccessibility" role="menu">
+                  <h6 class="dropdown-header text-uppercase text-center mb-3">Accessibilities</h6>
+                  <div class="accessibility-category">
+                    <p class="small text-muted">Font Size</p>
+                    <div class="btn-group" role="group" aria-label="Font size controls">
+                      <button class="btn btn-outline-secondary btn-sm decreasetext" type="button" aria-label="Decrease font size" title="Decrease font size (A−)" role="menuitem">A−</button>
+                      <button class="btn btn-outline-secondary btn-sm resettext" type="button" aria-label="Reset font size" title="Reset font size (A)" role="menuitem">A</button>
+                      <button class="btn btn-outline-secondary btn-sm increasetext" type="button" aria-label="Increase font size" title="Increase font size (A+)" role="menuitem">A+</button>
+                    </div>
+                  </div>
+                </div>
+              </div><a class="btn-language" href="#">EN</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="search-box">
+      <div class="container-lg">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-10 col-12">
+            <div class="input-box mb-50px">
+              <input type="text" placeholder="Search">
+              <button type="button"><img src="assets/images/icons/times.svg" alt="arrow"></button>
+            </div>
+            <div class="quick-search-box"><a class="quick-search" href="#">Qatar National Sports day<img src="assets/images/icons/search-arrow.svg" alt="arrow"></a><a class="quick-search" href="#">QOC half marathon<img src="assets/images/icons/search-arrow.svg" alt="arrow"></a><a class="quick-search" href="#">CHI Al Shaqab<img src="assets/images/icons/search-arrow.svg" alt="arrow"></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="staticBackdrop" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog modal-fullscreen menu-modal">
+        <div class="modal-content d-flex flex-row">
+          <div class="menu-modal-left pt-5"> <a href="/"><img class="img-fluid" src="assets/images/logo.svg" alt="doha bank logo"></a></div>
+          <div class="modal-content-inner">
+            <div class="d-flex justify-content-end"><a class="btn-close-holder" type="button" data-bs-dismiss="modal" aria-label="Close">
+                 Close<span class="btn-close"></span></a></div>
+            <div class="modal-body pt-5">
+              <div class="row">
+                <div class="col-lg-8">
+                  <h6 class="fw-500 pb-4 ls-4 text-menu-1"> MENU </h6>
+                  <div class="menu-modal-link-1">
+                    <ul class="pb-xl-5">
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="about" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>About QOC</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Our Story</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Message From The President</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Meet Our Leaders</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>QOC Team</span></a></li>
+                            <li class="nav-item"> <a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>QOC Strategy</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Policies</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Awards And Achievements</span></a></li>
+                          </ul>
+                          <div class="pt-4 sub-item-box">
+                            <figure> <img src="assets/images/event3.png" alt="events" width="150"></figure>
+                            <h5 class="text-menu-2 fw-400">Inspiring Generations </h5>
+                            <p class="text-menu-3 medium-text"> For 45 years, Qatar has inspired future generations, ignited dreams, and propelled athletes towards greatness.             </p>
+                          </div>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="sports" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>sports hub</span></a>
+                        <div class="dropdown-menu custom-flyout sports-hub">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Olympic Sports</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Commissions</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>National Federations</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Events</span></a></li>
+                          </ul>
+                          <div class="sports-box mt-auto">
+                            <div class="sports-box-head">
+                              <h2>OLYMPIC SPORTS</h2><a href="#">View All</a>
+                            </div>
+                            <div class="sports-slider-wrapper">
+                              <div class="swiper-btn prev-btn"><img src="assets/images/icons/left-arrow-blue.svg" alt=""></div>
+                              <div class="swiper sports-swiper">
+                                <div class="swiper-wrapper">
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo1.svg" alt="">
+                                    <p>Basket Ball</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo2.svg" alt="">
+                                    <p>Athletics</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo3.svg" alt="">
+                                    <p>Cycling</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo4.svg" alt="">
+                                    <p>Test</p>
+                                  </div>
+                                  <div class="swiper-slide sport-item"><img class="img-fluid" src="assets/images/olympicSports/sliderItemLogo5.svg" alt="">
+                                    <p>Test 3</p>
+                                  </div>
+                                </div>
+                              </div>
+                              <div class="swiper-btn next-btn"><img src="assets/images/icons/left-arrow-blue.svg" alt=""></div>
+                            </div>
+                          </div>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Sports Participation</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Olympic Games</span></a></li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="capital" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Doha Capital of Sport</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Major Events</span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Sports Facilities</span></a></li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="nav-item dropdown"><a class="menu-link" href="#" data-menu="capital" role="button" data-bs-toggle="dropdown" aria-expanded="false"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Get Involved</span></a>
+                        <div class="dropdown-menu custom-flyout">
+                          <ul class="menu-modal-link-2">
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Local & International Partnerships </span></a></li>
+                            <li class="nav-item"><a class="dropdown-item menu-link" href="#"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Programs & Initiatives</span></a></li>
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="nav-item d-lg-none"><a class="menu-link" href="https://www.google.com" role="button"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Mobile Menu 1</span></a></li>
+                      <li class="nav-item d-lg-none"><a class="menu-link" href="https://www.google.com" role="button"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Mobile Menu 2</span></a></li>
+                      <li class="nav-item d-lg-none"><a class="menu-link" href="https://www.google.com" role="button"><img class="menu-arrow img-fluid" src="assets/images/menu-arrow.svg" alt=""><span>Mobile Menu 3</span></a></li>
+                    </ul>
+                  </div>
+                  <div class="menu-modal-link-3 pt-xl-5"><a class="nav-link" href="#">Annual Reports</a><a class="nav-link" href="#">Sponsors </a><a class="nav-link" href="#">Join Our Team</a><a class="nav-link" href="#">Supplier Registration</a></div>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer pt-5 pb-3">
+              <div class="col mt-4 mt-lg-0">
+                <h6 class="fw-400 text-menu-1 text-uppercase pb-3">Follow Us</h6>
+                <ul class="menu-modal-link-4">
+                  <li><a href="#">
+                       X<img src="assets/images/icons/xIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       LinkedIn<img src="assets/images/icons/LinkedinIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       Facebook<img src="assets/images/icons/facebookIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       Instagram<img src="assets/images/icons/instagramIcon.svg" alt=""></a></li>
+                  <li><a href="#">
+                       Youtube<img src="assets/images/icons/youtubeIcon.svg" alt=""></a></li>
+                </ul>
+              </div>
+              <div class="col-auto"><a class="menu-social" href="#"> 
+                  <figure> <img src="assets/images/icons/callIcon.svg" alt="events"></figure><span>+947 000000</span></a><a class="menu-social" href="#"> 
+                  <figure> <img src="assets/images/icons/mailIcon.svg" alt="events"></figure><span>test@gmail.com</span></a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="floating-search">
+      <div class="input-group"><span class="input-group-text" id="search-sports"><img src="assets/images/icons/search.svg" alt="Search Icon"></span>
+        <input class="form-control" type="text" placeholder="Search for sports...">
+      </div>
+    </div>
+    <section class="sports-facilities-header-section">
+      <div class="inner-page-heading-section">
+        <div class="container-lg">
+          <div class="row">
+            <div class="col-12">
+              <h2><span>  QOC</span> SPORTS Facilities</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container-lg">
+        <div class="row">
+          <div class="col-lg-9 col-12 ms-auto">
+            <div class="strategy-header-description">
+              <p>Qatar offers a comprehensive and world-class sports facility network — from indoor arenas and multi-purpose domes, to high-performance training hubs and community-accessible courts. These venues underpin our commitment to sporting excellence, healthy living and delivering a lasting legacy for sport in the nation</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="inner-header-banner with-black-overlay has-video">
+        <figure>
+          <div class="image-wrapper">
+            <video autoplay muted loop playsinline poster="assets/images/sportsFacilities/banner-poster.png">
+              <source src="assets/images/sportsFacilities/banner.mp4" type="video/mp4">
+            </video>
+          </div>
+        </figure>
+      </div>
+    </section>
+    <section class="facilities-map-section js-animate">
+      <div class="left-side">
+        <div class="map-item">
+          <figure><img src="assets/images/sportsFacilities/stadium.svg" alt=""></figure>
+          <div class="content-box">
+            <p class="fs-32 fw-800 text-white mb-2">25</p><span class="fs-24 fw-500 text-white opacity-60 mb-0">Multi purpose stadium</span>
+          </div>
+        </div>
+        <div class="map-item">
+          <figure><img src="assets/images/sportsFacilities/pitches.svg" alt=""></figure>
+          <div class="content-box">
+            <p class="fs-32 fw-800 text-white mb-2">105</p><span class="fs-24 fw-500 text-white opacity-60 mb-0">Pitches</span>
+          </div>
+        </div>
+        <div class="map-item">
+          <figure><img src="assets/images/sportsFacilities/pools.svg" alt=""></figure>
+          <div class="content-box">
+            <p class="fs-32 fw-800 text-white mb-2">22</p><span class="fs-24 fw-500 text-white opacity-60 mb-0">Swimming Pools </span>
+          </div>
+        </div>
+      </div>
+      <div class="map-box">
+        <figure><img src="assets/images/sportsFacilities/map.png" alt=""></figure>
+      </div>
+      <div class="right-side">
+        <div class="map-item">
+          <figure><img src="assets/images/sportsFacilities/courts.svg" alt=""></figure>
+          <div class="content-box">
+            <p class="fs-32 fw-800 text-white mb-2">47</p><span class="fs-24 fw-500 text-white opacity-60 mb-0">Courts</span>
+          </div>
+        </div>
+        <div class="map-item">
+          <figure><img src="assets/images/sportsFacilities/arenas.svg" alt=""></figure>
+          <div class="content-box">
+            <p class="fs-32 fw-800 text-white mb-2">35</p><span class="fs-24 fw-500 text-white opacity-60 mb-0">Indoor arenas</span>
+          </div>
+        </div>
+        <div class="map-item">
+          <figure><img src="assets/images/sportsFacilities/gym.svg" alt=""></figure>
+          <div class="content-box">
+            <p class="fs-32 fw-800 text-white mb-2">34</p><span class="fs-24 fw-500 text-white opacity-60 mb-0">Gymnasium</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="facilities-listing-section pt-100px pb-70px">
+      <div class="container-lg">
+        <div class="row">
+          <div class="col-12">
+            <div class="heading mb-40px">
+              <h2 class="fs-32 fw-800 text-uppercase text-secondary-1 mb-3">Facilities</h2>
+              <p class="fs-17 fw-500 text-secondary-1 opacity-60 mb-4">Designed to host events of all scales — from major international <br>tournaments to regional and community competitions.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="facility-item mb-30px">
+              <div class="img-box">
+                <figure><img src="assets/images/sportsFacilities/item1.png" alt="Facility Image"></figure><a href=""><img src="assets/images/sportsFacilities/arrow-icon.svg" alt="Arrow"></a>
+              </div>
+              <div class="content-box">
+                <div class="heading-box d-flex align-items-center justify-content-between mb-2">
+                  <p class="fs-19 fw-700 text-secondary-1 mb-0 truncate-line-1">LUSAIL STADIUM</p>
+                  <div class="facility-tag"><img src="assets/images/sportsFacilities/user-chain.svg" alt="Users"><span class="fs-19 fw-700 text-secondary-1 text-uppercase mb-0">80.000</span></div>
+                </div>
+                <div class="location d-flex align-items-center justify-content-start gap-2 mb-4"><img src="assets/images/sportsFacilities/location.svg" alt="">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-1">15km north of central Doha</p>
+                </div>
+                <div class="desc">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-2">Lusail Stadium is the largest venue for the tournament and will host the World Cup final on Dec. 18.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="facility-item mb-30px">
+              <div class="img-box">
+                <figure><img src="assets/images/sportsFacilities/item2.png" alt="Facility Image"></figure><a href=""><img src="assets/images/sportsFacilities/arrow-icon.svg" alt="Arrow"></a>
+              </div>
+              <div class="content-box">
+                <div class="heading-box d-flex align-items-center justify-content-between mb-2">
+                  <p class="fs-19 fw-700 text-secondary-1 mb-0 truncate-line-1">LUSAIL STADIUM</p>
+                  <div class="facility-tag"><img src="assets/images/sportsFacilities/user-chain.svg" alt="Users"><span class="fs-19 fw-700 text-secondary-1 text-uppercase mb-0">60,000</span></div>
+                </div>
+                <div class="location d-flex align-items-center justify-content-start gap-2 mb-4"><img src="assets/images/sportsFacilities/location.svg" alt="">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-1">40km north of Doha</p>
+                </div>
+                <div class="desc">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-2">Named and designed after the tents used by nomads in the Gulf, the Al Bayt Stadium.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="facility-item mb-30px">
+              <div class="img-box">
+                <figure><img src="assets/images/sportsFacilities/item3.png" alt="Facility Image"></figure><a href=""><img src="assets/images/sportsFacilities/arrow-icon.svg" alt="Arrow"></a>
+              </div>
+              <div class="content-box">
+                <div class="heading-box d-flex align-items-center justify-content-between mb-2">
+                  <p class="fs-19 fw-700 text-secondary-1 mb-0 truncate-line-1">EDUCATION CITY STADIUM</p>
+                  <div class="facility-tag"><img src="assets/images/sportsFacilities/user-chain.svg" alt="Users"><span class="fs-19 fw-700 text-secondary-1 text-uppercase mb-0">60,000</span></div>
+                </div>
+                <div class="location d-flex align-items-center justify-content-start gap-2 mb-4"><img src="assets/images/sportsFacilities/location.svg" alt="">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-1">Doha</p>
+                </div>
+                <div class="desc">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-2">Inaugurated in 2020, the venue has already hosted the Club World Cup where Bayern Munich.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="facility-item mb-30px">
+              <div class="img-box">
+                <figure><img src="assets/images/sportsFacilities/item4.png" alt="Facility Image"></figure><a href=""><img src="assets/images/sportsFacilities/arrow-icon.svg" alt="Arrow"></a>
+              </div>
+              <div class="content-box">
+                <div class="heading-box d-flex align-items-center justify-content-between mb-2">
+                  <p class="fs-19 fw-700 text-secondary-1 mb-0 truncate-line-1">STADIUM 974</p>
+                  <div class="facility-tag"><img src="assets/images/sportsFacilities/user-chain.svg" alt="Users"><span class="fs-19 fw-700 text-secondary-1 text-uppercase mb-0">40,000</span></div>
+                </div>
+                <div class="location d-flex align-items-center justify-content-start gap-2 mb-4"><img src="assets/images/sportsFacilities/location.svg" alt="">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-1">5km from the airport</p>
+                </div>
+                <div class="desc">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-2">Lusail Stadium is the largest venue for the tournament and will host the World Cup final on Dec. 18.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="facility-item mb-30px">
+              <div class="img-box">
+                <figure><img src="assets/images/sportsFacilities/item5.png" alt="Facility Image"></figure><a href=""><img src="assets/images/sportsFacilities/arrow-icon.svg" alt="Arrow"></a>
+              </div>
+              <div class="content-box">
+                <div class="heading-box d-flex align-items-center justify-content-between mb-2">
+                  <p class="fs-19 fw-700 text-secondary-1 mb-0 truncate-line-1">KHALIFA INTERNATIONAL STADIUM</p>
+                  <div class="facility-tag"><img src="assets/images/sportsFacilities/user-chain.svg" alt="Users"><span class="fs-19 fw-700 text-secondary-1 text-uppercase mb-0">40,000</span></div>
+                </div>
+                <div class="location d-flex align-items-center justify-content-start gap-2 mb-4"><img src="assets/images/sportsFacilities/location.svg" alt="">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-1">11km from central Doha</p>
+                </div>
+                <div class="desc">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-2">The oldest stadium in Doha, the Khalifa International Stadium was built in 1976 for the Asian Games.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="facility-item mb-30px">
+              <div class="img-box">
+                <figure><img src="assets/images/sportsFacilities/item6.png" alt="Facility Image"></figure><a href=""><img src="assets/images/sportsFacilities/arrow-icon.svg" alt="Arrow"></a>
+              </div>
+              <div class="content-box">
+                <div class="heading-box d-flex align-items-center justify-content-between mb-2">
+                  <p class="fs-19 fw-700 text-secondary-1 mb-0 truncate-line-1">AHMAD BIN ALI STADIUM</p>
+                  <div class="facility-tag"><img src="assets/images/sportsFacilities/user-chain.svg" alt="Users"><span class="fs-19 fw-700 text-secondary-1 text-uppercase mb-0">40,000</span></div>
+                </div>
+                <div class="location d-flex align-items-center justify-content-start gap-2 mb-4"><img src="assets/images/sportsFacilities/location.svg" alt="">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-1">Al Rayyan, 20km west of Doha</p>
+                </div>
+                <div class="desc">
+                  <p class="fs-17 fw-500 text-secondary-1 opacity-60 truncate-line-2">Inaugurated in December 2020, it hosted the final of the Amir Cup - Qatar’s domestic cup.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="pagination-box">
+              <nav aria-label="Page navigation example">
+                <ul class="pagination justify-content-center">
+                  <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                  <li class="page-item"><a class="page-link" href="#">2</a></li>
+                  <li class="page-item"><a class="page-link" href="#">3</a></li>
+                  <li class="page-item disabled">
+                    <div class="page-link">...</div>
+                  </li>
+                  <li class="page-item"><a class="page-link" href="#">8</a></li>
+                  <li class="page-item"><a class="page-link" href="#">9</a></li>
+                  <li class="page-item"><a class="page-link" href="#">10</a></li>
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footerTop">
+        <div class="container CustomContainer">
+          <div class="row">
+            <div class="col-lg-6 col-md-6 col-12">
+              <div class="LogoBoxMain">
+                <div class="LogoBox"><a href=""><img src="assets/images/QOCLogo.svg" alt="QOCLogo"></a></div>
+                <div class="LogoBox">
+                  <p class="text">Team Qatar Official Supporters</p><a href=""><img src="assets/images/DohaBankLogo.svg" alt="DohaBankLogo"></a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-12">
+              <div class="subscribeBox">
+                <p class="subscribeTitle">Subscribe</p>
+                <p class="subscribeDesc">Get updates on inspiring journeys </p>
+                <div class="input-group">
+                  <input class="form-control" type="text" placeholder="Type your mail" aria-describedby="basic-addon2"><span class="input-group-text" id="basic-addon2">
+                    <button><img src="assets/images/icons/RightArrowWhite.svg" alt=""></button></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footerMain">
+        <div class="container CustomContainer">
+          <div class="row row-cols-lg-5 row-cols-md-3 row-cols-2">
+            <div class="col">
+              <div class="footerLinkBox">
+                <p class="title">Quick Links
+                  <ul>
+                    <li><a href="">Contact Us</a></li>
+                    <li><a href="">Athlete Zone</a></li>
+                    <li><a href="">Supplier Registration</a></li>
+                    <li><a href="">Qatar Anti-Doping</a></li>
+                  </ul>
+                </p>
+              </div>
+              <div class="footerLinkBox">
+                <ul>
+                  <li><img class="w-100" src="assets/images/iso-logo.svg" alt="ISO Logo"></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col">
+              <div class="footerLinkBox">
+                <p class="title">About
+                  <ul>
+                    <li><a href="">Our Story</a></li>
+                    <li><a href="">Message from the President</a></li>
+                    <li><a href="">Meet Our Leaders</a></li>
+                    <li><a href="">QOC Team</a></li>
+                    <li><a href="">QOC Strategy</a></li>
+                    <li><a href="">Policies</a></li>
+                    <li><a href="">Awards & Achievements </a></li>
+                  </ul>
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="footerLinkBox">
+                <p class="title">Doha the capital of sport
+                  <ul>
+                    <li><a href="">Major Events</a></li>
+                    <li><a href="">Sports facilities</a></li>
+                  </ul>
+                </p>
+              </div>
+              <div class="footerLinkBox">
+                <p class="title">Sports Hub
+                  <ul>
+                    <li><a href="">Olympic Sports</a></li>
+                    <li><a href="">Commissions</a></li>
+                    <li><a href="">National Federations</a></li>
+                    <li><a href="">Events</a></li>
+                  </ul>
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="footerLinkBox">
+                <p class="title">Media Center
+                  <ul>
+                    <li><a href="">Gallery</a></li>
+                    <li><a href="">News</a></li>
+                  </ul>
+                </p>
+              </div>
+              <div class="footerLinkBox">
+                <p class="title">Get Involved
+                  <ul>
+                    <li><a href="">Local & International partnership</a></li>
+                    <li><a href="">Programs & Initiatives </a></li>
+                  </ul>
+                </p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="footerLinkBox">
+                <p class="title">General Links
+                  <ul>
+                    <li><a href="">Annual Report</a></li>
+                    <li><a href="">Join Our Team</a></li>
+                    <li><a href="">Sponsors</a></li>
+                  </ul>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footerMarqueeBox">
+        <p class="marqueeText">Sport for life<span class="marqueeDuplicate">Sport for life</span><span class="marqueeDuplicate">Sport for life</span><span class="marqueeDuplicate">Sport for life</span><span class="marqueeDuplicate">Sport for life</span></p>
+      </div>
+      <div class="footerBottom">
+        <div class="container CustomContainer">
+          <div class="row bdrTop">
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="footerBottomLinkBox"><a href="">Teams and Condtitions</a><span>| </span><a href="">Privacy and Policy</a></div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="socialBox">
+                <ul>
+                  <li><a href=""><img src="assets/images/icons/xIcon.svg" alt=""></a></li>
+                  <li><a href=""><img src="assets/images/icons/LinkedinIcon.svg" alt=""></a></li>
+                  <li><a href=""><img src="assets/images/icons/facebookIcon.svg" alt=""></a></li>
+                  <li><a href=""><img src="assets/images/icons/instagramIcon.svg" alt=""></a></li>
+                  <li><a href=""><img src="assets/images/icons/youtubeIcon.svg" alt=""></a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="copyRightBox">
+                <p>© Qatar Olympic Committee 2025 </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
+    <script src="assets/js/sports-facilities.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script defer src="assets/js/vendor/jQuery-inView.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script type="importmap">
+      {
+          "imports": {
+              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+          }
+      }
+    </script>
+    <script type="module">
+      import { Popover } from 'bootstrap';
+      //- new Popover(document.getElementById('popoverButton'))
+      
+    </script>
+    <script>
+      $(function () {
+          $('[data-bs-toggle="tooltip"]').tooltip();
+      });
+    </script>
+  </body>
+</html>

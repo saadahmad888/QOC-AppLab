@@ -1,0 +1,57 @@
+.milestones-slider-wrapper
+  .container-fluid
+      .sub-title.text-uppercase.text-secondary-1.mb-4.pb-lg-3
+          h2 QOC <br> Milestones
+      .text-secondary-80.fs-20.fw-medium.pb-lg-5.pb-3
+          p From tradition to global acclaim, Qatar has marked significant milestones in sports, athlete development, and major events. 
+      .d-flex.align-items-center
+          .border-line.flex-grow-1
+          .pagination-container
+              .swiper-button-prev.btn-prev(data-target="1")
+              span.swiper-count(data-swiper="1")
+                  span.current 01
+                  |  –
+                  span.total 06
+              .swiper-button-next.btn-next(data-target="1")
+      .swiper.yearsSwiper(data-swiper="1")
+        
+              
+        .swiper-wrapper
+          .swiper-slide
+            .year-item
+              .year-text 1980
+              .year-dot
+          .swiper-slide
+            .year-item
+              .year-text 1981
+              .year-dot
+          .swiper-slide
+            .year-item
+              .year-text 1982
+              .year-dot
+          .swiper-slide
+            .year-item
+              .year-text 1998
+              .year-dot
+          .swiper-slide
+            .year-item
+              .year-text 1999
+              .year-dot
+          .swiper-slide
+            .year-item
+              .year-text 2006
+              .year-dot
+      .content-section
+        .swiper.contentSwiper
+          .swiper-wrapper
+              each item in [1, 2, 3, 4, 5, 6] 
+                  .swiper-slide
+                      .content-text.year-content
+                          .row.justify-content-between.align-items-center.gy-4
+                              .col-md-7
+                                  h3 The Qatar Olympic Committee was recognized by the International Olympic Committee (IOC)
+                                  p "The Qatar Olympic Committee was officially recognized by the International Olympic Committee (IOC) marking a significant milestone in the nation's sporting journey. This recognition reflects Qatar's commitment to advancing the Olympic Movement, fostering athletic excellence, and promoting the values of sportsmanship on both a regional and global stage."
+                              .col-auto
+                                  .frame-logo
+                                      img(src="assets/images/ourStory/olympic-logo-img-1.png" class="img-fluid" width="" height="" alt="1980 Logo")
+          

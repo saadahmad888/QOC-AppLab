@@ -1,0 +1,223 @@
+.our-athletes-listing-section {
+    // padding-top: 60px;
+    .pagination-box {
+        width: 100%;
+        border-top: 1px solid #16161614;
+        padding-top: 20px;
+        @include fluid-steps(padding-bottom, (30px, 40px, 40px, 75px));
+
+        @include fluid-steps(margin-top, (30px, 30px, 30px, 55px));
+    }
+}
+
+.athletes-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    @media only screen and (max-width: 1199px) {
+        flex-direction: column;
+        align-items: start;
+        gap: 20px;
+    }
+    .heading-box {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        gap: 24px;
+        @media only screen and (max-width: 991.98px) {
+            justify-content: space-between;
+            width: 100%;
+        }
+        h2 {
+            position: relative;
+            top: 2px;
+            span {
+                color: #769187;
+            }
+        }
+    }
+    .filter-btn {
+        padding: 10px 40px;
+        border: 1px solid #043d56;
+        height: 44px;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            height: 35px;
+            padding: 7px 40px;
+        }
+        &.disabled {
+            cursor: not-allowed;
+            opacity: 30%;
+        }
+    }
+    .collapse-btn {
+        background-color: #043d56;
+        border: 1px solid #043d56;
+        height: 38px;
+        img {
+            height: 25px;
+            width: auto;
+        }
+    }
+}
+#AthletesfilterCollapse {
+    @media only screen and (max-width: 991.98px) {
+        .filter-box {
+            flex-wrap: wrap;
+            justify-content: start;
+        }
+    }
+    @media only screen and (max-width: 575.98px) {
+        width: 100%;
+        .filter-box {
+            .select2 {
+                min-width: calc(50% - 12px);
+                width: 100% !important;
+            }
+        }
+    }
+    .filter-btn {
+        @media only screen and (max-width: 575.98px) {
+            display: block;
+            width: fit-content;
+            width: 100%;
+        }
+    }
+}
+
+.our-athlete-item {
+    background-color: #043d5608;
+    transition: 0.3s all ease;
+    overflow: hidden;
+    border: 1px solid #0000001a;
+    &:hover {
+        .img-box {
+            .main-img {
+                img {
+                    transform: scale(1.05) translate(-50%, 0);
+                }
+                a {
+                    transform: translateX(0);
+                    img {
+                        transform: translateX(0);
+                    }
+                }
+            }
+        }
+    }
+    .img-box {
+        position: relative;
+        background-color: #fff;
+        .flag {
+            position: absolute;
+            top: 13px;
+            inset-inline-start: 2%;
+            height: 13%;
+            width: 15%;
+            [dir="rtl"] & {
+                inset-inline-start: unset;
+                inset-inline-end: 2%;
+            }
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+                object-position: center center;
+            }
+        }
+        .main-img {
+            background-image: url("../images/ourAthletes/athletes-pattern.svg");
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-position: center center;
+            overflow: hidden;
+            text-align: center;
+            position: relative;
+
+            height: 320px;
+            width: 100%;
+
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                height: 300px;
+            }
+            img {
+                position: absolute;
+                bottom: -30px;
+                inset-inline-start: 50%;
+                transform: translate(-50%, 0);
+                width: 75%;
+                height: auto;
+                max-height: 100%;
+                object-fit: contain;
+                object-position: center bottom;
+                transition: 0.3s all ease;
+                // transform: translateY(10px);
+                [dir="rtl"] & {
+                    inset-inline-start: unset;
+                    inset-inline-end: 50%;
+                }
+            }
+            a {
+                position: absolute;
+                bottom: 0;
+                inset-inline-start: 0;
+                background-color: #00000080;
+                height: 60px;
+                width: 60px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transform: translateX(-100px);
+                transition: 0.3s all ease;
+                [dir="rtl"] & {
+                    inset-inline-start: unset;
+                    inset-inline-end: 0;
+                }
+                img {
+                    position: relative;
+                    bottom: unset;
+                    inset-inline-start: unset;
+                    width: 35px;
+                    height: 35px;
+                    object-fit: contain;
+                    object-position: center center;
+                    rotate: -45deg;
+                    transform: translateX(-80px);
+                    transition: 0.3s all ease;
+                    [dir="rtl"] & {
+                        inset-inline-start: unset;
+                        inset-inline-end: unset;
+                    }
+                }
+            }
+        }
+    }
+    .content-box {
+        padding: 20px;
+        border-top: 1px solid #0000001a;
+        h6 {
+            margin-bottom: 10px;
+            overflow: hidden;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            min-height: 52px;
+            vertical-align: center;
+            @include fluid-steps(min-height, (14px, 45px, 45px, 52px));
+            @media only screen and (max-width: 575.98px) {
+                margin-bottom: 0;
+                -webkit-line-clamp: 3;
+                line-clamp: 3;
+            }
+        }
+        p {
+            opacity: 60%;
+            overflow: hidden;
+            @media only screen and (max-width: 575.98px) {
+                -webkit-line-clamp: 3;
+                line-clamp: 3;
+            }
+        }
+    }
+}

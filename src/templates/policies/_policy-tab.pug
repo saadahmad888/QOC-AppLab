@@ -1,0 +1,18 @@
+ul#policyTab.nav.nav-tabs.policy-tabs(role='tablist')
+    li.nav-item(role='presentation')
+        button#tab-1.nav-link.active(data-bs-toggle='tab', data-bs-target='#tab-pane-1', type='button', role='tab', aria-controls='tab-pane-1', aria-selected='true') Event Sustainability Development
+    li.nav-item(role='presentation')
+        button#tab-2.nav-link(data-bs-toggle='tab', data-bs-target='#tab-pane-2', type='button', role='tab', aria-controls='tab-pane-2', aria-selected='false') Sustainable  Procurement
+    li.nav-item(role='presentation')
+        button#tab-3.nav-link(data-bs-toggle='tab', data-bs-target='#tab-pane-3', type='button', role='tab', aria-controls='tab-pane-3', aria-selected='false') Knowledge Management
+    li.nav-item(role='presentation')
+        button#tab-4.nav-link(data-bs-toggle='tab', data-bs-target='#tab-pane-4', type='button', role='tab', aria-controls='tab-pane-4', aria-selected='false') Integrated Management System     
+#policyTabContent.tab-content
+    #tab-pane-1.tab-pane.fade.show.active(role='tabpanel', aria-labelledby='tab-1', tabindex='0')
+        include ../policies/_event-sustainability
+    #tab-pane-2.tab-pane.fade(role='tabpanel', aria-labelledby='tab-2', tabindex='0') 
+        include ../policies/_sustainable-procurement
+    #tab-pane-3.tab-pane.fade(role='tabpanel', aria-labelledby='tab-3', tabindex='0')
+        include ../policies/_knowledge-management
+    #tab-pane-4.tab-pane.fade(role='tabpanel', aria-labelledby='tab-4', tabindex='0')
+        include ../policies/_integrated-management-system          

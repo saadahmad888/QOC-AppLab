@@ -1,0 +1,188 @@
+// .policy-faq-box {
+//     background-color: $white;
+//     @include fluid-steps(padding, (16px, 25px, 30px, 50px));
+
+//     .accordion-collapse {
+//         overflow: hidden;
+//         transition: height 0.75s ease-in-out, opacity 0.75s ease;
+
+//         &.collapsing {
+//             opacity: 0.6;
+//         }
+
+//         &.show {
+//             opacity: 1;
+//         }
+//     }
+
+//     .accordion-button {
+//         position: relative;
+//         padding-inline-end: 2.2rem;
+//         border-radius: 0;
+//         background-color: inherit;
+//         box-shadow: none;
+//         font-weight: 500;
+//         color: $secondary-1;
+//         font-size: 18px;
+//         @include fluid-steps(font-size, (15px, 15px, 15px, 18px));
+//         padding-inline: 0;
+//         padding-inline-end: 40px;
+
+//         @include media-breakpoint-down(md) {
+//             padding-inline-end: 40px;
+//         }
+
+//         &::after {
+//             content: "-";
+//             position: absolute;
+//             inset-inline-end: 0;
+//             font-size: 1.4rem;
+//             font-weight: 600;
+//             transition: transform 0.75s ease-in-out, opacity 0.75s ease;
+//             background-image: none;
+//             width: 30px;
+//             height: 30px;
+//             border-radius: 50%;
+//             display: flex;
+//             align-items: center;
+//             justify-content: center;
+//             border: 2px solid $secondary-1;
+//         }
+
+//         &:not(.collapsed) {
+//             font-weight: 700;
+
+//             &::after {
+//                 content: "+";
+//                 transform: rotate(0deg);
+//                 opacity: 1;
+//                 transition: transform 0.75s ease-in-out, opacity 0.75s ease;
+//             }
+//         }
+
+//         &.collapsed {
+
+//             &::after {
+//                 opacity: 1;
+//                 transform: rotate(0deg);
+//             }
+//         }
+//     }
+
+//     .accordion-item {
+//         border: none;
+//         border-radius: 0;
+//         border-bottom: 1px solid #043D561A;
+//         margin-bottom: 20px;
+//         @include fluid-steps(margin-bottom, (10px, 10px, 10px, 20px));
+//         padding-bottom: 20px;
+//         @include fluid-steps(padding-bottom, (10px, 10px, 10px, 20px));
+
+//         &:last-child {
+//             border-bottom: none;
+//             margin-bottom: 0;
+//             padding-bottom: 0;
+//         }
+//     }
+
+//     .accordion-body {
+//         padding-inline: 0;
+//     }
+// }
+
+.policy-faq-box {
+    background-color: $white;
+    @include fluid-steps(padding, (16px, 25px, 30px, 50px));
+
+    .accordion-collapse {
+        overflow: hidden;
+        transition:
+            height 0.75s ease-in-out,
+            opacity 0.75s ease;
+
+        &.collapsing {
+            opacity: 0.6;
+        }
+
+        &.show {
+            opacity: 1;
+        }
+    }
+
+    .accordion-button {
+        position: relative;
+        padding-inline-end: 2.2rem;
+        border-radius: 0;
+        background-color: inherit;
+        box-shadow: none;
+        font-weight: 500;
+        color: $secondary-1;
+        font-size: 18px;
+        @include fluid-steps(font-size, (15px, 15px, 15px, 18px));
+        padding-inline: 0;
+        padding-inline-end: 40px;
+
+        @include media-breakpoint-down(md) {
+            padding-inline-end: 40px;
+        }
+
+        // Remove Bootstrap's default chevron and rotation
+        &::after {
+            // kill the default caret
+            background-image: none !important;
+            transform: none !important;
+
+            // your custom icon styles
+            content: "+";
+            position: absolute;
+            inset-inline-end: 0;
+            font-size: 1.4rem;
+            font-weight: 600;
+            transition: opacity 0.75s ease; // no rotation needed
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid $secondary-1;
+            line-height: 1;
+        }
+
+        // When expanded (aria-expanded="true"), show minus
+        &[aria-expanded="true"] {
+            font-weight: 700;
+
+            &::after {
+                content: "-";
+                opacity: 1;
+            }
+        }
+
+        // When collapsed, show plus (already default)
+        &.collapsed::after {
+            content: "+";
+            opacity: 1;
+        }
+    }
+
+    .accordion-item {
+        border: none;
+        border-radius: 0;
+        border-bottom: 1px solid #043d561a;
+        margin-bottom: 20px;
+        @include fluid-steps(margin-bottom, (10px, 10px, 10px, 20px));
+        padding-bottom: 20px;
+        @include fluid-steps(padding-bottom, (10px, 10px, 10px, 20px));
+
+        &:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+    }
+
+    .accordion-body {
+        padding-inline: 0;
+    }
+}

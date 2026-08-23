@@ -1,0 +1,293 @@
+
+header.header(class = [ isHome ? 'home-header-animtaion111' : 'inner-pages-header', isLightHeader ? '' : '']) 
+  .container-lg
+    .row.navbar.navbar-expand-lg
+      .col
+        a(href="#") 
+          img(
+            src=isHome ? "assets/images/logo.svg" : "assets/images/Logo-dark.svg",
+            alt="Qatar Olympic Committee"
+          ).img-fluid.logo-img
+          //- img(src="assets/images/logo.svg", alt="doha bank logo").img-fluid
+
+      .col-auto.d-flex
+        button.header-menu-btn(type='button' data-bs-toggle='modal' data-bs-target='#staticBackdrop')
+          span Menu
+
+        //- button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarTogglerDemo03', aria-controls='navbarTogglerDemo03', aria-expanded='false', aria-label='Toggle navigation')
+        //-   span.navbar-toggler-icon
+
+        #navbarTogglerDemo03.collapse.navbar-collapse
+          .header-menu
+            ul.navbar-nav.mx-auto
+              li.nav-item
+                a.nav-link.active(data-menu="about" aria-current='page', href='#') About Us
+              li.nav-item
+                a.nav-link(href='#' data-menu="sports") sports hub
+              li.nav-item
+                a.nav-link(href='our-athletes.html') Athletes Zone  
+              li.nav-item
+                a.nav-link(href='media-center.html') Media Center
+              li.nav-item
+                a.nav-link(href='/index.html') Contact Us 
+
+        div.header-right.d-flex.align-items-center.gap-2.px-3
+          a.btn-search(href='#') Search  
+          //- a.btn-accessibility(href='#') Accessibility  
+
+          .dropdown
+            button#btnAccessibility.btn-accessibility.dropdown-toggle(type='button', data-bs-toggle='dropdown', aria-expanded='false', aria-haspopup='true', aria-controls='accessibilityMenu', aria-label='Open accessibility options')
+            .dropdown-menu.dropdown-menu-end.p-3#accessibilityMenu(aria-labelledby='btnAccessibility', role='menu')
+              h6.dropdown-header.text-uppercase.text-center.mb-3 Accessibilities
+
+              .accessibility-category
+                p.small.text-muted Font Size
+                .btn-group(role='group' aria-label='Font size controls')
+                  button.btn.btn-outline-secondary.btn-sm.decreasetext(type='button', aria-label='Decrease font size', title='Decrease font size (A−)', role='menuitem') A−
+                  button.btn.btn-outline-secondary.btn-sm.resettext(type='button', aria-label='Reset font size', title='Reset font size (A)', role='menuitem') A
+                  button.btn.btn-outline-secondary.btn-sm.increasetext(type='button', aria-label='Increase font size', title='Increase font size (A+)', role='menuitem') A+
+
+              //- hr
+
+              //- .accessibility-category
+              //-   p.mb-0.small.text-muted Contrast Color
+              //-   a.btn.btn-outline-secondary.btn-sm.d-inline-flex.align-items-center.gap-1.contrast(href="javascript:void(0)")
+
+              //-     img(src='assets/images/icons/contrast.svg', alt='', width='16', height='16')
+
+          a.btn-language(href='#') EN
+
+//- Search Bar
+.search-box
+  .container-lg
+    .row.justify-content-center
+      .col-lg-7.col-md-10.col-12
+        .input-box.mb-50px
+          input(type="text" placeholder="Search")
+          button(type="button")
+            img(src="assets/images/icons/times.svg" alt="arrow")
+        .quick-search-box
+          a.quick-search(href="#")
+            |Qatar National Sports day
+            img(src="assets/images/icons/search-arrow.svg" alt="arrow")
+          a.quick-search(href="#")
+            |QOC half marathon
+            img(src="assets/images/icons/search-arrow.svg" alt="arrow")
+          a.quick-search(href="#")
+            |CHI Al Shaqab
+            img(src="assets/images/icons/search-arrow.svg" alt="arrow")
+
+
+//- Modal
+#staticBackdrop.modal.fade(data-bs-keyboard='false' tabindex='-1' aria-labelledby='staticBackdropLabel' aria-hidden='true')
+  .modal-dialog.modal-fullscreen.menu-modal
+
+    .modal-content.d-flex.flex-row
+      .menu-modal-left.pt-5 
+        a(href="/")
+          img(src="assets/images/logo.svg", alt="doha bank logo").img-fluid
+      div.modal-content-inner
+        div.d-flex.justify-content-end
+          a.btn-close-holder(type='button' data-bs-dismiss='modal' aria-label='Close') 
+            | Close
+            span.btn-close
+
+        .modal-body.pt-5
+
+          .row
+            .col-lg-8
+              h6.fw-500.pb-4.ls-4.text-menu-1  MENU 
+
+              .menu-modal-link-1
+                ul.pb-xl-5
+                  li.nav-item.dropdown
+                    a(href='#', data-menu="about", role="button", data-bs-toggle="dropdown" aria-expanded="false").menu-link
+                      img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                      span About QOC
+                    .dropdown-menu.custom-flyout
+                      ul.menu-modal-link-2
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Our Story
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Message From The President
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Meet Our Leaders
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span QOC Team
+                        li.nav-item 
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span QOC Strategy
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Policies
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Awards And Achievements
+
+                      div.pt-4.sub-item-box
+                        figure 
+                          img(src="assets/images/event3.png", alt="events", width="150")                     
+                        h5.text-menu-2.fw-400 Inspiring Generations 
+                        p.text-menu-3.medium-text  For 45 years, Qatar has inspired future generations, ignited dreams, and propelled athletes towards greatness.             
+                  li.nav-item.dropdown
+                    a(href='#', data-menu="sports", role="button", data-bs-toggle="dropdown" aria-expanded="false").menu-link
+                      img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid 
+                      span sports hub
+                    .dropdown-menu.custom-flyout.sports-hub
+                      ul.menu-modal-link-2
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Olympic Sports
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Commissions
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span National Federations
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Events
+
+                      .sports-box.mt-auto
+                        .sports-box-head
+                          h2 OLYMPIC SPORTS
+                          a(href="#") View All
+                        .sports-slider-wrapper
+                          .swiper-btn.prev-btn
+                            img(src="assets/images/icons/left-arrow-blue.svg" alt="")
+                          .swiper.sports-swiper
+                            .swiper-wrapper
+                              .swiper-slide.sport-item
+                                img(src="assets/images/olympicSports/sliderItemLogo1.svg" alt="").img-fluid
+                                p Basket Ball
+                              .swiper-slide.sport-item
+                                img(src="assets/images/olympicSports/sliderItemLogo2.svg" alt="").img-fluid
+                                p Athletics
+                              .swiper-slide.sport-item
+                                img(src="assets/images/olympicSports/sliderItemLogo3.svg" alt="").img-fluid
+                                p Cycling
+                              .swiper-slide.sport-item
+                                img(src="assets/images/olympicSports/sliderItemLogo4.svg" alt="").img-fluid
+                                p Test
+                              .swiper-slide.sport-item
+                                img(src="assets/images/olympicSports/sliderItemLogo5.svg" alt="").img-fluid
+                                p Test 3
+                          .swiper-btn.next-btn
+                            img(src="assets/images/icons/left-arrow-blue.svg" alt="")
+                  li.nav-item.dropdown
+                    a(href='#', role="button", data-bs-toggle="dropdown" aria-expanded="false").menu-link
+                      img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                      span Sports Participation
+                    .dropdown-menu.custom-flyout
+                      ul.menu-modal-link-2
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Olympic Games
+
+                  li.nav-item.dropdown
+                    a(href='#', data-menu="capital", role="button", data-bs-toggle="dropdown" aria-expanded="false").menu-link
+                      img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                      span Doha Capital of Sport
+                    .dropdown-menu.custom-flyout
+                      ul.menu-modal-link-2
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Major Events
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Sports Facilities
+
+                  li.nav-item.dropdown
+                    a(href='#', data-menu="capital", role="button", data-bs-toggle="dropdown" aria-expanded="false").menu-link
+                      img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                      span Get Involved
+                    .dropdown-menu.custom-flyout
+                      ul.menu-modal-link-2
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Local & International Partnerships 
+                        li.nav-item
+                          a(href='#').dropdown-item.menu-link
+                            img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                            span Programs & Initiatives
+
+                  li.nav-item.d-lg-none
+                    a(href='https://www.google.com',  role="button").menu-link
+                      img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                      span Mobile Menu 1
+
+                  li.nav-item.d-lg-none
+                    a(href='https://www.google.com',  role="button").menu-link
+                      img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                      span Mobile Menu 2
+
+                  li.nav-item.d-lg-none
+                    a(href='https://www.google.com',  role="button").menu-link
+                      img(src="assets/images/menu-arrow.svg" alt="").menu-arrow.img-fluid
+                      span Mobile Menu 3
+
+
+              .menu-modal-link-3.pt-xl-5
+                a.nav-link(href='#') Annual Reports
+                a.nav-link(href='#') Sponsors 
+                a.nav-link(href='#') Join Our Team
+                a.nav-link(href='#') Supplier Registration
+
+            //- .col-lg-4.position-relative
+
+        .modal-footer.pt-5.pb-3
+          .col.mt-4.mt-lg-0
+            h6.fw-400.text-menu-1.text-uppercase.pb-3 Follow Us
+
+            ul.menu-modal-link-4
+              li
+                a(href='#') 
+                  | X
+                  img(src="assets/images/icons/xIcon.svg" alt="")
+              li
+                a(href='#') 
+                  | LinkedIn
+                  img(src="assets/images/icons/LinkedinIcon.svg" alt="")
+              li
+                a(href='#') 
+                  | Facebook
+                  img(src="assets/images/icons/facebookIcon.svg" alt="")
+              li
+                a(href='#') 
+                  | Instagram
+                  img(src="assets/images/icons/instagramIcon.svg" alt="")
+              li
+                a(href='#') 
+                  | Youtube
+                  img(src="assets/images/icons/youtubeIcon.svg" alt="")
+
+          .col-auto
+
+            a.menu-social(href='#') 
+              figure 
+                img(src="assets/images/icons/callIcon.svg", alt="events")
+              span +947 000000
+
+            a.menu-social(href='#') 
+              figure 
+                img(src="assets/images/icons/mailIcon.svg", alt="events")
+              span test@gmail.com

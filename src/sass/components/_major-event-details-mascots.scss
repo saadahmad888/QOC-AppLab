@@ -1,0 +1,139 @@
+.mascots-sections {
+    background-color: #c4b29f1a;
+    padding-top: 70px;
+    @include fluid-steps(padding-top, (30px, 50px, 50px, 70px));
+    padding-bottom: 70px;
+    @include fluid-steps(padding-bottom, (30px, 50px, 50px, 70px));
+    margin-top: 70px;
+    @include fluid-steps(margin-top, (30px, 50px, 50px, 70px));
+    margin-bottom: 85px;
+    @include fluid-steps(margin-bottom, (30px, 55px, 55px, 85px));
+    position: relative;
+    &::before {
+        content: "";
+        position: absolute;
+        top: -48px;
+        inset-inline-start: 0;
+        width: 100%;
+        height: 148px;
+        background-image: url("../images/majorEventDetails/mascots-top-graphics.svg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: top center;
+        @media only screen and (max-width: 767.98px) {
+            background-size: contain;
+            height: 80px;
+            background-position: bottom center;
+        }
+        @media only screen and (max-width: 575.98px) {
+            background-size: contain;
+            height: 50px;
+            background-position: bottom center;
+            top: -40px;
+        }
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        bottom: -76px;
+        inset-inline-start: 0;
+        width: 100%;
+        height: 148px;
+        background-image: url("../images/majorEventDetails/mascots-top-graphics.svg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: bottom center;
+        @media only screen and (max-width: 575.98px) {
+            background-size: contain;
+            height: 80px;
+            background-position: top center;
+        }
+        @media only screen and (max-width: 575.98px) {
+            background-size: contain;
+            height: 50px;
+            background-position: top center;
+            bottom: -40px;
+        }
+    }
+    .mascots-graphics {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        &::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            inset-inline-start: 0;
+            width: 25%;
+            height: 200px;
+            background-image: url("../images/majorEventDetails/mascot-side-graphics.svg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: right center;
+            transform: translate(0%, -30%);
+            @media only screen and (max-width: 767.98px) {
+                display: none;
+            }
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            inset-inline-end: 0;
+            width: 25%;
+            height: 200px;
+            background-image: url("../images/majorEventDetails/mascot-side-graphics.svg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: right center;
+            transform: scaleX(-1) translate(0%, -30%);
+            @media only screen and (max-width: 767.98px) {
+                display: none;
+            }
+        }
+    }
+}
+.mascot-item {
+    text-align: center;
+    display: block;
+    position: relative;
+    z-index: 1;
+    img {
+        display: block;
+        margin: 0 auto;
+        transition: 1s all ease;
+        &.avatar {
+            width: 274px;
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
+            max-width: 100%;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                width: 200px;
+            }
+            @media only screen and (max-width: 575.98px) {
+                width: 150px;
+                aspect-ratio: 1 / 1;
+            }
+        }
+        &.avatar-text {
+            width: 358px;
+            aspect-ratio: 358 / 88;
+            overflow: hidden;
+            max-width: 100%;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                width: 200px;
+                aspect-ratio: 200 / 88;
+            }
+            @media only screen and (max-width: 575.98px) {
+                width: 150px;
+                aspect-ratio: 150 / 50;
+            }
+        }
+    }
+    &:hover {
+        .avatar {
+            transform: scale(1.1);
+            transition: 1s all ease;
+        }
+    }
+}

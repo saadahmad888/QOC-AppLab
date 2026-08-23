@@ -1,0 +1,18 @@
+body:has(#nf-milestone-section) .nf-achiveements-sec {
+    margin-top: 60px !important;
+    &::before {
+        display: block !important;
+    }
+}
+.nf-achiveements-sec {
+    margin-top: 0 !important;
+    &::before {
+        display: none !important;
+    }
+    .lifelong-info p {
+        display: unset;
+        -webkit-line-clamp: unset;
+        -webkit-box-orient: unset;
+        overflow: unset;
+    }
+}

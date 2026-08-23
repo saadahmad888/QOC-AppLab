@@ -1,0 +1,40 @@
+if sub_type == 'enHome'
+    section.banner-holder(class=isHome ? 'home-banner-animtaion' : '') 
+        .banner-video
+            video(width="800" height="480" autoplay="" muted="" loop="" playsinline="" data-web-video="assets/video/banner-video.mp4" data-mobile-video="assets/video/sample-video-from-ba.mp4").w-100.bannerVideo
+                source(src="" type="video/mp4") 
+        .banner-text
+            .container-lg 
+                div
+                    h2 
+                        span One Nation. 
+                        span.text-center One Dream. 
+                        span Infinite Victories. 
+
+        .banner-loader-bottom 
+            .container-lg
+                span.wave
+                p.ar-text الرياضة من أجل الحياة
+                p Sport For Life
+                span.loading-pattern
+
+else if sub_type == 'arHome'
+    section.banner-holder(class=isHome ? 'home-banner-animtaion' : '') 
+        .banner-video
+            video(width="800" height="480" autoplay="" muted="" loop="" playsinline="" data-web-video="assets/video/banner-video.mp4" data-mobile-video="assets/video/sample-video-from-ba.mp4").w-100.bannerVideo
+                source(src="" type="video/mp4") 
+
+        .banner-text
+            .container-lg 
+                div
+                    h2 
+                        span أمة واحدة. 
+                        span.text-center  حلم واحد.
+                        span  انتصارات لا حصر لها 
+
+        .banner-loader-bottom 
+            .container-lg
+                span.wave
+                p.ar-text الرياضة من أجل الحياة
+                p Sport For Life
+                span.loading-pattern

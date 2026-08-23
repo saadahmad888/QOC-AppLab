@@ -1,0 +1,195 @@
+section.search-result-listing-section.pt-40px.pb-100px
+    .container-lg
+        .row
+            .col-12
+                .result-page-search-box.pb-30px.mb-50px
+                    .input-group.mb-3
+                        span#basic-addon1.input-group-text
+                            img(src="assets/images/search.svg" alt="icon")
+                        input.form-control(type='text' placeholder='Username' aria-label='Username' aria-describedby='basic-addon1')
+                    .mb-3.date-box
+                        label.form-label.fs-16.fw-500.text-secondary-1(for='dateRange') Select Date Range
+                        .row
+                            .col-6
+                                input#dateRange.form-control(type='date' aria-describedby='dateRange')
+                            .col-6
+                                input#dateRange.form-control(type='date' aria-describedby='dateRange')
+                    button.btn.btn-secondary.rounded-0.fs-16.fw-700.text-white.filter-btn.mb-3(type="button")
+                        |Apply
+                    
+            .col-12
+                .search-tabs-box
+                    nav(style="--bs-breadcrumb-divider: '/';" aria-label='breadcrumb')
+                        ul#pills-tab.nav.nav-pills.breadcrumb(role='tablist')
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-all-tab.nav-link.active(data-bs-toggle='pill' data-bs-target='#pills-all' type='button' role='tab' aria-controls='pills-all' aria-selected='true') 
+                                    span
+                                        |All
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-events-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-events' type='button' role='tab' aria-controls='pills-events' aria-selected='false') 
+                                    span
+                                        |Events
+                            li.nav-item.breadcrumb-item(role='presentation')
+                                button#pills-news-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-news' type='button' role='tab' aria-controls='pills-news' aria-selected='false') 
+                                    span
+                                        |News
+                #pills-tabContent.tab-content
+                    #pills-all.tab-pane.fade.show.active(role='tabpanel' aria-labelledby='pills-all-tab' tabindex='0')
+                        .row
+                            .col-12
+                                h4.fs-24.fw-700.text-secondary-1.mb-20px
+                                    |Result For 
+                                    span.text-secondary-2
+                                        |“Qatar Sports day”
+                                .search-result-box
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    
+                    #pills-events.tab-pane.fade(role='tabpanel' aria-labelledby='pills-events-tab' tabindex='0')
+                        .row
+                            .col-12
+                                h4.fs-24.fw-700.text-secondary-1.mb-20px
+                                    |Result For 
+                                    span.text-secondary-2
+                                        |“Qatar Sports day”
+                                .search-result-box
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    
+                                    
+                    #pills-news.tab-pane.fade(role='tabpanel' aria-labelledby='pills-news-tab' tabindex='0')
+                        .row
+                            .col-12
+                                h4.fs-24.fw-700.text-secondary-1.mb-20px
+                                    |Result For 
+                                    span.text-secondary-2
+                                        |“Qatar Sports day”
+                                .search-result-box
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    .search-result-list
+                                        .left-side
+                                            img(src="assets/images/search-results.png" alt="img")
+                                            .content-box
+                                                h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                    |Sports Excellence Day
+                                                p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                    |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                        .right-side
+                                            a(href="#") 
+                                                img(src="assets/images/icons/search-arrow.svg" alt="icon")
+                                    .search-result-list
+                                            .left-side
+                                                img(src="assets/images/search-results.png" alt="img")
+                                                .content-box
+                                                    h5.fs-24.fw-700.text-secondary-1.mb-2.truncate-line-1
+                                                        |Sports Excellence Day
+                                                    p.fs-16.fw-500.text-secondary-2.mb-0.truncate-line-2
+                                                        |An annual event by the Qatar Olympic Committee to celebrate Team Qatar’s achievements. It recognizes individuals who have excelled in Qatari sports.
+                                            .right-side
+                                                a(href="#") 
+                                                    img(src="assets/images/icons/search-arrow.svg" alt="icon")

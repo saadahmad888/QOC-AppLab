@@ -1,0 +1,222 @@
+.strategy-values {
+    padding-top: 80px;
+    @include fluid-steps(padding-top, (40px, 50px, 50px, 80px));
+    padding-bottom: 130px;
+    @include fluid-steps(padding-bottom, (40px, 70px, 70px, 130px));
+    background-color: #9bbcc0;
+    position: relative;
+    &::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        inset-inline-start: 0;
+        width: 100%;
+        height: 100%;
+        background-image: url("../images/strategy/dot-bg.png");
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        z-index: 1;
+    }
+    .heading {
+        position: relative;
+        z-index: 2;
+        margin-bottom: 70px;
+        @include fluid-steps(margin-bottom, (30px, 40px, 40px, 70px));
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (22px, 22px, 22px, 32px));
+            line-height: 36px;
+            letter-spacing: -2%;
+            text-transform: uppercase;
+            color: #fff;
+        }
+        p {
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+            line-height: 1.4;
+            letter-spacing: -1px;
+            color: #fff;
+            opacity: 80%;
+            width: 40%;
+            @media only screen and (max-width: 991.98px) {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.values-grid {
+    display: grid;
+    gap: 0.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    transform: translateX(-100%);
+    transition: 3s all ease;
+    @media only screen and (max-width: 991.98px) {
+        grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    }
+    @media only screen and (max-width: 575.98px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.value-item {
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    &:nth-child(2) {
+        transform: translateX(-150%) rotate(90deg);
+        opacity: 0;
+        transition: 3s all ease;
+    }
+    &:nth-child(3) {
+        transform: translateX(-300%) rotate(90deg);
+        opacity: 0;
+        transition: 3s all ease;
+    }
+    &:nth-child(4) {
+        transform: translateX(-600%) rotate(90deg);
+        opacity: 0;
+        transition: 3s all ease;
+    }
+    &:nth-child(5) {
+        transform: translateX(-600%) rotate(90deg);
+        opacity: 0;
+        transition: 3s all ease;
+    }
+    &:nth-child(6) {
+        transform: translateX(-800%) rotate(90deg);
+        opacity: 0;
+        transition: 3s all ease;
+    }
+    &:nth-child(7) {
+        transform: translateX(-700%) rotate(90deg);
+        opacity: 0;
+        transition: 3s all ease;
+    }
+    figure {
+        width: 109px;
+        height: 109px;
+        border-radius: 50rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #fff;
+        margin: 0 auto;
+        margin-bottom: 25px;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            width: 80px;
+            height: 80px;
+        }
+        img {
+            width: 66px;
+            height: 66px;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                width: 44px;
+                height: 44px;
+            }
+            @media only screen and (max-width: 767.98px) {
+                width: 44px;
+                height: 44px;
+            }
+        }
+    }
+    .title-tag {
+        position: relative;
+        background-color: #9bbcc0;
+        padding: 15px 20px;
+        font-weight: 700;
+        font-size: 20px;
+        @include fluid-steps(font-size, (12px, 12px, 12px, 20px));
+        text-align: center;
+        text-transform: uppercase;
+        color: #fff;
+        border-radius: 50rem;
+        z-index: 1;
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(50px);
+        transition: 5s all ease;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            padding: 10px 15px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            padding: 10px 15px;
+        }
+        &::selection {
+            background: transparent;
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            padding: 1px; // border thickness
+            border-radius: 50rem;
+
+            background: linear-gradient(180deg, #ffffff -60.23%, rgba(255, 255, 255, 0) 80.68%);
+
+            -webkit-mask:
+                linear-gradient(#fff 0 0) content-box,
+                linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+
+            pointer-events: none;
+        }
+    }
+}
+
+.strategy-values.animated {
+    .values-grid {
+        transform: translateX(0);
+        transition: 3s all ease;
+    }
+    .value-item {
+        &:nth-child(2) {
+            transform: translateX(0) rotate(0);
+            opacity: 1;
+            transition: 3s all ease;
+        }
+        &:nth-child(3) {
+            transform: translateX(0) rotate(0);
+            opacity: 1;
+            transition: 3s all ease;
+        }
+        &:nth-child(4) {
+            transform: translateX(0) rotate(0);
+            opacity: 1;
+            transition: 3s all ease;
+        }
+        &:nth-child(5) {
+            transform: translateX(0) rotate(0);
+            opacity: 1;
+            transition: 3s all ease;
+        }
+        &:nth-child(6) {
+            transform: translateX(0) rotate(0);
+            opacity: 1;
+            transition: 3s all ease;
+        }
+        &:nth-child(7) {
+            transform: translateX(0) rotate(0);
+            opacity: 1;
+            transition: 3s all ease;
+        }
+    }
+    .title-tag {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+        transition: 3s all ease 4s;
+    }
+}

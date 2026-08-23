@@ -1,0 +1,338 @@
+.olympic-games-header {
+    position: relative;
+    .controls {
+        position: absolute;
+        bottom: 140px;
+        inset-inline-end: 0;
+        z-index: 1;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+        @media only screen and (max-width: 991.98px) {
+            bottom: unset;
+            top: 400px;
+            inset-inline-end: 10px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            top: 58%;
+        }
+        @media only screen and (max-width: 575.98px) {
+            top: 53%;
+        }
+        @media only screen and (max-width: 540.98px) {
+            top: 50%;
+        }
+        @media only screen and (max-width: 450.98px) {
+            top: 43%;
+        }
+        @media only screen and (max-width: 400.98px) {
+            top: 40%;
+        }
+        button {
+            background-color: transparent;
+            border: 0;
+            img {
+                [dir="rtl"] & {
+                    transform: scaleX(-1);
+                }
+            }
+        }
+        p {
+            margin-bottom: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (12px, 16px, 16px, 20px));
+            text-transform: uppercase;
+            color: #043d56;
+        }
+    }
+}
+.olympic-game-slide {
+    .img-box {
+        transform: translateY(200px);
+        transition: 1s all ease;
+        figure {
+            text-align: center;
+            position: relative;
+            height: calc(450px - 150px);
+            @media only screen and (max-width: 767.98px) {
+                height: auto;
+            }
+            img {
+                height: 250px;
+                width: auto;
+                margin-top: 60px;
+                @media only screen and (max-width: 767.98px) {
+                    width: 40%;
+                    height: auto;
+                    margin-top: 20px;
+                    margin-bottom: 30px;
+                }
+            }
+            video {
+                height: 450px;
+                width: 600px;
+                @media only screen and (max-width: 767.98px) {
+                    width: 100%;
+                    height: auto;
+                }
+            }
+        }
+    }
+    .date-box {
+        overflow: hidden;
+        @media only screen and (max-width: 991.98px) {
+            position: relative;
+            z-index: 1;
+        }
+        .duration {
+            font-weight: 800;
+            font-size: 100px;
+            @include fluid-steps(font-size, (35px, 75px, 75px, 100px));
+            line-height: 1;
+            text-transform: uppercase;
+            margin-bottom: 0;
+            color: transparent;
+            -webkit-text-stroke: 1px #043d56;
+
+            transform: translateY(100px);
+            transition: 1s all ease;
+            span {
+                font-weight: 800;
+                font-size: 20px;
+                @include fluid-steps(font-size, (12px, 16px, 16px, 20px));
+                vertical-align: top;
+                color: #34677e;
+                margin-inline-start: 10px;
+                -webkit-text-stroke: 0;
+            }
+        }
+        .date {
+            font-weight: 700;
+            font-size: 20px;
+            @include fluid-steps(font-size, (12px, 16px, 16px, 20px));
+            text-transform: uppercase;
+            color: #9bbcc0;
+            margin-bottom: 30px;
+            background-color: #fff;
+        }
+    }
+    .content-box {
+        display: flex;
+        align-items: start;
+        justify-content: space-between;
+        border-block: 1px solid #043d56;
+        padding-block: 50px;
+        @media only screen and (max-width: 991.98px) {
+            flex-direction: column;
+            gap: 30px;
+            position: relative;
+            z-index: 1;
+        }
+        .heading-box {
+            min-width: 33%;
+            overflow: hidden;
+            h2 {
+                font-weight: 800;
+                font-size: 46px;
+                @include fluid-steps(font-size, (20px, 28px, 28px, 46px));
+                text-transform: uppercase;
+                color: #043d56;
+
+                transform: translateY(100px);
+                transition: 1s all ease;
+            }
+            p {
+                font-weight: 700;
+                font-size: 20px;
+                @include fluid-steps(font-size, (12px, 16px, 16px, 20px));
+                text-transform: uppercase;
+                color: #9bbcc0;
+                margin-bottom: 0;
+            }
+        }
+        .description-box {
+            min-width: 35%;
+            display: flex;
+            align-items: start;
+            justify-content: center;
+            gap: 50px;
+            @media only screen and (max-width: 991.98px) {
+                flex-direction: column;
+                gap: 30px;
+            }
+            p {
+                font-weight: 500;
+                font-size: 20px;
+                @include fluid-steps(font-size, (12px, 16px, 16px, 20px));
+                color: #043d56;
+                opacity: 80%;
+                margin-bottom: 0;
+            }
+            a {
+                white-space: nowrap;
+                display: block;
+                @media only screen and (max-width: 991.98px) {
+                    margin-inline-start: 10px;
+                }
+            }
+        }
+        .controls-space {
+            min-width: 17%;
+            @media only screen and (max-width: 991.98px) {
+                display: none;
+            }
+        }
+    }
+}
+
+.olympic-game-slide {
+    &.swiper-slide-prev {
+        .img-box {
+            transform: translateY(-100px);
+            transition: 1s all ease;
+        }
+        .date-box {
+            .duration {
+                transform: translateY(-50px);
+                transition: 1s all ease;
+            }
+        }
+        .content-box {
+            .heading-box {
+                h2 {
+                    transform: translateY(-50px);
+                    transition: 1s all ease;
+                }
+            }
+        }
+    }
+    &.swiper-slide-active {
+        .img-box {
+            transform: translateY(0);
+            transition: 1s all ease;
+        }
+        .date-box {
+            .duration {
+                transform: translateY(0);
+                transition: 1s all ease;
+            }
+        }
+        .content-box {
+            .heading-box {
+                h2 {
+                    transform: translateY(0);
+                    transition: 1s all ease;
+                }
+            }
+        }
+    }
+}
+
+// Bracket Button Style
+.bracket-btn.secondary {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    @include fluid-steps(font-size, (12px, 16px, 16px, 20px));
+    color: #043d56;
+    background: #ffffff0d;
+    @media only screen and (max-width: 575.98px) {
+        color: #043d56;
+    }
+}
+.bracket-btn.secondary::before,
+.bracket-btn.secondary::after {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border: 2px solid #043d56;
+    transition: all 0.3s ease;
+    @media only screen and (max-width: 575.98px) {
+        border-color: #043d56;
+    }
+}
+.bracket-btn.secondary::before {
+    top: -2px;
+    left: -2px;
+    border-right: 0;
+    border-bottom: 0;
+}
+.bracket-btn.secondary::after {
+    top: -2px;
+    right: -2px;
+    border-left: 0;
+    border-bottom: 0;
+}
+.bracket-btn.secondary span::before,
+.bracket-btn.secondary span::after {
+    content: "" !important;
+    position: absolute !important;
+    width: 14px !important;
+    height: 14px !important;
+    border: 2px solid #043d56;
+    transition: all 0.3s ease;
+    background-color: transparent !important;
+    @media only screen and (max-width: 575.98px) {
+        border-color: #043d56 !important;
+    }
+}
+.bracket-btn.secondary span::before {
+    bottom: -2px;
+    left: -2px !important;
+    border-right: 0;
+    border-top: 0;
+    top: unset !important;
+    opacity: 1 !important;
+}
+.bracket-btn.secondary span::after {
+    bottom: -2px;
+    right: -2px;
+    border-left: 0;
+    border-top: 0;
+}
+.bracket-btn.secondary span {
+    position: relative !important;
+    z-index: 1 !important;
+    min-width: 100% !important;
+    min-height: 100% !important;
+    padding: 10px 30px !important;
+    margin: 0 !important;
+    opacity: 1 !important;
+    font-weight: 500 !important;
+    display: block;
+    font-size: 20px !important;
+    @include fluid-steps(font-size, (12px, 16px, 16px, 20px));
+    color: #043d56 !important;
+    @media only screen and (max-width: 575.98px) {
+        color: #043d56 !important;
+        padding: 10px 28px !important;
+        font-size: 12px !important;
+    }
+}
+.bracket-btn.secondary:hover::before {
+    top: -6px;
+    left: -6px;
+}
+.bracket-btn.secondary:hover::after {
+    top: -6px;
+    right: -6px;
+}
+.bracket-btn.secondary:hover span::before {
+    bottom: -6px;
+    left: -6px !important;
+}
+.bracket-btn.secondary:hover span::after {
+    bottom: -6px;
+    right: -6px;
+}

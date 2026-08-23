@@ -1,0 +1,240 @@
+.facilities-map-section {
+    background-color: #043d56;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 100px;
+    @media only screen and (max-width: 575.98px) {
+        margin-bottom: 50px;
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        bottom: -100px;
+        inset-inline-start: 0;
+        width: 100%;
+        height: 157px;
+        background-image: url("../images/sportsFacilities/map-graphics.svg");
+        background-size: cover;
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        z-index: -1;
+        @media only screen and (max-width: 575.98px) {
+            background-size: cover;
+            height: 48px;
+            bottom: -48px;
+        }
+    }
+    &.animated {
+        .left-side {
+            transform: translateX(120px);
+            transition: 0.5s all ease;
+        }
+        .right-side {
+            transform: translateX(-120px);
+            transition: 0.5s all ease;
+        }
+    }
+    .left-side {
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-inline-end: 0;
+        padding-inline-start: 40px;
+        padding-block: 40px;
+        position: relative;
+        margin-block: 150px;
+        transform: translateX(200px);
+        transition: 0.5s all ease;
+        &::before {
+            content: "";
+            position: absolute;
+            top: -150px;
+            inset-inline-start: -1px;
+            width: 200px;
+            height: 150px;
+            border-inline: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: -150px;
+            inset-inline-start: -1px;
+            width: 200px;
+            height: 150px;
+            border-inline: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .map-item {
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+    }
+    .right-side {
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-inline-start: 0;
+        padding-inline-end: 40px;
+        padding-block: 40px;
+        position: relative;
+        margin-block: 150px;
+        transform: translateX(-200px);
+        transition: 0.5s all ease;
+        &::before {
+            content: "";
+            position: absolute;
+            top: -150px;
+            inset-inline-end: -1px;
+            width: 200px;
+            height: 150px;
+            border-inline: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: -150px;
+            inset-inline-end: -1px;
+            width: 200px;
+            height: 150px;
+            border-inline: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .map-item {
+            flex-direction: row-reverse;
+            justify-content: end;
+            background: linear-gradient(270deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0) 100%);
+            border-inline-start: 0;
+            text-align: end;
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+    }
+    .map-box {
+        figure {
+            margin-top: 100px;
+            overflow: hidden;
+        }
+    }
+}
+.map-item {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 40px;
+    border: 1px solid;
+    border-inline-end: 0;
+
+    border-image-source: linear-gradient(89.99deg, rgba(255, 255, 255, 0.2) 0.01%, rgba(255, 255, 255, 0) 71.98%);
+
+    margin-bottom: 70px;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0) 100%);
+    min-width: 300px;
+
+    figure {
+        background-color: #ffffff2b;
+        width: 111px;
+        height: 111px;
+        border-right: 1px solid #ffffff80;
+        box-shadow: 13px 0px 34px 0px #00000038;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        img {
+            width: 56px;
+            aspect-ratio: 1/1;
+            object-fit: contain;
+        }
+    }
+}
+
+@media only screen and (max-width: 991.98px) {
+    .facilities-map-section {
+        flex-direction: column;
+        padding-inline-start: 50px;
+        .map-box {
+            display: none;
+            order: 1;
+            figure{
+                text-align: center;
+                margin: 20px 0;
+            }
+            img{
+                width: 50%;
+                margin: 0 auto;
+            }
+        }
+        .left-side {
+            transform: translateX(0);
+            border-block-end: 0;
+            margin-bottom: 0;
+            transform: unset !important;
+            order: 2;
+            &::after {
+                display: none;
+            }
+        }
+        .right-side {
+            transform: translateX(0);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-inline-end: 0;
+            border-block-start: 0;
+            margin-top: 0;
+            padding-inline-start: 40px;
+            padding-inline-end: 0;
+            transform: unset !important;
+            order: 3;
+            &::before {
+                display: none;
+            }
+            &::after {
+                bottom: -150px;
+                inset-inline-start: -1px;
+                inset-inline-end: unset;
+            }
+            .map-item {
+                flex-direction: row;
+                justify-content: start;
+                background: linear-gradient(90deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0) 100%);
+                text-align: start;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 767.98px) {
+    .facilities-map-section {
+        padding-inline-start: 0;
+        .left-side {
+            border: 0;
+            margin: 0;
+            padding-inline-start: 20px;
+            padding-block: 20px;
+            transform: unset !important;
+            &::before {
+                display: none;
+            }
+        }
+        .right-side {
+            border: 0;
+            margin: 0;
+            padding-inline-start: 20px;
+            padding-block-start: 0;
+            padding-block-end: 20px;
+            transform: unset !important;
+            &::after {
+                display: none;
+            }
+        }
+        .map-item {
+            margin-bottom: 20px;
+            gap: 20px;
+            figure {
+                width: 80px;
+                height: 80px;
+                img {
+                    width: 40px;
+                    aspect-ratio: 1/1;
+                    object-fit: contain;
+                }
+            }
+        }
+    }
+}

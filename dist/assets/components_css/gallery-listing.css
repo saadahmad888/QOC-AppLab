@@ -1,0 +1,18 @@
+/* Error: Undefined mixin.
+ *     ,
+ * 113 | /         @include media-breakpoint-down(lg) {
+ * 114 | |             height: 80px;
+ * 115 | \         }
+ *     '
+ *   src\sass\components\_gallery-listing.scss 113:9  root stylesheet */
+
+body::before {
+  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
+      "Droid Sans Mono", monospace, monospace;
+  white-space: pre;
+  display: block;
+  padding: 1em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+  content: "Error: Undefined mixin.\a     \2577 \a 113 \2502  \250c          @include media-breakpoint-down(lg) {\a 114 \2502  \2502              height: 80px;\a 115 \2502  \2514          }\a     \2575 \a   src\\sass\\components\\_gallery-listing.scss 113:9  root stylesheet";
+}

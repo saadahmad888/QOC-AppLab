@@ -1,0 +1,123 @@
+doctype html
+html(lang="en" dir="ltr")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(href='https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css' rel='stylesheet')
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+        title QOC - Contact Us
+        - var inner_page_header = 'contactUs'
+    body
+        
+        include ../partials/_header
+        include ../global/_inner-page-header
+        section.contact-us-section.py-100px
+            .container-lg
+                .row.justify-content-center
+                    .col-lg-9.col-12
+                        .get-in-touch-box
+                            .row
+                                .col-lg-5.col-12
+                                    .left-side
+                                        .heading-box
+                                            h2.fs-32.fw-800.text-uppercase.text-secondary-1.mb-40px
+                                                |Get in Touch
+                                            p.fs-18.fw-500.text-secondary-1.opacity-80
+                                                |Reach out to us by filling in your details. 
+                                                br
+                                                |We’ll respond as soon as possible.
+                                        .map-box
+                                            p.fs-16.fw-700.text-uppercase.text-secondary-1.mb-24px
+                                                img.me-2(src="assets/images/contactUs/loaction.svg" alt="")
+                                                |Location
+                                            .map-box-header.mb-24px
+                                                .address-box
+                                                    p.fs-14.fw-500.text-secondary-1.mb-0
+                                                        |QOC, Building, Dafna, Doha, P.O: Box 7494
+                                                .mail-box
+                                                    a.fs-14.fw-500.text-secondary-1.mb-0(href="#")
+                                                        |qoc@olympic.qa
+                                                    a.fs-14.fw-500.text-secondary-1.mb-0(href="#")
+                                                        |+974 4494 4444
+                                            .main-map
+                                                .iframe-wrapper 
+                                                    iframe(src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.922840376983!2d51.49814217593162!3d25.273180928617744!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45c4cc3a7d3d6d%3A0x2216267345972d42!2sApplab!5e0!3m2!1sen!2s!4v1770903545759!5m2!1sen!2s' style='border:0;' allowfullscreen='' loading='lazy' referrerpolicy='no-referrer-when-downgrade')
+                                                a(href="#")
+                                                    |Click to view full map
+                                                    img(src="assets/images/contactUs/externalLink.svg" alt="")
+                                .col-lg-7.col-12 
+                                    .form-box
+                                        form.custom-form
+                                            .row
+                                                .col-lg-6.col-md-6.col-12
+                                                    .mb-24px
+                                                        label.form-label(for='firstname') First Name
+                                                        input#firstname.form-control(type='text' placeholder='Enter your first name' required)
+                                                .col-lg-6.col-md-6.col-12
+                                                    .mb-24px
+                                                        label.form-label(for='lastName') Last Name
+                                                        input#lastName.form-control(type='text' placeholder='Enter your Last name' required)
+                                                .col-lg-6.col-md-6.col-12
+                                                    .mb-24px
+                                                        label.form-label(for='phone') Phone
+                                                        input#phone.form-control(type='text' placeholder='Enter your phone number' required)
+                                                .col-lg-6.col-md-6.col-12
+                                                    .mb-24px
+                                                        label.form-label(for='email') Email
+                                                        input#email.form-control(type='email' placeholder='Enter your email' required)
+                                                .col-lg-6.col-md-6.col-12
+                                                    .mb-24px
+                                                        label.form-label(for='subject') Subject
+                                                        input#subject.form-control(type='text' placeholder='Subject' required)
+                                                .col-lg-6.col-md-6.col-12
+                                                    .mb-24px
+                                                        label.form-label(for='department') Department
+                                                        select.filter-select(name='type')
+                                                            option(value='1') Sports Management
+                                                            option(value='2') Quality Management
+                                                            option(value='3') The law
+                                                            option(value='4') Audit
+                                                            option(value='5') Finance and Accounting
+                                                .col-12
+                                                    .mb-24px
+                                                        label.form-label(for='Message') Message
+                                                        textarea#Message.form-control(type='text' placeholder='Write your message' rows="4" required)
+                                                .col-12
+                                                    button.submit-btn(type="submit")
+                                                        |Submit
+                                                
+                                                .col-12
+                                                    p.captcha
+                                                        |This site is protected by reCAPTCHA and the Google
+                                                        a(href="#") Privacy Policy
+                                                        |and
+                                                        a(href="#") Terms of Service
+                                                        |apply.
+
+        include ../partials/_footer
+ 
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+        script(src='https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js')
+        script(src="assets/js/custom.js")
+        script(src="assets/js/careers.js")
+        script(defer src="assets/js/vendor/jQuery-inView.min.js")
+        //- script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(type="importmap").
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module").
+            import { Popover } from 'bootstrap';
+            //- new Popover(document.getElementById('popoverButton'))
+
+        script.         
+            $(function () {
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            });

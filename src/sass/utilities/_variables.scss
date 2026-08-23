@@ -1,0 +1,87 @@
+$font-primary: var(--primary-font);
+$font-secondary: var(--secondary-font);
+$width: 100%;
+
+$primary: #8d0134;
+$black: #000;
+$white: #fff;
+$secondary: #003d57;
+$secondary-1: #043d56;
+$secondary-80: rgb(4, 61, 86, 0.8);
+$secondary-2: #34677e;
+$meroon: #8a1538;
+$meroon-1: #991a36;
+$yellow: #e4d9c5;
+$yellow-1: #fcb131;
+$gold: #c4b29f;
+$gold-1: #d8cab0;
+$gold-2: #f2ece3;
+$gold-3: #eae2d6;
+$gold-10: rgb(196, 178, 159, 10%);
+$black-1: #262626;
+$light-green: #9bbcc0;
+$flight-blue: #4556a0;
+$text-blue: #0075be;
+$green: #006b55;
+$green-1: #74d4c0;
+$blue-1: #c0caf7;
+$blue-2: #f2f5f7;
+$red-1: #ee334e;
+$red-2: #ee3550;
+$grey-1: #f4f4f4;
+$grey-2: #cbcbcb;
+$menu-1: #73939f;
+$menu-2: #00354b;
+$menu-3: #2b596c;
+$grey-3: #fafafa;
+$light-blue: #e6f3fa;
+$light-blue1: #e5f2f9;
+$black1: #181d27;
+$grey-4: #d5d7da;
+$grey-5: #e9eaeb;
+$accents-blue: #0081c8;
+$accents-red: #db3c32;
+$gray-600: #535862;
+
+$color-map: (
+	primary: #8d0134,
+	white: #fff,
+	black: #000,
+	secondary: #003d57,
+	meroon: #8a1538,
+	meroon-1: #991a36,
+	yellow: #e4d9c5,
+	yellow-1: #fcb131,
+	gold: #c4b29f,
+	gold-1: #d8cab0,
+	gold-2: #f2ece3,
+	gold-3: #eae2d6,
+	gold-10: $gold-10,
+	secondary-1: #043d56,
+	secondary-80: $secondary-80,
+	black-1: #262626,
+	light-green: #9bbcc0,
+	flight-blue: #4556a0,
+	text-blue: #0075be,
+	green: #006b55,
+	green-1: #74d4c0,
+	blue-1: #c0caf7,
+	blue-2: #f2f5f7,
+	red-1: #ee334e,
+	red-2: #ee3550,
+	menu-1: #73939f,
+	menu-2: #00354b,
+	menu-3: #2b596c,
+	grey-1: #f4f4f4,
+	grey-2: #cbcbcb,
+	grey-3: #fafafa,
+	light-blue: #e6f3fa,
+	secondary-2: #34677e,
+	light-blue1: #e5f2f9,
+	black1: #181d27,
+	grey-4: #d5d7da,
+	grey-5: #e9eaeb,
+	accents-blue: #0081c8,
+	accents-red: #DB3C32,
+	gray-600: #535862
+);

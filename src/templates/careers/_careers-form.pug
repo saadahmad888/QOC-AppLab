@@ -1,0 +1,66 @@
+section.careers-form.py-100px
+    .container-lg
+        .row.justify-content-center
+            .col-lg-7.col-md-10.col-12
+                h2.fs-32.fw-800.text-uppercase.mb-40px.text-secondary-1
+                    |Join Our Team – Apply now!
+                form.custom-form
+                    .row
+                        .col-lg-6.col-md-6.col-12
+                            .mb-24px
+                                label.form-label(for='name') Name
+                                input#name.form-control(type='text' placeholder='Enter your full name' required)
+                        .col-lg-6.col-md-6.col-12
+                            .mb-24px
+                                label.form-label(for='age') Age
+                                input#age.form-control(type='text' placeholder='Enter your age' required)
+                        .col-lg-6.col-md-6.col-12
+                            .mb-24px
+                                label.form-label(for='experience') Year of experience
+                                input#expirence.form-control(type='text' placeholder='Enter year of experience' required)
+                        .col-lg-6.col-md-6.col-12
+                            .mb-24px
+                                label.form-label(for='specialization') Specialization
+                                select.filter-select(name='type')
+                                    option(value='1') Sports Management
+                                    option(value='2') Quality Management
+                                    option(value='3') The law
+                                    option(value='4') Audit
+                                    option(value='5') Finance and Accounting
+                        .col-lg-6.col-md-6.col-12
+                            .mb-24px
+                                label.form-label(for='nationality') Nationality
+                                select.filter-select(name='type')
+                                    option(value='1') Sports Management
+                                    option(value='2') Quality Management
+                                    option(value='3') The law
+                                    option(value='4') Audit
+                                    option(value='5') Finance and Accounting
+                        .col-lg-6.col-md-6.col-12
+                            .mb-24px
+                                label.form-label(for='employmentStatus') Employment Status
+                                select.filter-select(name='type')
+                                    option(value='1') Sports Management
+                                    option(value='2') Quality Management
+                                    option(value='3') The law
+                                    option(value='4') Audit
+                                    option(value='5') Finance and Accounting
+                        .col-12
+                            .mb-24px
+                                label.form-label(for='resume') Resume
+                                .upload-file-box(onclick="document.getElementById('resume').click()")
+                                    input#resume(
+                                        type="file"
+                                        accept=".pdf,.doc,.docx"
+                                        hidden
+                                    )
+                                    img(src="assets/images/careers/file.svg" alt="Files")
+                                    p
+                                        |Upload your file or drag and drop here
+                                    span
+                                        |Supported file types: PDF, DOC, DOCX
+                                    p.button
+                                        |Upload file
+                        .col-12
+                            button.submit-btn(type="submit")
+                                |Submit Application

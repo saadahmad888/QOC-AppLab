@@ -1,0 +1,205 @@
+//- section.gallerySection
+//-     h2.heading.initialDeActive
+//-         | Gallery
+//-     p.loadingText.initialDeActive
+//-         | Together in Every Great Moment
+//-     .hero-swiper-wrapper
+//-         .swiper.swiper-main.initialDeActive
+//-             .swiper-wrapper
+//-                 .swiper-slide(data-index='0')
+//-                     img.slide-media(src='assets/images/gallery/gallery1.png' alt='slide 1')
+//-                     a(href="") Explore More
+//-                 .swiper-slide(data-index='1')
+//-                     img.slide-media(src='assets/images/gallery/gallery2.png' alt='slide 2')
+//-                     a(href="") Explore More
+//-                 .swiper-slide(data-index='2')
+//-                     img.slide-media(src='assets/images/gallery/gallery3.png' alt='slide 3')
+//-                     a(href="") Explore More
+//-                 .swiper-slide(data-index='3')
+//-                     img.slide-media(src='assets/images/gallery/gallery4.png' alt='slide 4')
+//-                     a(href="") Explore More
+//-                 .swiper-slide(data-index='4')
+//-                     img.slide-media(src='assets/images/gallery/gallery5.png' alt='slide 5')
+//-                     a(href="") Explore More
+//-                 .swiper-slide(data-index='5')
+//-                     img.slide-media(src='assets/images/gallery/gallery6.png' alt='slide 6')
+//-                     a(href="") Explore More
+//-                 .swiper-slide(data-index='6')
+//-                     img.slide-media(src='assets/images/gallery/gallery7.png' alt='slide 7')
+//-                     a(href="") Explore More
+//-                 .swiper-slide(data-index='7')
+//-                     img.slide-media(src='assets/images/gallery/gallery8.png' alt='slide 8')
+//-                     a(href="") Explore More
+//-                 .swiper-slide(data-index='8')
+//-                     img.slide-media(src='assets/images/gallery/gallery1.png' alt='slide 9')
+//-                     a(href="") Explore More
+//-                 .swiper-slide(data-index='9')
+//-                     img.slide-media(src='assets/images/gallery/gallery2.png' alt='slide 10')
+//-                     a(href="") Explore More
+//-             .swiper-button-next
+//-             .swiper-button-prev
+//-             .swiper-counter
+//-                 span.current-slide 01
+//-                 | -
+//-                 span.total-slides 10
+//-         .thumbs-container.horizontal(aria-hidden='false')
+//-             .swiper.swiper-thumbs
+//-                 .swiper-wrapper
+//-                     .swiper-slide(data-thumb-index='0')
+//-                         img.thumb-image(src='assets/images/gallery/gallery1.png' alt='t1')
+//-                     .swiper-slide(data-thumb-index='1')
+//-                         img.thumb-image(src='assets/images/gallery/gallery2.png' alt='t2')
+//-                     .swiper-slide(data-thumb-index='2')
+//-                         img.thumb-image(src='assets/images/gallery/gallery3.png' alt='t3')
+//-                     .swiper-slide(data-thumb-index='3')
+//-                         img.thumb-image(src='assets/images/gallery/gallery4.png' alt='t4')
+//-                     .swiper-slide(data-thumb-index='4')
+//-                         img.thumb-image(src='assets/images/gallery/gallery5.png' alt='t5')
+//-                     .swiper-slide(data-thumb-index='5')
+//-                         img.thumb-image(src='assets/images/gallery/gallery6.png' alt='t6')
+//-                     .swiper-slide(data-thumb-index='6')
+//-                         img.thumb-image(src='assets/images/gallery/gallery7.png' alt='t7')
+//-                     .swiper-slide(data-thumb-index='7')
+//-                         img.thumb-image(src='assets/images/gallery/gallery8.png' alt='t8')
+//-                     .swiper-slide(data-thumb-index='8')
+//-                         img.thumb-image(src='assets/images/gallery/gallery1.png' alt='t9')
+//-                     .swiper-slide(data-thumb-index='9')
+//-                         img.thumb-image(src='assets/images/gallery/gallery2.png' alt='t10')
+
+
+section.gallerySection
+    .galleryPreSection
+        .container.CustomContainer
+            .row
+                .col-12
+                    .galleryPreBoxOuter
+                        .galleryPreBox
+                            p.text
+                                | Together in Every Great Moment
+                            .galleryPreSliderBox
+                                img(src="assets/images/gallery/gallery3.png" alt="slide 1")
+                                img(src="assets/images/gallery/gallery4.png" alt="slide 2") 
+                                img(src="assets/images/gallery/gallery2.png" alt="slide 3")
+                                img.activeSlide(src="assets/images/gallery/gallery1.png" alt="slide 4")
+                                img(src="assets/images/gallery/gallery5.png" alt="slide 5")
+                                img(src="assets/images/gallery/gallery6.png" alt="slide 6")
+                                img(src="assets/images/gallery/gallery8.png" alt="slide 7")
+    .galleryMainSection
+        h2.heading
+            | Gallery
+        .hero-swiper-wrapper
+            .swiper.swiper-main
+                .swiper-wrapper
+                    .swiper-slide(data-index='0')
+                        img.slide-media(src='assets/images/gallery/gallery1.png' alt='slide 1')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='1')
+                        img.slide-media(src='assets/images/gallery/gallery2.png' alt='slide 2')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='2')
+                        img.slide-media(src='assets/images/gallery/gallery3.png' alt='slide 3')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='3')
+                        img.slide-media(src='assets/images/gallery/gallery4.png' alt='slide 4')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='4')
+                        img.slide-media(src='assets/images/gallery/gallery5.png' alt='slide 5')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='5')
+                        img.slide-media(src='assets/images/gallery/gallery6.png' alt='slide 6')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='6')
+                        img.slide-media(src='assets/images/gallery/gallery7.png' alt='slide 7')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='7')
+                        img.slide-media(src='assets/images/gallery/gallery8.png' alt='slide 8')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='8')
+                        img.slide-media(src='assets/images/gallery/gallery1.png' alt='slide 9')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='9')
+                        img.slide-media(src='assets/images/gallery/gallery2.png' alt='slide 10')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='10')
+                        img.slide-media(src='assets/images/gallery/gallery1.png' alt='slide 1')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='11')
+                        img.slide-media(src='assets/images/gallery/gallery2.png' alt='slide 2')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='12')
+                        img.slide-media(src='assets/images/gallery/gallery3.png' alt='slide 3')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='13')
+                        img.slide-media(src='assets/images/gallery/gallery4.png' alt='slide 4')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='14')
+                        img.slide-media(src='assets/images/gallery/gallery5.png' alt='slide 5')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='15')
+                        img.slide-media(src='assets/images/gallery/gallery6.png' alt='slide 6')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='16')
+                        img.slide-media(src='assets/images/gallery/gallery7.png' alt='slide 7')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='17')
+                        img.slide-media(src='assets/images/gallery/gallery8.png' alt='slide 8')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='18')
+                        img.slide-media(src='assets/images/gallery/gallery1.png' alt='slide 9')
+                        a(href="javascript:void(0);") Explore More
+                    .swiper-slide(data-index='19')
+                        img.slide-media(src='assets/images/gallery/gallery2.png' alt='slide 10')
+                        a(href="javascript:void(0);") Explore More
+                    
+                .swiper-button-next
+                    img(src="assets/images/icons/doubleArrowRight.svg" alt="")
+                .swiper-button-prev
+                    img(src="assets/images/icons/doubleArrowLeft.svg" alt="")
+                .swiper-counter
+                    span.current-slide 01
+                    | -
+                    span.total-slides 10
+            .thumbs-container(aria-hidden='false')
+                .swiper.swiper-thumbs
+                    .swiper-wrapper
+                        .swiper-slide(data-thumb-index='0')
+                            img.thumb-image(src='assets/images/gallery/gallery1.png' alt='t1')
+                        .swiper-slide(data-thumb-index='1')
+                            img.thumb-image(src='assets/images/gallery/gallery2.png' alt='t2')
+                        .swiper-slide(data-thumb-index='2')
+                            img.thumb-image(src='assets/images/gallery/gallery3.png' alt='t3')
+                        .swiper-slide(data-thumb-index='3')
+                            img.thumb-image(src='assets/images/gallery/gallery4.png' alt='t4')
+                        .swiper-slide(data-thumb-index='4')
+                            img.thumb-image(src='assets/images/gallery/gallery5.png' alt='t5')
+                        .swiper-slide(data-thumb-index='5')
+                            img.thumb-image(src='assets/images/gallery/gallery6.png' alt='t6')
+                        .swiper-slide(data-thumb-index='6')
+                            img.thumb-image(src='assets/images/gallery/gallery7.png' alt='t7')
+                        .swiper-slide(data-thumb-index='7')
+                            img.thumb-image(src='assets/images/gallery/gallery8.png' alt='t8')
+                        .swiper-slide(data-thumb-index='8')
+                            img.thumb-image(src='assets/images/gallery/gallery1.png' alt='t9')
+                        .swiper-slide(data-thumb-index='9')
+                            img.thumb-image(src='assets/images/gallery/gallery2.png' alt='t10')
+                        .swiper-slide(data-thumb-index='10')
+                            img.thumb-image(src='assets/images/gallery/gallery1.png' alt='t1')
+                        .swiper-slide(data-thumb-index='11')
+                            img.thumb-image(src='assets/images/gallery/gallery2.png' alt='t2')
+                        .swiper-slide(data-thumb-index='12')
+                            img.thumb-image(src='assets/images/gallery/gallery3.png' alt='t3')
+                        .swiper-slide(data-thumb-index='13')
+                            img.thumb-image(src='assets/images/gallery/gallery4.png' alt='t4')
+                        .swiper-slide(data-thumb-index='14')
+                            img.thumb-image(src='assets/images/gallery/gallery5.png' alt='t5')
+                        .swiper-slide(data-thumb-index='15')
+                            img.thumb-image(src='assets/images/gallery/gallery6.png' alt='t6')
+                        .swiper-slide(data-thumb-index='16')
+                            img.thumb-image(src='assets/images/gallery/gallery7.png' alt='t7')
+                        .swiper-slide(data-thumb-index='17')
+                            img.thumb-image(src='assets/images/gallery/gallery8.png' alt='t8')
+                        .swiper-slide(data-thumb-index='18')
+                            img.thumb-image(src='assets/images/gallery/gallery1.png' alt='t9')
+                        .swiper-slide(data-thumb-index='19')
+                            img.thumb-image(src='assets/images/gallery/gallery2.png' alt='t10')
+                        

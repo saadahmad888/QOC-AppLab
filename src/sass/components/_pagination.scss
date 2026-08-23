@@ -1,0 +1,51 @@
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    .page-item {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid transparent;
+        background-color: transparent;
+        transition: 0.3s all ease;
+        padding: 0;
+        .page-link {
+            font-size: 16px;
+            font-weight: 500;
+            color: #161616b2;
+            background-color: transparent;
+            border-radius: 0;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 0;
+            &:focus {
+                box-shadow: none;
+                outline: 0;
+            }
+        }
+        &:hover {
+            border-color: #043d56;
+            transition: 0.3s all ease;
+        }
+
+        &.active {
+            background-color: #043d56;
+            box-shadow: 0px 0px 4px 0px #00000033;
+            .page-link {
+                color: #fff;
+            }
+        }
+        &.disabled {
+            pointer-events: none;
+            user-select: none;
+            cursor: not-allowed;
+        }
+    }
+}

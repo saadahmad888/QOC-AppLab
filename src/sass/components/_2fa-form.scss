@@ -1,0 +1,158 @@
+.auth-form-section {
+    padding-top: 100px;
+    @include fluid-steps(padding-top, (50px, 70px, 70px, 100px));
+
+    padding-bottom: 100px;
+    @include fluid-steps(padding-bottom, (50px, 70px, 70px, 100px));
+    // padding-bottom: 250px;
+    // @include fluid-steps(padding-bottom, (150px, 200px, 200px, 250px));
+    position: relative;
+    &::before {
+        content: "";
+        position: absolute;
+        top: 30%;
+        inset-inline-start: 0;
+        width: 50%;
+        height: 250px;
+        background-image: url("../images/2fa-bg.svg");
+        background-size: contain;
+        background-position: left center;
+        opacity: 20%;
+        html[dir="rtl"] & {
+            transform: scaleX(-1);
+        }
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        top: 30%;
+        inset-inline-end: 0;
+        width: 50%;
+        height: 250px;
+        background-image: url("../images/2fa-bg.svg");
+        background-size: contain;
+        background-position: left center;
+        transform: scaleX(-1);
+        opacity: 20%;
+        html[dir="rtl"] & {
+            transform: scaleX(1);
+        }
+    }
+    .auth-form-box {
+        background-color: #f5f8f9;
+        border: 1px solid #e1ebec;
+        // box-shadow: 0px 13px 57px 0px #00000040;
+        box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+        border-radius: 8px;
+        padding: 67px;
+        @include fluid-steps(padding, (20px, 50px, 50px, 67px));
+        width: 30vw;
+        margin: 0 auto;
+        position: relative;
+        z-index: 1;
+        @media only screen and (max-width: 1199.98px) {
+            width: 450px;
+        }
+        @media only screen and (max-width: 575.98px) {
+            width: 95%;
+        }
+    }
+    #settings-form,
+    .settings-form {
+        #edit-2fa-fieldset {
+            .qr-frame {
+                width: 282px;
+                @include fluid-steps(width, (200px, 200px, 200px, 282px));
+                height: 282px;
+                @include fluid-steps(height, (200px, 200px, 200px, 282px));
+                border: 0.78px solid #000000;
+                padding: 5px;
+                margin: 0 auto;
+                margin-bottom: 44px;
+                @include fluid-steps(margin-bottom, (20px, 30px, 30px, 44px));
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: contain;
+                    object-position: center center;
+                    border: 0.78px solid #000000;
+                }
+            }
+        }
+        .js-form-item {
+            margin-bottom: 24px;
+            @include fluid-steps(margin-bottom, (16px, 16px, 16px, 24px));
+            label {
+                font-weight: 700;
+                font-size: 14px;
+                @include fluid-steps(font-size, (10px, 10px, 10px, 14px));
+                color: #043d56;
+                margin-bottom: 6px;
+                position: relative;
+                &::before {
+                    content: "*";
+                    position: absolute;
+                    top: 0;
+                    inset-inline-end: -5px;
+                    font-weight: 700;
+                    font-size: 14px;
+                    @include fluid-steps(font-size, (10px, 10px, 10px, 14px));
+                    color: #043d56;
+                }
+            }
+            input {
+                width: 100%;
+                height: 48px;
+                background-color: #ffffff;
+                border: 1px solid #34677e33;
+                box-shadow: 0px 1px 2px 0px #0a0d120d;
+                color: #043d56;
+                font-size: 15px;
+                @include fluid-steps(font-size, (11px, 11px, 11px, 15px));
+                font-weight: 500;
+                border-radius: 0;
+                transition: 0.3s all ease;
+                &::placeholder {
+                    opacity: 60%;
+                    color: #34677e;
+                }
+                &:focus {
+                    border-color: #043d56;
+                    transition: 0.3s all ease;
+                }
+            }
+        }
+        #edit-submit {
+            background-color: #043d56;
+            width: 100%;
+            height: 52px;
+            font-size: 16px;
+            @include fluid-steps(font-size, (12px, 12px, 12px, 16px));
+            font-weight: 700;
+            color: #ffffff;
+            border: 0;
+            border-radius: 0;
+            margin-bottom: 16px;
+            transition: 0.3s all ease;
+        }
+        .redirect-message {
+            font-weight: 500;
+            font-size: 14px;
+            @include fluid-steps(font-size, (10px, 10px, 10px, 14px));
+            color: #000000cc;
+            opacity: 70%;
+            position: relative;
+            &::before {
+                content: "*";
+                position: absolute;
+                top: 0;
+                inset-inline-start: -5px;
+                font-weight: 500;
+                font-size: 14px;
+                @include fluid-steps(font-size, (10px, 10px, 10px, 14px));
+                color: #000000cc;
+                opacity: 70%;
+            }
+        }
+    }
+}

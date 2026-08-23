@@ -1,0 +1,147 @@
+.timeline-section {
+  overflow: hidden;
+}
+
+
+.yearsSwiper {
+    width: 100%;
+    max-width: 550px;
+    @include fluid-steps(max-width, (250px, 350px, 550px));
+    overflow: visible !important;
+    margin: 0; 
+
+    // transform: translateX(100%);
+    // transition: all 1.5s ease;
+    // transition-delay: 1s;
+
+    // &.show-in {
+    //     transform: translateX(0);
+    // }
+
+    .swiper-slide {
+       // width: auto !important;  
+
+        &-active {
+            .year {
+                &-text {
+                    color: $secondary-1;
+                    -webkit-text-stroke: 0;
+                }
+                &-dot {
+                    inset-inline-start: 0;
+                    transform: translateX(0);
+                    @include media-breakpoint-down(lg) {
+                        inset-inline-start: 5px;
+                    }
+                }
+            }
+        }
+    } 
+}
+
+.year-item {
+    cursor: pointer;
+    position: relative; 
+    margin-inline-end: 115px;
+    @include fluid-steps(margin-inline-end, (50px, 70px, 80px, 115px)); 
+}
+
+.year {
+    &-text {
+        font-size: 160px;
+        @include fluid-steps(font-size, (80px, 100px, 130px, 160px));
+        font-weight: 800;
+        color: transparent;
+        -webkit-text-stroke: 3px #043d5636;
+        transition: color 0.3s ease;
+    }
+    &-dot {
+        @include size(13px);
+        background-color: #00A651;
+        border-radius: 50%;
+        position: absolute;
+        bottom: -6px;
+        inset-inline-start: 50%;
+        transform: translateX(-50%);
+        opacity: 1 !important;
+        transition: opacity 0.3s ease;
+        z-index: 9;
+        box-shadow: 0px 0px 0px 6px #E0F4EA;
+    }
+
+    &-content {
+        h3 {
+            font-size: 32px;
+            @include fluid-steps(font-size, (20px, 24px, 28px, 32px));
+            font-weight: 700;
+            margin-bottom: 60px;
+            @include fluid-steps(margin-bottom, (20px, 30px, 40px, 60px));
+            color: $secondary-1;
+        }
+        p {
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 16px, 18px, 20px));
+            color: $secondary-80;
+            font-weight: 500;
+        }
+    }
+}
+
+.content-section {
+    overflow: hidden;
+    border: 1px solid rgb(4, 61, 86, 10%);
+    border-inline-end: 0;
+    padding-block: 96px;
+    @include fluid-steps(padding-block, (40px, 60px, 80px, 96px));
+    @include media-breakpoint-down(lg) {
+        border-inline: 0;
+    }
+
+    .swiper-slide {
+        padding-inline-start: 130px;
+        padding-inline-end: 30px;
+        @include fluid-steps(padding-inline-start, (5px, 5px, 80px, 130px));
+        @include fluid-steps(padding-inline-end, (5px, 5px, 30px, 30px));
+    }
+
+}
+
+.contentSwiper {
+    width: 100%;
+    height: auto;
+}
+
+
+.frame-logo {
+    max-width: 345px;
+    min-width: 345px;
+    min-height: 245px;
+    box-shadow: inset 0px 1px 5px 6px rgb(0 0 0 / 25%);
+    display: grid;
+    place-content: center;
+
+    @include media-breakpoint-down(lg) {
+        min-width: $width;
+    }
+}
+
+
+.sub-title {
+    h2 {
+        font-size: 32px;
+        @include fluid-steps(font-size, (20px, 24px, 28px, 32px));
+    }
+}
+
+.timeline-section {
+    padding-block: 120px;
+    padding-inline-start: 40px;
+    @include fluid-steps(padding-block, (40px, 60px, 100px, 120px));
+    @include fluid-steps(padding-inline-start, (0, 0, 60px, 60px));
+    @include fluid-steps(padding-inline-end, (0, 0, 40px, 40px)); 
+    overflow: hidden;
+}
+
+.border-line {
+    border: 1px solid rgb(4, 61, 86, 10%)
+}

@@ -1,0 +1,159 @@
+//- if inner_header_banner=='president'
+//-     .inner-header-banner.president
+//-         figure
+//-             img(src="assets/images/thePresidentPage/banner.png" alt="President Banner Image")
+//- else if inner_header_banner=='awards'
+//-     .inner-header-banner.with-black-overlay
+//-         figure
+//-             .image-wrapper
+//-                 img(src="assets/images/awards/banner.png" alt="Awards Banner Image")
+//- else if inner_header_banner=='strategy'
+//-     .inner-header-banner.strategy
+//-         figure
+//-             .image-wrapper
+//-                 img(src="assets/images/strategy/banner.png" alt="Strategy Banner Image")
+//- else if inner_header_banner=='olympicSportDetails'
+//-     .inner-header-banner.no-pattern.olympic-sport-details
+//-         figure
+//-             .image-wrapper
+//-                 img(src="assets/images/olympicSports/banner.png" alt="Olympic Banner Image")
+//- else if inner_header_banner=='olympicCommissionDetails'
+//-     .inner-header-banner.strategy
+//-         figure
+//-             .image-wrapper
+//-                 img(src="assets/images/olympicCommission/banner.png" alt="Olympic Banner Image")
+                
+//- //- ----------------------------------
+//- //- Set banner type (change this only)
+//- //- ----------------------------------
+//- - var inner_header_banner = inner_header_banner || 'president'
+
+//- //- ----------------------------------
+//- //- Banner config
+//- //- ----------------------------------
+//- - var bannerMap = {
+//- -     president: {
+//- -         className: 'president has-graphic',
+//- -         image: 'assets/images/thePresidentPage/banner.png',
+//- -         alt: 'President Banner Image'
+//- -     },
+//- -     awards: {
+//- -         className: 'with-black-overlay has-graphic',
+//- -         image: 'assets/images/awards/banner.png',
+//- -         alt: 'Awards Banner Image'
+//- -     },
+//- -     strategy: {
+//- -         className: 'strategy has-graphic',
+//- -         image: 'assets/images/strategy/banner.png',
+//- -         alt: 'Strategy Banner Image'
+//- -     },
+//- -     olympicSportDetails: {
+//- -         className: 'no-pattern olympic-sport-details',
+//- -         image: 'assets/images/olympicSports/banner.png',
+//- -         alt: 'Olympic Banner Images'
+//- -     },
+//- -     olympicicCommissionDetails: {
+//- -         className: 'strategy has-graphic',
+//- -         image: 'assets/images/olympicCommission/banner.png',
+//- -         alt: 'Olympic Banner Image'
+//- -     }
+//- - }
+
+
+//- //- ----------------------------------
+//- //- Pick correct banner data
+//- //- ----------------------------------
+//- - var banner = bannerMap[inner_header_banner]
+
+//- //- ----------------------------------
+//- //- HTML (same for all banners)
+//- //- ----------------------------------
+//- if banner
+//-     .inner-header-banner(class=banner.className)
+//-         figure
+//-             .image-wrapper
+//-                 img(
+//-                     src=banner.image
+//-                     alt=banner.alt
+//-                 )
+
+
+//- ----------------------------------
+//- Set banner type (change this only)
+//- ----------------------------------
+- var inner_header_banner = inner_header_banner || 'president'
+
+//- ----------------------------------
+//- Banner config + selection
+//- ----------------------------------
+-
+    var bannerMap = {
+        president: {
+            className: 'president',
+            image: 'assets/images/thePresidentPage/banner.png',
+            alt: 'President Banner Image'
+        },
+        awards: {
+            className: 'with-black-overlay',
+            image: 'assets/images/awards/banner.png',
+            alt: 'Awards Banner Image'
+        },
+        strategy: {
+            className: 'strategy',
+            image: 'assets/images/strategy/banner.png',
+            alt: 'Strategy Banner Image'
+        },
+        careers: {
+            className: 'strategy',
+            image: 'assets/images/careers/banner.png',
+            alt: 'Careers Banner Image'
+        },
+        olympicSportDetails: {
+            className: 'no-pattern olympic-sport-details',
+            image: 'assets/images/olympicSports/banner.png',
+            alt: 'Olympic Banner Image'
+        },
+        olympicCommissionDetails: {
+            className: 'strategy',
+            image: 'assets/images/olympicCommission/banner.png',
+            alt: 'Olympic Banner Image'
+        },
+        eventsDetails: {
+            className: 'with-black-overlay',
+            image: 'assets/images/events/details/banner.png',
+            alt: 'Events Details Banner Image'
+        },
+        sportsFacilitiesDetails: {
+            className: 'facilities-banner',
+            image: 'assets/images/sportsFacilities/details/banner.png',
+            alt: 'Sports Facilities Banner Image'
+        },
+        sportsFacilities: {
+            className: 'with-black-overlay has-video',
+            type: 'video',
+            src: 'assets/images/sportsFacilities/banner.mp4',
+            poster: 'assets/images/sportsFacilities/banner-poster.png'
+        }
+    };
+
+    var banner = bannerMap[inner_header_banner];
+
+//- ----------------------------------
+//- HTML (same for all banners)
+//- ----------------------------------
+if banner
+    .inner-header-banner(class=banner.className)
+        figure
+            .image-wrapper
+                if banner.type === 'video'
+                    video(
+                        autoplay
+                        muted
+                        loop
+                        playsinline
+                        poster=banner.poster
+                    )
+                        source(src=banner.src type="video/mp4")
+                else
+                    img(src=banner.image alt=banner.alt)
+

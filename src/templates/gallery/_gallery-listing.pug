@@ -1,0 +1,63 @@
+-
+    var galleryYears = [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+    var galleryImages = ['gallery1.png','gallery2.png','gallery3.png','gallery4.png','gallery5.png','gallery6.png','gallery7.png','gallery8.png']
+    var galleryTitles = ['ITTF World Table Tennis Championship Finals Doha','FIFA U-17 World Cup Qatar','Qatar Olympic Committee Half Marathon','Q-Terminals Qatar Classic Squash Tournament','Al Samriya Challenge','Night Run For Her','FIFA Arab Cup','Asian Games Qatar']
+    var cardsPerYear = {2010:3,2011:2,2012:4,2013:3,2014:2,2015:5,2016:3,2017:4,2018:2,2019:3,2020:4,2021:2,2022:5,2023:3,2024:4,2025:8,2026:12}
+
+section.media-news-listing-section.pb-70px
+    .container-lg
+        //- Year slider (Swiper)
+        .gallery-slider-holder.mb-4.mb-lg-5
+            .swiper-container.gallery-slider
+                .swiper-wrapper
+                    each year in galleryYears
+                        .swiper-slide(data-year=year)
+                            span.months
+                                em= year
+
+        //- Heading row with title + active year label + nav arrows
+        .heading
+            .row.align-items-center
+                .col-6
+                    h2.fs-24.fw-800.text-uppercase.text-secondary-1.mb-3.mb-md-0
+                        | All news
+                        //- span.gallery-active-year-label.fs-16.fw-500.ms-3
+                .col-6
+                    .controls-with-progress.m-0.ms-auto
+                        button.arrow-left
+                            img(src="assets/images/icons/double-arrow-left-dark.svg" alt="Previous")
+                        button.arrow-right
+                            img(src="assets/images/icons/double-arrow-right-dark.svg" alt="Next")
+
+        //- Cards grid (no Swiper, just show/hide by data-year)
+        .gallery-top
+            .gallery-cards-grid
+                .row
+                    each year in galleryYears
+                        - var count = cardsPerYear[year] || 3
+                        - for (var i = 0; i < count; i++)
+                            .col-lg-3.col-md-6.col-12.gallery-card-col(data-year=year)
+                                .gallery-item.mb-30px
+                                    .img-box
+                                        figure
+                                            img(src="assets/images/mediaCenter/" + galleryImages[i % galleryImages.length] alt="Gallery Item")
+                                        a(href="#")
+                                            img(src="assets/images/mediaCenter/arrow.svg" alt="")
+                                    .content-box
+                                        p.fs-16.fw-700.text-uppercase.text-secondary-1.mb-30px.truncate-line-2
+                                            = galleryTitles[i % galleryTitles.length] + ' ' + year
+                                        .info-box
+                                            .info-box-inner
+                                                .info-item
+                                                    img(src="assets/images/mediaCenter/photo-icon.svg" alt="Photo Icon")
+                                                    p.fs-14.fw-500.text-secondary-1.mb-0
+                                                        = (10 + i * 3) + ' Photos'
+                                                .info-item
+                                                    img(src="assets/images/mediaCenter/video-icon.svg" alt="Video Icon")
+                                                    p.fs-14.fw-500.text-secondary-1.mb-0
+                                                        = (5 + i * 2) + ' Videos'
+                                            p.badge.fs-15.fw-500.text-white.bg-secondary-1.rounded-pill
+                                                = year
+                    .col-12
+                        .pagination-box
+                            include ../global/_pagination

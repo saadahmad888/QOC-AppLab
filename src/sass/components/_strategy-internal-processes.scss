@@ -1,0 +1,217 @@
+.strategy-internal-processes-section {
+    padding-top: 70px;
+    @include fluid-steps(padding-top, (30px, 50px, 50px, 70px));
+    padding-bottom: 70px;
+    @include fluid-steps(padding-bottom, (30px, 50px, 50px, 70px));
+    .section-heading {
+        margin-bottom: 65px;
+        @include fluid-steps(margin-bottom, (25px, 35px, 35px, 65px));
+        h2 {
+            font-weight: 800;
+            font-size: 32px;
+            @include fluid-steps(font-size, (22px, 22px, 22px, 32px));
+            line-height: 1.1;
+            letter-spacing: -2%;
+            text-transform: uppercase;
+            color: #043d56;
+            margin-bottom: 0;
+        }
+        p {
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+            line-height: 1.4;
+            letter-spacing: -1px;
+            color: #043d56;
+            margin-inline-start: auto;
+            width: fit-content;
+        }
+    }
+}
+
+.internal-processes-accordion {
+    .offset-lg-1 {
+        [dir="rtl"] & {
+            margin-left: unset;
+            margin-right: 8.33333333%;
+            @media only screen and (max-width: 767.98px) {
+                margin: 0 !important;
+            }
+        }
+    }
+    .offset-md-1 {
+        [dir="rtl"] & {
+            margin-left: unset;
+            margin-right: 8.33333333%;
+            @media only screen and (max-width: 767.98px) {
+                margin: 0 !important;
+            }
+        }
+    }
+    .accordion-item {
+        border: 0;
+        &:nth-child(1) {
+            .accordion-button {
+                background-color: #e4d9c599;
+                border-top-left-radius: 30px;
+                border-top-right-radius: 30px;
+            }
+        }
+        &:nth-child(2) {
+            .accordion-button {
+                background-color: #e4d9c599;
+            }
+        }
+        &:nth-child(3) {
+            .accordion-button {
+                background-color: #e4d9c5b2;
+            }
+        }
+        &:nth-child(4) {
+            .accordion-button {
+                background-color: #e4d9c5cc;
+            }
+        }
+    }
+    .accordion-button {
+        padding-top: 80px;
+        padding-bottom: 68px;
+        width: 100%;
+        display: block;
+        box-shadow: none;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            padding-top: 50px;
+            padding-bottom: calc(10px + 1em);
+        }
+        @media only screen and (max-width: 767.98px) {
+            padding-top: 50px;
+            padding-bottom: 38px;
+        }
+        &[aria-expanded="true"] {
+            background-color: #e4d9c54d !important;
+            figure {
+                position: absolute;
+                top: 100px;
+                inset-inline-end: 12%;
+                width: 250px;
+                height: 250px;
+                transition: 1s all ease;
+                @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                    top: 30px;
+                    width: 180px;
+                    height: 180px;
+                }
+                @media only screen and (max-width: 991.98px) {
+                    inset-inline-end: 6%;
+                }
+                @media only screen and (max-width: 767.98px) {
+                    inset-inline-end: 7%;
+                    top: -40px;
+                    width: 100px;
+                    height: 100px;
+                }
+                @media only screen and (max-width: 575.98px) {
+                    inset-inline-end: -9%;
+                    top: -20px;
+                    width: 80px;
+                    height: 80px;
+                }
+            }
+        }
+        &::after {
+            display: none;
+        }
+        .number-side {
+            width: 100%;
+            [dir="rtl"] & {
+                text-align: start;
+            }
+            span {
+                font-weight: 700;
+                font-size: 28px;
+                @include fluid-steps(font-size, (18px, 20px, 20px, 28px));
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-transform: uppercase;
+                color: #043d56;
+            }
+        }
+        .heading {
+            width: 100%;
+            p {
+                font-weight: 700;
+                font-size: 28px;
+                @include fluid-steps(font-size, (18px, 18px, 18px, 28px));
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-transform: uppercase;
+                color: #043d56;
+                [dir="rtl"] & {
+                    text-align: start;
+                }
+            }
+        }
+        figure {
+            position: absolute;
+            top: -40px;
+            inset-inline-end: 17%;
+            width: 100px;
+            height: 100px;
+            transition: 0.15s all ease;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                top: -35px;
+                width: 70px;
+                height: 70px;
+            }
+            @media only screen and (max-width: 991.98px) {
+                inset-inline-end: 15%;
+            }
+            @media only screen and (max-width: 767.98px) {
+                inset-inline-end: 7%;
+            }
+            @media only screen and (max-width: 575.98px) {
+                inset-inline-end: -9%;
+                top: -20px;
+                width: 80px;
+                height: 80px;
+            }
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+            }
+        }
+    }
+    .accordion-collapse {
+        background-color: #e4d9c54d;
+        .accordion-content {
+            padding-bottom: 80px;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                padding-bottom: 40px;
+            }
+            @media only screen and (max-width: 767.98px) {
+                padding-bottom: 50px;
+            }
+            ul {
+                display: block;
+                list-style-type: disc;
+                margin-block-start: 1em;
+                margin-block-end: 1em;
+                padding-inline-start: 2rem;
+                @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                    margin-block-start: 0;
+                }
+                li {
+                    font-weight: 500;
+                    font-size: 20px;
+                    @include fluid-steps(font-size, (12px, 13px, 13px, 20px));
+                    line-height: 2;
+                    letter-spacing: -4%;
+                    color: #043d56;
+                    opacity: 80%;
+                    list-style-type: disc;
+                }
+            }
+        }
+    }
+}

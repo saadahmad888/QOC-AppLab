@@ -1,0 +1,305 @@
+.leadership-section {
+    // background-color: hsla(201, 100%, 39%, 0.1);
+    background-color: #e6f3fa;
+    position: relative;
+    margin-top: 230px;
+    padding-top: 80px;
+    @media only screen and (max-width: 991.98px) {
+        margin-top: 100px;
+    }
+    @media only screen and (max-width: 767.98px) {
+        padding-bottom: 70px;
+        padding-top: 40px;
+    }
+    @media only screen and (max-width: 575.98px) {
+        padding-bottom: 50px;
+    }
+    &::before {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        inset-inline-end: 0;
+        width: 19.5%;
+        height: 350px;
+        background-image: url("../images/ourLeaders/leadershipBg.svg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: left center;
+        @media (min-width: 1400px) and (max-width: 1599px) {
+            height: 300px;
+            width: 20%;
+        }
+        @media only screen and (max-width: 991.98px) {
+            width: 200px;
+            display: none;
+        }
+        @media only screen and (max-width: 767.98px) {
+            display: none;
+        }
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        inset-inline-start: 0;
+        width: 19.5%;
+        height: 350px;
+        background-image: url("../images/ourLeaders/leadershipBg.svg");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: right center;
+        @media (min-width: 1400px) and (max-width: 1599px) {
+            height: 300px;
+            width: 20%;
+        }
+        @media only screen and (max-width: 991.98px) {
+            width: 200px;
+            display: none;
+        }
+        @media only screen and (max-width: 767.98px) {
+            display: none;
+        }
+    }
+    .header-img {
+        content: "";
+        position: absolute;
+        top: -80px;
+        inset-inline-start: 0;
+        width: 100%;
+        height: 150px;
+        background-image: url("../images/ourLeaders/leadershipTop.svg");
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+}
+.section-heading {
+    position: relative;
+    z-index: 1;
+    margin-bottom: 100px;
+    @media only screen and (max-width: 767.98px) {
+        margin-bottom: 60px;
+    }
+    h3 {
+        font-size: 32px;
+        @include fluid-steps(font-size, (18px, 20px, 20px, 32px));
+        color: #043d56;
+        font-weight: 800;
+        line-height: 1;
+        margin-bottom: 0;
+        text-transform: uppercase;
+    }
+}
+.leaders-row {
+    display: flex;
+    align-items: center;
+    // justify-content: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    // column-gap: 140px;
+    row-gap: 50px;
+    // @media only screen and (max-width: 1399.98px) {
+    //     column-gap: 140px;
+    // }
+    @media only screen and (max-width: 991.98px) {
+        // column-gap: 140px;
+        column-gap: 0px;
+    }
+    @media only screen and (max-width: 767.98px) {
+        flex-direction: column;
+        column-gap: 140px;
+    }
+}
+
+.leader-item {
+    text-align: center;
+    min-width: 355px;
+    flex: 0 0 calc((100% - 0px) / 3);
+    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+        min-width: 40%;
+    }
+    @media only screen and (max-width: 1250px) {
+        min-width: 50%;
+    }
+    @media only screen and (max-width: 1199.98px) {
+        // width: 300px;
+        min-width: 50%;
+    }
+    .img-box {
+        width: 290px;
+        height: 290px;
+        position: relative;
+        margin: 0 auto;
+        transition: 0.3s all ease;
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            width: 70%;
+            height: auto;
+        }
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            inset-inline-start: 7.5%;
+            width: 85%;
+            height: 100%;
+            background-image: url("../images/ourLeaders/leadershipImgBg.svg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: top center;
+            z-index: 0;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                background-size: contain;
+            }
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            inset-inline-start: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(
+                121.64% 82.73% at 53.3% 9.95%,
+                rgba(229, 242, 249, 0) 0%,
+                rgba(229, 242, 249, 0.184314) 60.56%,
+                #e5f2f9 100%
+            );
+            z-index: 1;
+        }
+        img {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+        }
+    }
+    &:hover {
+        .img-box {
+            scale: 1.05;
+            transform: translateY(-6px);
+            transition: 0.3s all ease;
+        }
+    }
+    p {
+        font-size: 19px;
+        @include fluid-steps(font-size, (14px, 14px, 14px, 19px));
+        font-weight: 700;
+        color: #043d56;
+        margin-bottom: 4px;
+        @media only screen and (min-width: 1500px) {
+            white-space: nowrap;
+        }
+    }
+    span {
+        display: block;
+        font-size: 18px;
+        @include fluid-steps(font-size, (12px, 13px, 13px, 18px));
+        font-weight: 500;
+        color: #34677e;
+        margin-bottom: 15px;
+        @include fluid-steps(margin-bottom, (7px, 5px, 5px, 15px));
+        @media only screen and (max-width: 767.98px) {
+            margin-bottom: 10px;
+        }
+    }
+    a {
+        display: block;
+        width: fit-content;
+        margin: 0 auto;
+        font-size: 16px;
+        @include fluid-steps(font-size, (12px, 12px, 12px, 16px));
+        font-weight: 500;
+        color: #043d56;
+        text-transform: uppercase;
+        text-decoration: underline;
+        margin-bottom: 10px;
+    }
+
+    &.special {
+        // display: flex;
+        // align-items: center;
+        // justify-content: center;
+        flex: 0 0 100%;
+        // gap: 60px;
+        width: 100%;
+        position: relative;
+        &::before {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            inset-inline-start: 17%;
+            width: 50px;
+            height: 100%;
+            background-image: url("../images/ourLeaders/vericalDecore.svg");
+            background-repeat: no-repeat;
+            @media only screen and (max-width: 767.98px) {
+                display: none;
+            }
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            inset-inline-end: 17%;
+            width: 50px;
+            height: 100%;
+            background-image: url("../images/ourLeaders/vericalDecore.svg");
+            background-repeat: no-repeat;
+            @media only screen and (max-width: 767.98px) {
+                display: none;
+            }
+        }
+        .img-box {
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                width: 30%;
+                height: auto;
+            }
+        }
+        .content-box {
+            position: relative;
+            padding-bottom: 50px;
+            @media only screen and (max-width: 767.98px) {
+                padding-bottom: 0;
+            }
+            &::before {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                inset-inline-start: 50%;
+                transform: translate(-50%, 0%);
+                width: 50px;
+                height: 50px;
+                background-image: url("../images/ourLeaders/vericalDecore.svg");
+                background-repeat: no-repeat;
+                [dir="rtl"] & {
+                    inset-inline-start: unset;
+                    inset-inline-end: 50%;
+                }
+                @media only screen and (max-width: 767.98px) {
+                    display: none;
+                }
+            }
+        }
+        .link {
+            margin: 0 auto;
+            margin-bottom: 20px;
+            display: block;
+            width: fit-content;
+            @media only screen and (max-width: 767.98px) {
+                margin-bottom: 50px;
+            }
+        }
+        .design-item {
+            height: 50px;
+            position: relative;
+            bottom: 0px;
+        }
+    }
+}
+
+.design-item {
+    position: relative;
+    bottom: -10px;
+    @media only screen and (max-width: 767.98px) {
+        display: none;
+    }
+}

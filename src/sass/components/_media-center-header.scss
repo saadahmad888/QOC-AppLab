@@ -1,0 +1,264 @@
+.media-center-slider-item {
+    position: relative;
+    figure {
+        overflow: hidden;
+        position: relative;
+        margin: 0;
+        img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: center top;
+            max-height: 600px;
+            min-height: 600px;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                max-height: 480px;
+                min-height: 480px;
+            }
+            @media only screen and (max-width: 1199.98px) {
+                max-height: 400px;
+                min-height: 400px;
+            }
+            @media only screen and (max-width: 575.98px) {
+                max-height: 230px;
+                min-height: 230px;
+                height: 230px;
+            }
+        }
+        &::after {
+            content: "";
+            display: block;
+            background-image: url("../images/fig-graphic-1.svg");
+            background-repeat: no-repeat;
+            background-size: auto;
+            width: 760px;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            inset-inline-end: 0;
+            z-index: 1;
+            [dir="rtl"] & {
+                transform: scaleX(-1);
+            }
+            @media only screen and (max-width: 767.98px) {
+                width: 50%;
+            }
+        }
+        &::before {
+            content: "";
+            display: block;
+            background-image: url("../images/fig-corner.svg");
+            background-repeat: no-repeat;
+            background-size: auto;
+            width: 150px;
+            height: 56px;
+            position: absolute;
+            top: 0;
+            inset-inline-start: 0;
+            z-index: 1;
+            [dir="rtl"] & {
+                transform: scaleX(-1);
+            }
+        }
+    }
+    &.with-black-overlay {
+        figure {
+            .image-wrapper {
+                position: relative;
+                &::after {
+                    content: "";
+                    display: block;
+                    background:
+                        radial-gradient(98.39% 281.26% at 47.45% 40.05%, rgba(0, 0, 0, 0) 0%, #000000 100%),
+                        linear-gradient(178.28deg, rgba(0, 0, 0, 0) 61.22%, #000000 102.26%);
+                    width: 100%;
+                    height: 100%;
+                    position: absolute;
+                    top: 0;
+                    inset-inline-start: 0;
+                    z-index: 2;
+                    @media only screen and (max-width: 767.98px) {
+                        background:
+                            radial-gradient(98.39% 281.26% at 47.45% 40.05%, rgba(0, 0, 0, 0.4) 0%, #000000 85%),
+                            linear-gradient(178.28deg, rgba(0, 0, 0, 0.2) 45%, #000000 100%);
+                    }
+                }
+                &::before {
+                    content: "";
+                    display: block;
+                    background-image: url("../images/fig-corner.svg");
+                    background-repeat: no-repeat;
+                    background-size: auto;
+                    width: 150px;
+                    height: 56px;
+                    position: absolute;
+                    top: 0;
+                    inset-inline-start: 0;
+                    z-index: 3;
+                    [dir="rtl"] & {
+                        transform: scaleX(-1);
+                    }
+                }
+            }
+        }
+    }
+    &.without-logo {
+        .logo-box {
+            display: none;
+        }
+    }
+    .logo-box {
+        position: absolute;
+        top: 50px;
+        inset-inline-end: 4%;
+        z-index: 2;
+        width: 200px;
+        transition: 1.5s all ease;
+        text-align: end;
+        @media only screen and (max-width: 767.98px) {
+            top: 10px;
+            inset-inline-end: 20px;
+        }
+        img {
+            width: 71px;
+            aspect-ratio: 71 / 108;
+            @media only screen and (max-width: 767.98px) {
+                width: 50px;
+                aspect-ratio: 50 / 108;
+            }
+        }
+    }
+    .item-content {
+        position: absolute;
+        top: -50%;
+        inset-inline-start: 4%;
+        transform: translate(0%, -50%);
+        z-index: 2;
+        width: 35%;
+        transition: 1.5s all ease;
+        @media only screen and (max-width: 991.98px) {
+            width: 50%;
+        }
+        @media only screen and (max-width: 767.98px) {
+            width: 90%;
+        }
+        @media only screen and (max-width: 575.98px) {
+            position: relative;
+            transform: unset;
+            transition: none;
+            // top: -50px;
+        }
+        span {
+            display: block;
+            width: fit-content;
+            font-weight: 500;
+            font-size: 18px;
+            @include fluid-steps(font-size, (12px, 14px, 14px, 18px));
+            text-transform: uppercase;
+            color: #fff;
+            opacity: 60%;
+            padding-top: 32px;
+            @include fluid-steps(padding-top, (20px, 20px, 20px, 32px));
+            @include fluid-steps(margin-bottom, (14px, 14px, 14px, 14px));
+            position: relative;
+            &::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                inset-inline-start: 0;
+                width: 81px;
+                height: 1px;
+                background-color: #fff;
+                opacity: 50%;
+            }
+        }
+        h3 {
+            font-weight: 800;
+            font-size: 48px;
+            @include fluid-steps(font-size, (20px, 30px, 30px, 48px));
+            text-transform: uppercase;
+            color: #ffffff;
+            line-height: 1.2;
+            @include fluid-steps(margin-bottom, (10px, 14px, 14px, 14px));
+            @media only screen and (max-width: 575.98px) {
+                color: #043d56;
+                padding-top: 15px;
+            }
+        }
+        .location {
+            display: flex;
+            align-items: center;
+            justify-content: start;
+            gap: 10px;
+            @include fluid-steps(margin-bottom, (30px, 30px, 30px, 38px));
+        }
+        p {
+            font-weight: 500;
+            font-size: 20px;
+            @include fluid-steps(font-size, (12px, 14px, 14px, 20px));
+            color: #fff;
+            opacity: 70%;
+            @media only screen and (max-width: 575.98px) {
+                color: #043d56;
+            }
+        }
+        .sports-tag-box {
+            span {
+                margin-bottom: 0;
+                padding: 6px 7px 4px 7px;
+                font-size: 13px;
+                @include fluid-steps(font-size, (10px, 10px, 10px, 13px));
+                @media only screen and (max-width: 767.98px) {
+                    background-color: #043d562f;
+                    color: #043d56;
+                }
+                &::before {
+                    display: none;
+                }
+            }
+        }
+    }
+    &.swiper-slide-active {
+        .item-content {
+            top: 50%;
+            transition: 1.5s all ease;
+            @media only screen and (max-width: 575.98px) {
+                top: -50px;
+                transition: none;
+            }
+        }
+    }
+    &.swiper-slide-next {
+        .item-content {
+            top: 150%;
+            transition: 1.5s all ease;
+            @media only screen and (max-width: 575.98px) {
+                top: -50px;
+                transition: none;
+            }
+        }
+    }
+}
+
+.sports-tag-box {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 10px;
+    @media only screen and (max-width: 767.98px) {
+        margin-bottom: 10px;
+        margin-top: 30px;
+    }
+    span {
+        padding: 6px 7px 4px 7px;
+        background-color: #ffffff33;
+        border-radius: 50rem;
+        font-weight: 500;
+        font-size: 13px;
+        @include fluid-steps(font-size, (10px, 10px, 10px, 13px));
+        text-transform: uppercase;
+        color: #fff;
+    }
+}

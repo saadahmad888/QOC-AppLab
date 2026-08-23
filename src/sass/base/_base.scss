@@ -1,0 +1,106 @@
+.inner-banner-text { 
+    padding-block: 85px;
+    @include fluid-steps(padding-block, (25px, 35px, 50px, 85px));
+    @include media-breakpoint-down(lg) {
+        padding-block: 25px;
+        padding-inline: 1rem;
+    }
+    p {
+        margin: 0;
+        font-size: 32px;
+        @include fluid-steps(font-size, (16px, 20px, 24px, 32px));
+        font-weight: 700;
+        color: rgba($secondary-1, 0.40);
+        line-height: 1.5;
+
+        span {
+            font-size: 40px;
+             @include fluid-steps(font-size, (18px, 20px, 30px, 40px));
+        }
+    }
+}
+
+.inner-banner {
+    &-fig {
+        overflow: hidden;
+        position: relative;
+        margin: 0;
+
+        img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        &::after {
+            content: '';
+            display: block;
+            background-image: url("../images/fig-graphic-1.svg");
+            background-repeat: no-repeat;
+            background-size: auto;
+            width: 760px;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            inset-inline-end: 0;
+            z-index: 1;
+             @include media-breakpoint-down(sm) {
+                display: none;
+             }
+        }
+
+        &::before {
+            content: "";
+            display: block;
+            background-image: url(../images/fig-corner.svg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            width: 133px;
+            @include fluid-steps(width, (60px, 60px, 120px, 133px));
+            position: absolute;
+            top: 0;
+            inset-inline-start: 0;
+            z-index: 2;
+            aspect-ratio: 3 / 1.29; 
+        }
+    }
+}
+.list-default {
+    margin-inline-start: 20px;
+    li {
+        list-style-type: disc;
+        font-weight: 500;
+        color: $secondary-2;
+        font-size: 16px;
+	    @include fluid-steps(font-size, (14px, 16px));
+        margin-bottom: 10px;
+    }
+}
+
+.list-style-1 {
+    li {
+        list-style-type: none;
+        font-weight: 400;
+        color: $secondary-1;
+        font-size: 18px;
+	    @include fluid-steps(font-size, (16px, 18px));
+        margin-bottom: 30px;
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+
+        &::before {
+            content: '';
+            display: block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: $secondary-1;
+            flex-shrink: 0;
+            border: 9px solid #EBFFFF;
+            flex-shrink: 0;
+            background-color: #043D56;
+            padding: 7px;
+        }
+    }
+}

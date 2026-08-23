@@ -1,0 +1,99 @@
+.awards-details-header-section {
+    padding-top: 150px;
+    @include fluid-steps(padding-top, (80px, 100px, 100px, 150px));
+    padding-bottom: 96px;
+    @include fluid-steps(padding-bottom, (30px, 40px, 40px, 96px));
+}
+.pageHeading {
+    h2 {
+        font-size: 64px;
+        @include fluid-steps(font-size, (36px, 40px, 40px, 64px));
+        font-weight: 800;
+        text-transform: uppercase;
+        color: #043d56;
+        line-height: 1.2;
+    }
+    p {
+        font-size: 20px;
+        @include fluid-steps(font-size, (14px, 14px, 14px, 20px));
+        font-weight: 700;
+        color: #043d56;
+        opacity: 70%;
+    }
+}
+.noc-award {
+    text-align: center;
+    position: relative;
+    @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+        margin-bottom: 20px !important;
+    }
+    @media only screen and (max-width: 767.98px) {
+        margin-bottom: 30px !important;
+    }
+    img {
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            scale: 0.8;
+        }
+        @media only screen and (max-width: 767.98px) {
+            width: 50%;
+        }
+    }
+    p {
+        font-size: 18px;
+        @include fluid-steps(font-size, (12px, 12px, 12px, 18px));
+        font-weight: 700;
+        color: #000000;
+        opacity: 60%;
+        text-transform: uppercase;
+        position: relative;
+        top: -10px;
+    }
+    &::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        inset-inline-start: 0;
+        transform: translate(0, -50%);
+        width: 38%;
+        height: 50px;
+        background-image: url("../images/awards/design-left.svg");
+        background-repeat: no-repeat;
+        background-position: center right;
+        [dir="rtl"] & {
+            transform: translate(0, -50%) scaleX(-1);
+        }
+        @media only screen and (max-width: 991.98px) {
+            width: 25%;
+        }
+        @media only screen and (max-width: 767.98px) {
+            width: 20%;
+        }
+        @media only screen and (max-width: 575.98px) {
+            display: none;
+        }
+    }
+    &::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        inset-inline-end: 0;
+        transform: translate(0, -50%);
+        width: 38%;
+        height: 50px;
+        background-image: url("../images/awards/design-right.svg");
+        background-repeat: no-repeat;
+        background-position: center left;
+        [dir="rtl"] & {
+            transform: translate(0, -50%) scaleX(-1);
+        }
+        @media only screen and (max-width: 991.98px) {
+            width: 25%;
+        }
+        @media only screen and (max-width: 767.98px) {
+            width: 20%;
+        }
+        @media only screen and (max-width: 575.98px) {
+            display: none;
+        }
+    }
+}
