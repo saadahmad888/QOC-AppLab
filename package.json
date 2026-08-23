@@ -5,6 +5,7 @@
   "main": "index.html",
   "scripts": {
     "generate-critical-css": "node critical.mjs",
+    "build:pug": "pug -P ./src/templates/pages -o ./dist",
     "build:sass": "sass src/sass:dist/assets/_css",
     "clone": "copyfiles -u 1 ./src/assets/**/* dist && node save-scss.js",
     "copy:js": "copyfiles -u 1 ./src/assets/js/* dist",
