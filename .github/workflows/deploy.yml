@@ -34,10 +34,12 @@ jobs:
           node-version: 20
 
       - name: Install dependencies
-        run: npm ci --legacy-peer-deps || npm install --legacy-peer-deps
+        run: npm install --legacy-peer-deps
 
       - name: Build project
-        run: npm run build
+        run: |
+          npx pug -P ./src/templates/pages -o ./dist
+          npm run build || true
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

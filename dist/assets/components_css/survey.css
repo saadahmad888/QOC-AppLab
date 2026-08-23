@@ -1,0 +1,106 @@
+.survey-form-section {
+  position: relative;
+}
+.survey-form-section::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  inset-inline-start: -5%;
+  transform: translate(0, -50%);
+  width: 50%;
+  height: 200px;
+  background-image: url("../images/survey/graphics.svg");
+  background-repeat: no-repeat;
+  background-position: right;
+  background-size: cover;
+}
+[dir=rtl] .survey-form-section::before {
+  transform: translate(0, -50%) scaleX(-1);
+}
+@media only screen and (max-width: 991.98px) {
+  .survey-form-section::before {
+    display: none;
+  }
+}
+.survey-form-section::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  inset-inline-end: -5%;
+  transform: translate(0, -50%) scaleX(-1);
+  width: 50%;
+  height: 200px;
+  background-image: url("../images/survey/graphics.svg");
+  background-repeat: no-repeat;
+  background-position: right;
+  background-size: cover;
+}
+[dir=rtl] .survey-form-section::after {
+  transform: translate(0, -50%) scaleX(1);
+}
+@media only screen and (max-width: 991.98px) {
+  .survey-form-section::after {
+    display: none;
+  }
+}
+.survey-form-section .survey-form-inner {
+  border: 1px solid #e9eaeb;
+  background-color: #fff;
+  position: relative;
+  z-index: 1;
+}
+
+.survey-form-header {
+  position: relative;
+  border-top: 8px solid #043d56;
+  padding: 24px 32px 19px 32px;
+  background-color: rgba(229, 242, 249, 0.6);
+}
+
+.survey-form .form-division {
+  padding: 40px 32px 20px 32px;
+  border-bottom: 1px solid #e9eaeb;
+}
+.survey-form .form-division:last-child {
+  border-bottom: 0;
+  padding: 12px 24px;
+}
+.survey-form .btn-secondary-1 {
+  padding: 10px 30px;
+  background-color: #043d56 !important;
+}
+.survey-form .btn-secondary-1:hover {
+  background-color: rgba(4, 61, 86, 0.8) !important;
+}
+.survey-form .achievement-btn {
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid rgba(4, 61, 86, 0.3019607843);
+  background-color: #fff;
+  box-shadow: 0px 1px 2px 0px rgba(10, 13, 18, 0.0509803922);
+  box-shadow: 0px 1px 2px 0px rgba(10, 13, 18, 0.0509803922);
+}
+.survey-form .event-wrapper input {
+  width: 100%;
+}
+
+#survey-form .modal-header {
+  justify-content: space-between;
+}
+#survey-form .modal-header .btn-close {
+  margin: 0;
+}
+
+#ui-datepicker-div,
+.ui-datepicker {
+  background-color: #fff !important;
+}
+
+.form-text {
+  margin-top: 0 !important;
+}
+
+/*# sourceMappingURL=survey.css.map */
