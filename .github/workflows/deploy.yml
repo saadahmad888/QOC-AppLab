@@ -33,13 +33,9 @@ jobs:
         with:
           node-version: 20
 
-      - name: Install dependencies
-        run: npm install --legacy-peer-deps
-
-      - name: Build project
+      - name: Compile Pug templates to dist
         run: |
-          npx pug -P ./src/templates/pages -o ./dist
-          npm run build || true
+          npx --yes pug-cli ./src/templates/pages -o ./dist -P
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
